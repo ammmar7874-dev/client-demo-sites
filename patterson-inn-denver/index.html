@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patterson Inn — Denver | Demo Concept</title>
+<meta name="description" content="Demo concept website for Patterson Inn, a nine-suite boutique inn in a historic mansion on Capitol Hill, Denver. Sample rates only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14120f; --char:#1c1a16; --char2:#24211b;
+  --brass:#b9975b; --brass2:#d3b57e; --ivory:#f4efe4; --ivory2:#ece3d2;
+  --muted:#a99f8d; --line:rgba(185,151,91,.32); --line2:rgba(244,239,228,.14);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--brass);color:var(--ink)}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;font-weight:500;color:var(--brass2)}
+.eyebrow::before{content:"";display:inline-block;width:34px;height:1px;background:var(--brass);vertical-align:middle;margin-right:14px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h2{font-size:clamp(2.4rem,5.4vw,4.2rem)}
+h2 em{font-style:italic;color:var(--brass2)}
+.lead{color:#d8d0bf;font-size:1.06rem;max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 30px;border:1px solid var(--brass);
+  letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:500;cursor:pointer;
+  background:transparent;color:var(--ivory);transition:background .4s,color .4s,transform .3s;font-family:var(--sans)}
+.btn:hover{background:var(--brass);color:var(--ink);transform:translateY(-2px)}
+.btn.solid{background:var(--brass);color:var(--ink)}
+.btn.solid:hover{background:var(--brass2)}
+/* underline sweep */
+.u{position:relative}
+.u::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:var(--brass2);
+  transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.65,0,.35,1)}
+.u:hover::after,.u:focus-visible::after{transform:scaleX(1);transform-origin:left}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* demo bar + nav */
+.demobar{background:var(--brass);color:var(--ink);text-align:center;font-size:.68rem;letter-spacing:.26em;
+  text-transform:uppercase;font-weight:600;padding:8px 14px}
+header{position:absolute;top:33px;left:0;right:0;z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0}
+.logo{text-align:left;line-height:1}
+.logo b{font-family:var(--serif);font-weight:600;font-size:1.65rem;letter-spacing:.06em;display:block}
+.logo span{font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--brass2)}
+nav.links{display:flex;gap:34px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+.nav .btn{padding:11px 22px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:kenburns 26s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-1.6%,-2.2%)}}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(20,18,15,.62),rgba(20,18,15,.08) 38%,rgba(20,18,15,.55) 68%,var(--ink) 100%)}
+.hero-in{position:relative;z-index:2;padding:170px 0 74px;width:min(1240px,92vw);margin:0 auto}
+.hero h1{font-size:clamp(3.4rem,9.5vw,8.2rem);max-width:11ch;margin:20px 0 22px}
+.hero h1 em{font-style:italic;color:var(--brass2)}
+.hero p{max-width:52ch;color:#e6ddcb;font-size:1.08rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:0;margin-top:58px;border-top:1px solid var(--line2)}
+.hero-meta div{padding:18px 34px 4px 0;margin-right:34px}
+.hero-meta b{font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--brass2);display:block;line-height:1}
+.hero-meta span{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;background:var(--char)}
+.mq-track{display:inline-flex;animation:mq 34s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+.mq-track span{font-family:var(--serif);font-style:italic;font-size:1.25rem;padding:0 26px;color:#cfc4ab}
+.mq-track i{color:var(--brass);font-style:normal;align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:34px;flex-wrap:wrap;margin-bottom:56px}
+.sec-head h2{margin-top:16px;max-width:14ch}
+
+/* intro */
+.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.intro h2{margin:16px 0 24px}
+.intro p+p{margin-top:16px}
+.sig{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--brass2);margin-top:30px}
+.intro-photos{position:relative;padding-bottom:64px}
+.ph{overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.ph:hover img{transform:scale(1.07)}
+.intro-photos .main{aspect-ratio:4/5}
+.intro-photos .small{position:absolute;right:-6px;bottom:0;width:52%;aspect-ratio:4/3;border:10px solid var(--ink)}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:-16px auto auto -16px;width:110px;height:110px;
+  border-top:1px solid var(--brass);border-left:1px solid var(--brass);z-index:2;pointer-events:none}
+
+/* suites index */
+.suites{background:var(--char);border-block:1px solid var(--line2)}
+.suite-row{display:grid;grid-template-columns:74px 1fr auto 44px;align-items:center;gap:22px;
+  padding:26px 10px;border-top:1px solid var(--line2);position:relative;cursor:pointer;transition:background .4s,padding .4s}
+.suite-row:last-child{border-bottom:1px solid var(--line2)}
+.suite-row:hover{background:rgba(185,151,91,.06);padding-left:22px}
+.suite-row .no{font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--brass)}
+.suite-row h3{font-size:clamp(1.7rem,3.6vw,2.6rem);transition:color .35s}
+.suite-row:hover h3{color:var(--brass2)}
+.suite-row .desc{color:var(--muted);font-size:.92rem;max-width:52ch}
+.suite-row .rate{text-align:right;white-space:nowrap}
+.suite-row .rate b{font-family:var(--serif);font-size:1.55rem;font-weight:500}
+.suite-row .rate span{display:block;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.suite-row .arrow{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;
+  color:var(--brass2);transition:background .35s,color .35s,transform .35s}
+.suite-row:hover .arrow{background:var(--brass);color:var(--ink);transform:rotate(-38deg)}
+/* floating hover reveal (desktop) */
+#floatImg{position:fixed;z-index:60;width:300px;aspect-ratio:4/5;object-fit:cover;pointer-events:none;
+  opacity:0;transform:translate(-50%,-54%) rotate(-3deg) scale(.92);
+  transition:opacity .35s,transform .45s cubic-bezier(.22,1,.36,1);box-shadow:0 34px 70px rgba(0,0,0,.55)}
+#floatImg.on{opacity:1;transform:translate(-50%,-54%) rotate(-2deg) scale(1)}
+.suite-thumb{display:none}
+.note{margin-top:22px;color:var(--muted);font-size:.85rem;font-style:italic;font-family:var(--serif);font-size:1.05rem}
+
+/* amenities */
+.amen-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2)}
+.amen{padding:38px 30px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);transition:background .4s}
+.amen:hover{background:var(--char2)}
+.amen .ic{color:var(--brass2);margin-bottom:20px}
+.amen h3{font-size:1.45rem;margin-bottom:8px}
+.amen p{color:var(--muted);font-size:.9rem}
+
+/* experiences */
+.exp{background:var(--ivory);color:var(--ink)}
+.exp .eyebrow{color:#8a6d35}.exp .lead{color:#5c5546}
+.exp h2 em{color:#8a6d35}
+.exp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.exp-card{background:#fffdf7;border:1px solid #e2d8c2;overflow:hidden;transition:transform .45s,box-shadow .45s}
+.exp-card:hover{transform:translateY(-8px);box-shadow:0 28px 50px rgba(60,48,20,.16)}
+.exp-card .ph{aspect-ratio:4/3}
+.exp-card .body{padding:28px}
+.exp-card .tag{font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:#8a6d35;font-weight:600}
+.exp-card h3{font-size:1.75rem;margin:8px 0}
+.exp-card p{color:#5c5546;font-size:.94rem}
+
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:start}
+.book h2{margin:16px 0 22px}
+.book ul{list-style:none;margin-top:28px}
+.book li{padding:13px 0;border-top:1px solid var(--line2);display:flex;gap:14px;color:#d8d0bf;font-size:.96rem}
+.book li::before{content:"◆";color:var(--brass);font-size:.6rem;margin-top:7px}
+.widget{background:var(--char2);border:1px solid var(--line);padding:38px;position:relative}
+.widget::before{content:"";position:absolute;inset:10px;border:1px solid var(--line2);pointer-events:none}
+.widget h3{font-size:2rem;margin-bottom:4px}
+.widget .sub{color:var(--muted);font-size:.88rem;margin-bottom:26px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px;position:relative;z-index:1}
+label{display:block;font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--brass2);margin-bottom:8px;font-weight:500}
+input,select{width:100%;background:var(--ink);border:1px solid var(--line2);color:var(--ivory);
+  padding:14px 15px;font-family:var(--sans);font-size:.98rem;border-radius:0;appearance:none;color-scheme:dark}
+input:focus,select:focus{outline:1px solid var(--brass);border-color:var(--brass)}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--brass2) 50%),linear-gradient(135deg,var(--brass2) 50%,transparent 50%);
+  background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%;background-size:6px 6px;background-repeat:no-repeat}
+.bill{border-top:1px dashed var(--line);margin:24px 0 8px;padding-top:20px;position:relative;z-index:1}
+.bill .row{display:flex;justify-content:space-between;padding:5px 0;color:#cfc6b2;font-size:.95rem}
+.bill .row.total{border-top:1px solid var(--line2);margin-top:12px;padding-top:16px;align-items:baseline}
+.bill .row.total span:first-child{letter-spacing:.22em;text-transform:uppercase;font-size:.7rem}
+#total{font-family:var(--serif);font-size:2.5rem;color:var(--brass2);line-height:1}
+.widget .btn{width:100%;justify-content:center;margin-top:18px;position:relative;z-index:1}
+.fine{color:var(--muted);font-size:.78rem;text-align:center;margin-top:14px;position:relative;z-index:1}
+.err{color:#e0a08a;font-size:.86rem;min-height:1.2em;margin-top:10px;position:relative;z-index:1}
+
+/* visit / footer */
+.visit{position:relative;padding:0;overflow:hidden}
+.visit .bg{position:absolute;inset:0}
+.visit .bg img{width:100%;height:100%;object-fit:cover}
+.visit::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,15,.92) 30%,rgba(20,18,15,.35))}
+.visit-in{position:relative;z-index:2;padding:120px 0}
+.visit h2{margin:16px 0 20px}
+.visit address{font-style:normal;color:#e0d7c3;line-height:2}
+.visit address a{color:var(--brass2)}
+footer{border-top:1px solid var(--line2);padding:44px 0 54px;background:var(--ink)}
+.foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:center}
+.foot small{color:var(--muted);font-size:.8rem;max-width:60ch}
+.foot nav{display:flex;gap:26px;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);z-index:100;background:var(--ivory);color:var(--ink);
+  padding:18px 26px;max-width:min(520px,92vw);box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .55s cubic-bezier(.22,1,.36,1);
+  border-left:4px solid var(--brass)}
+#toast.on{transform:translate(-50%,0)}
+#toast b{font-family:var(--serif);font-size:1.3rem;display:block}
+#toast p{font-size:.9rem;color:#4c4638}
+
+@media(max-width:960px){
+  nav.links{display:none}
+  .intro,.book{grid-template-columns:1fr;gap:48px}
+  .amen-grid{grid-template-columns:1fr 1fr}
+  .exp-grid{grid-template-columns:1fr}
+  section{padding:76px 0}
+}
+@media(max-width:560px){
+  header{top:47px}
+  .nav .btn{display:none}
+  .hero-in{padding-top:150px}
+  .hero-meta div{padding-right:20px;margin-right:16px}
+  .suite-row{grid-template-columns:1fr auto;gap:6px 16px;padding:22px 4px}
+  .suite-row .no{grid-column:1}
+  .suite-row .arrow{display:none}
+  .suite-row .maincell{grid-column:1}
+  .suite-row .rate{grid-column:2;grid-row:1/3;align-self:center}
+  .suite-thumb{display:block;grid-column:1/-1;width:100%;aspect-ratio:16/9;object-fit:cover;margin-top:12px}
+  #floatImg{display:none}
+  .amen-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .widget{padding:28px 22px}
+  .intro-photos .small{right:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  .hero-media img{animation:none}
+  .mq-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demobar">Demo concept — sample rates &amp; imagery · Not the live Patterson Inn website</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Patterson Inn home"><b>Patterson Inn</b><span>Capitol Hill · Denver</span></a>
+    <nav class="links" aria-label="Primary">
+      <a class="u" href="#house">The House</a>
+      <a class="u" href="#suites">Suites</a>
+      <a class="u" href="#amenities">Amenities</a>
+      <a class="u" href="#experiences">Experiences</a>
+      <a class="u" href="#visit">Visit</a>
+    </nav>
+    <a class="btn" href="#book">Reserve</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-media"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=2000&auto=format&fit=crop" alt="A moody, elegant hotel suite with warm lamplight"></div>
+  <div class="hero-in">
+    <p class="eyebrow rv in">A historic mansion · Nine suites · Capitol Hill</p>
+    <h1>Stay inside <em>Denver&rsquo;s</em> grand old house.</h1>
+    <p>Nine individually themed suites behind one storied Capitol Hill façade — carved wood, tall windows, a glass of wine at dusk, and breakfast worth waking for. Book direct, and the house is yours.</p>
+    <div class="hero-cta">
+      <a class="btn solid" href="#book">Check availability</a>
+      <a class="btn" href="#suites">Explore the suites ↓</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>9</b><span>Themed suites</span></div>
+      <div><b>11th Ave</b><span>Capitol Hill, Denver</span></div>
+      <div><b>Direct</b><span>Best rate, no middleman</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></div>
+
+<!-- HOUSE -->
+<section id="house"><div class="wrap intro">
+  <div class="rv">
+    <p class="eyebrow">The House</p>
+    <h2>Old bones, <em>quiet luxury.</em></h2>
+    <p class="lead">Patterson Inn occupies a landmark mansion at 420 East 11th Avenue, a short stroll from the Colorado State Capitol, the Denver Art Museum and the restaurants of Capitol Hill.</p>
+    <p class="lead">Inside, no two rooms are alike. Each of the nine suites takes its own theme and palette — some romantic, some playful, all unmistakably part of the same grand house. This demo reimagines how that character could feel online: editorial, unhurried, and built to take direct reservations.</p>
+    <p class="sig">— Welcome home, for a night or a week.</p>
+    <p style="margin-top:30px"><a class="btn" href="#suites">See all nine suites</a></p>
+  </div>
+  <div class="intro-photos rv d1">
+    <div class="ph main frame"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1400&auto=format&fit=crop" alt="Elegant mansion living room with chandelier" loading="lazy"></div>
+    <div class="ph small"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000&auto=format&fit=crop" alt="Candlelit fine-dining table setting" loading="lazy"></div>
+  </div>
+</div></section>
+
+<!-- SUITES -->
+<section class="suites" id="suites"><div class="wrap">
+  <div class="sec-head rv">
+    <div><p class="eyebrow">The Suites</p><h2>Nine rooms, <em>nine moods.</em></h2></div>
+    <p class="lead">Hover a suite to peek inside. Sample nightly rates shown for this concept — tap a row to load it into the booking widget.</p>
+  </div>
+  <div id="suiteList"></div>
+  <p class="note">Suite names, descriptions and rates are illustrative placeholders for this demo concept.</p>
+</div></section>
+<img id="floatImg" alt="" aria-hidden="true">
+
+<!-- AMENITIES -->
+<section id="amenities"><div class="wrap">
+  <div class="sec-head rv">
+    <div><p class="eyebrow">Amenities</p><h2>Everything, <em>considered.</em></h2></div>
+    <p class="lead">The small rituals that turn a stay into a story — presented as a scannable grid instead of a wall of text.</p>
+  </div>
+  <div class="amen-grid" id="amenGrid"></div>
+</div></section>
+
+<!-- EXPERIENCES -->
+<section class="exp" id="experiences"><div class="wrap">
+  <div class="sec-head rv">
+    <div><p class="eyebrow">Experiences</p><h2>Days in <em>Capitol Hill.</em></h2></div>
+    <p class="lead">Wine hour in the parlour, mornings on 11th Avenue, evenings out in the neighbourhood — the stay, not just the room.</p>
+  </div>
+  <div class="exp-grid">
+    <article class="exp-card rv">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop" alt="Cocktails being prepared at a moody bar" loading="lazy"></div>
+      <div class="body"><p class="tag">Evenings</p><h3>Wine hour in the parlour</h3>
+      <p>Guests gather as the light fades over 11th Avenue — a glass in hand, the house settling into its evening glow.</p></div>
+    </article>
+    <article class="exp-card rv d1">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1200&auto=format&fit=crop" alt="A generous breakfast table with coffee and pastries" loading="lazy"></div>
+      <div class="body"><p class="tag">Mornings</p><h3>Breakfast, properly</h3>
+      <p>Hot coffee, something baked, something savoury — served in the dining room before the city gets going.</p></div>
+    </article>
+    <article class="exp-card rv d2">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1200&auto=format&fit=crop" alt="An elegant private celebration with string lights" loading="lazy"></div>
+      <div class="body"><p class="tag">Occasions</p><h3>The whole house, yours</h3>
+      <p>Intimate weddings, anniversaries and buyouts — nine suites and the parlour, reserved for your people alone.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- BOOKING -->
+<section id="book"><div class="wrap book">
+  <div class="rv">
+    <p class="eyebrow">Reserve Direct</p>
+    <h2>Book with the house, <em>not a middleman.</em></h2>
+    <p class="lead">A modern direct-booking flow keeps guests on your site — and keeps the commission in the house. Try the demo widget: pick dates, guests and a suite, and watch the estimate build itself.</p>
+    <ul>
+      <li>Live price estimate with taxes &amp; fees itemised — no surprises at checkout</li>
+      <li>Suite rows above feed straight into the widget</li>
+      <li>Confirmation toast now; email + payment hook up in production</li>
+    </ul>
+  </div>
+
+  <form class="widget rv d1" id="bookForm" novalidate>
+    <h3>Reserve your suite</h3>
+    <p class="sub">Demo widget — sample rates, no payment taken.</p>
+    <div class="frow">
+      <div class="field"><label for="checkin">Check-in</label><input type="date" id="checkin" required></div>
+      <div class="field"><label for="checkout">Check-out</label><input type="date" id="checkout" required></div>
+    </div>
+    <div class="frow">
+      <div class="field"><label for="suite">Suite</label><select id="suite"></select></div>
+      <div class="field"><label for="guests">Guests</label>
+        <select id="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option></select>
+      </div>
+    </div>
+    <div class="bill" aria-live="polite">
+      <div class="row"><span id="billRate">—</span><span id="billSub">—</span></div>
+      <div class="row"><span>Taxes &amp; fees (est. 15%)</span><span id="billTax">—</span></div>
+      <div class="row total"><span>Estimated total</span><span id="total">$0</span></div>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn solid" type="submit">Request reservation →</button>
+    <p class="fine">Demo only — this does not send a real booking.</p>
+  </form>
+</div></section>
+
+<!-- VISIT -->
+<section class="visit" id="visit">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=2000&auto=format&fit=crop" alt="A grand historic hotel façade at dusk" loading="lazy"></div>
+  <div class="wrap visit-in rv">
+    <p class="eyebrow">Visit</p>
+    <h2>420 East 11th Avenue,<br><em>Capitol Hill.</em></h2>
+    <address>
+      Patterson Inn · 420 East 11th Avenue<br>
+      Capitol Hill · Denver, CO 80203<br>
+      <a class="u" href="tel:+13039555142">303-955-5142</a> ·
+      <a class="u" href="mailto:info@pattersoninn.com">info@pattersoninn.com</a>
+    </address>
+    <p style="margin-top:32px"><a class="btn solid" href="#book">Plan your stay</a></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot">
+  <a class="logo" href="#top"><b>Patterson Inn</b><span>Capitol Hill · Denver</span></a>
+  <nav aria-label="Footer">
+    <a class="u" href="#suites">Suites</a><a class="u" href="#amenities">Amenities</a>
+    <a class="u" href="#book">Reserve</a><a class="u" href="#visit">Visit</a>
+  </nav>
+  <small>Demo concept prepared to show a possible redesign. Suite names, rates and photography are illustrative samples; contact details are the inn&rsquo;s published ones. No reviews or awards are reproduced.</small>
+</div></footer>
+
+<div id="toast" role="status" aria-live="polite"><b id="toastTitle"></b><p id="toastBody"></p></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const money=n=>'$'+Math.round(n).toLocaleString('en-US');
+
+/* marquee */
+const words=['Nine themed suites','Historic Capitol Hill mansion','Wine hour at dusk','Breakfast in the dining room','Book direct & save','420 East 11th Avenue'];
+const half=words.map(w=>`<span>${w}</span><i>◆</i>`).join('');
+$('#mq').innerHTML=half+half;
+
+/* suites data (sample) */
+const U=id=>`https://images.unsplash.com/${id}?q=80&w=1000&auto=format&fit=crop`;
+const SUITES=[
+ {name:'The Capitol Suite',desc:'Bay windows, a sitting nook and the best morning light in the house.',rate:289,img:'photo-1582719478250-c89cae4dc85b'},
+ {name:'The Parlour Room',desc:'Deep green walls, brass lamps and a chaise made for long chapters.',rate:219,img:'photo-1611892440504-42a792e24d32'},
+ {name:'The Aviator Suite',desc:'A playful nod to early flight — maps, leather and sky-blue accents.',rate:239,img:'photo-1590490360182-c33d57733427'},
+ {name:'The Garden Room',desc:'Ground-floor calm opening toward the courtyard greenery.',rate:199,img:'photo-1591088398332-8a7791972843'},
+ {name:'The Library Suite',desc:'Floor-to-ceiling shelves, a writing desk and a fireplace glow.',rate:269,img:'photo-1507842217343-583bb7270b66'},
+ {name:'The Champagne Suite',desc:'Ivory and gold, a soaking tub and celebration written all over it.',rate:319,img:'photo-1578683010236-d716f9a3f461'},
+ {name:'The Western Room',desc:'Warm timber, woven textiles and Colorado character, refined.',rate:209,img:'photo-1445019980597-93fa8acb246c'},
+ {name:'The Turret Suite',desc:'Tucked into the mansion turret — curved walls, city views.',rate:299,img:'photo-1615874959474-d609969a20ed'},
+ {name:'The Carriage Suite',desc:'The most private corner of the property, with its own entrance.',rate:259,img:'photo-1631049307264-da0ec9d70304'},
+];
+$('#suiteList').innerHTML=SUITES.map((s,i)=>`
+ <article class="suite-row rv" data-i="${i}" tabindex="0" role="button" aria-label="Select ${s.name}, sample rate ${money(s.rate)} per night">
+   <span class="no">No. 0${i+1}</span>
+   <div class="maincell"><h3>${s.name}</h3><p class="desc">${s.desc}</p></div>
+   <div class="rate"><b>${money(s.rate)}</b><span>per night · sample</span></div>
+   <span class="arrow" aria-hidden="true">→</span>
+   <img class="suite-thumb" src="${U(s.img)}" alt="${s.name} (sample photo)" loading="lazy">
+ </article>`).join('');
+
+/* hover image reveal follows cursor (fine pointers only) */
+const floatImg=$('#floatImg');
+if(matchMedia('(hover:hover) and (pointer:fine)').matches && !reduced){
+  $$('.suite-row').forEach(row=>{
+    row.addEventListener('mouseenter',e=>{floatImg.src=U(SUITES[row.dataset.i].img);floatImg.classList.add('on')});
+    row.addEventListener('mouseleave',()=>floatImg.classList.remove('on'));
+  });
+  addEventListener('mousemove',e=>{floatImg.style.left=e.clientX+'px';floatImg.style.top=e.clientY+'px'},{passive:true});
+}
+
+/* amenities */
+const ic=p=>`<svg class="ic" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const AMEN=[
+ ['<path d="M8 21h8M12 15v6M5 3h14l-1.5 7a5.5 5.5 0 0 1-11 0L5 3z"/>','Evening wine hour','A glass in the parlour as Capitol Hill lights up.'],
+ ['<path d="M4 11h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-6zM17 12h2a2.5 2.5 0 0 1 0 5h-2M7 7c0-1.5 1-1.5 1-3M11 7c0-1.5 1-1.5 1-3"/>','Hot breakfast','Served each morning in the dining room.'],
+ ['<path d="M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01"/>','Fast Wi-Fi','Work-friendly speeds in every suite.'],
+ ['<rect x="4" y="10" width="16" height="10"/><path d="M4 14h16M6 10V6h12v4"/>','Plush bedding','Crisp linens, layered throws, quiet rooms.'],
+ ['<path d="M4 20V8l8-5 8 5v12M9 20v-6h6v6"/>','Historic mansion','Original woodwork and tall, tall windows.'],
+ ['<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>','Easy check-in','Arrive when you arrive — we will be ready.'],
+ ['<path d="M12 21s-7-4.6-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6C19 16.4 12 21 12 21z"/>','Whole-house events','Weddings and buyouts for up to nine suites.'],
+ ['<path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>','Walkable Capitol Hill','Capitol, museums and dining on foot.'],
+];
+$('#amenGrid').innerHTML=AMEN.map((a,i)=>`
+ <div class="amen rv ${i%4===1?'d1':i%4===2?'d2':i%4===3?'d3':''}">${ic(a[0])}<h3>${a[1]}</h3><p>${a[2]}</p></div>`).join('');
+
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* booking widget */
+const sel=$('#suite'),ci=$('#checkin'),co=$('#checkout'),guests=$('#guests');
+sel.innerHTML=SUITES.map((s,i)=>`<option value="${i}">${s.name} — ${money(s.rate)}/night (sample)</option>`).join('');
+const fmt=d=>d.toISOString().slice(0,10);
+const today=new Date(); today.setHours(0,0,0,0);
+ci.min=fmt(today);
+ci.value=fmt(new Date(today.getTime()+7*864e5));
+co.value=fmt(new Date(today.getTime()+9*864e5));
+
+let shownTotal=0, animId;
+function countUp(to){
+  cancelAnimationFrame(animId);
+  if(reduced){shownTotal=to;$('#total').textContent=money(to);return}
+  const from=shownTotal,t0=performance.now(),dur=650;
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);
+    shownTotal=from+(to-from)*e;$('#total').textContent=money(shownTotal);
+    if(p<1)animId=requestAnimationFrame(step)};
+  animId=requestAnimationFrame(step);
+}
+function calc(){
+  const s=SUITES[sel.value];
+  const nights=Math.round((new Date(co.value)-new Date(ci.value))/864e5);
+  const err=$('#err');
+  if(!ci.value||!co.value||isNaN(nights)){err.textContent='Please choose both dates.';return null}
+  if(nights<1){err.textContent='Check-out must be after check-in — please adjust your dates.';return null}
+  err.textContent='';
+  const extra=Math.max(0,+guests.value-2)*35;           /* sample extra-guest fee / night */
+  const sub=(s.rate+extra)*nights, tax=sub*.15;
+  $('#billRate').textContent=`${money(s.rate)} × ${nights} night${nights>1?'s':''}${extra?` + ${money(extra)} extra guest`:''}`;
+  $('#billSub').textContent=money(sub);
+  $('#billTax').textContent=money(tax);
+  countUp(sub+tax);
+  return {s,nights,total:sub+tax};
+}
+[ci,co,sel,guests].forEach(el=>el.addEventListener('change',()=>{
+  if(el===ci){const d=new Date(ci.value);d.setDate(d.getDate()+1);co.min=fmt(d);
+    if(new Date(co.value)<=new Date(ci.value))co.value=fmt(new Date(new Date(ci.value).getTime()+2*864e5));}
+  calc();
+}));
+calc();
+
+/* suite row -> load into widget */
+function pick(i){sel.value=i;calc();document.querySelector('#book').scrollIntoView({behavior:reduced?'auto':'smooth'})}
+$$('.suite-row').forEach(row=>{
+  row.addEventListener('click',()=>pick(row.dataset.i));
+  row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(row.dataset.i)}});
+});
+
+/* toast confirmation */
+let toastTimer;
+$('#bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const r=calc(); if(!r)return;
+  const nice=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+  $('#toastTitle').textContent='Reservation request noted — demo only';
+  $('#toastBody').textContent=`${r.s.name} · ${nice(ci.value)} → ${nice(co.value)} · ${r.nights} night${r.nights>1?'s':''} · ${guests.value} guest${guests.value>1?'s':''} · estimated ${money(r.total)} (sample rate). In production this would email info@pattersoninn.com and take payment.`;
+  const t=$('#toast');t.classList.add('on');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('on'),6500);
+});
+</script>
+</body>
+</html>

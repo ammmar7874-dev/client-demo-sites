@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tuğra Cafe Restorant Hotel — Fatih, Istanbul (Demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Manrope,sans-serif;background:#f6efe3;color:#221610;overflow-x:hidden}
+:root{--wine:#6e1423;--gold:#b98a2f;--ink:#221610;--cream:#f6efe3}
+.demo{background:var(--ink);color:#f3d9a4;text-align:center;padding:9px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px);background:rgba(246,239,227,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e2d3b8}
+.logo{font-family:Fraunces,serif;font-size:26px;font-weight:900}.logo span{color:var(--wine)}nav{display:flex;gap:22px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}nav a{color:inherit;text-decoration:none}nav a:hover{color:var(--wine)}
+.cta{background:var(--wine);color:#fff!important;padding:10px 18px;border-radius:999px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:88vh}
+.hero-copy{padding:clamp(36px,7vw,90px);display:flex;flex-direction:column;justify-content:center;position:relative}
+.eyebrow{color:var(--wine);font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:12px}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,8.5vw,118px);line-height:.92;font-weight:900;margin:18px 0}h1 em{color:var(--wine);font-weight:400}
+.lede{font-size:18px;line-height:1.65;max-width:520px;color:#5b4636}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:0;cursor:pointer;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:800;background:var(--wine);color:#fff;transition:.3s}.btn:hover{transform:translateY(-3px);background:#8a1c30}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.stats{display:flex;gap:34px;margin-top:44px;border-top:1px solid #ddcba9;padding-top:22px;flex-wrap:wrap}.stats b{font-family:Fraunces,serif;font-size:30px;display:block}.stats span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#7a6350}
+.hero-img{position:relative;overflow:hidden}.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:slow 14s ease-in-out infinite alternate}
+@keyframes slow{to{transform:scale(1.18) translateY(-14px)}}
+.arch{position:absolute;inset:28px;border:1.5px solid rgba(255,255,255,.75);border-radius:999px 999px 18px 18px;pointer-events:none}
+.badge{position:absolute;left:22px;bottom:22px;background:rgba(34,22,16,.88);color:#fff;padding:16px 20px;border-radius:16px;max-width:280px}.badge b{font-family:Fraunces,serif;font-size:20px}
+.marquee{background:var(--wine);color:#f6e7c8;overflow:hidden;padding:14px 0;transform:rotate(-1deg) scale(1.02)}.track{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;font-family:Fraunces,serif;font-size:22px;white-space:nowrap}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(60px,9vw,110px) clamp(18px,5vw,64px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px;flex-wrap:wrap}h2{font-family:Fraunces,serif;font-size:clamp(38px,5.5vw,68px);line-height:1}h2 em{color:var(--wine)}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.room{background:#fffaf0;border:1px solid #e6d7ba;border-radius:180px 180px 22px 22px;overflow:hidden;transition:.4s}.room:hover{transform:translateY(-10px);box-shadow:0 28px 50px rgba(60,30,10,.18)}
+.room img{width:100%;height:300px;object-fit:cover}.room div{padding:24px}.room h3{font-family:Fraunces,serif;font-size:27px}.room p{color:#6b5544;line-height:1.6;margin:10px 0}.price{font-weight:800;color:var(--wine)}
+.menu-wrap{background:var(--ink);color:#f6efe3;border-radius:36px;padding:clamp(28px,5vw,60px)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}.tab{background:transparent;color:#f6efe3;border:1px solid #6b5544;padding:11px 20px;border-radius:999px;cursor:pointer;font-weight:800}.tab.active{background:var(--gold);color:#221610;border-color:var(--gold)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 56px}.item{display:flex;justify-content:space-between;gap:18px;padding:17px 0;border-bottom:1px dashed #54402f}.item small{display:block;color:#cbb99d;margin-top:4px;line-height:1.5}.item b{color:#f3d9a4;white-space:nowrap}
+.terrace{position:relative;border-radius:36px;overflow:hidden;min-height:560px;display:flex;align-items:end}.terrace img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.terrace-card{position:relative;margin:26px;background:rgba(246,239,227,.94);padding:clamp(24px,4vw,44px);border-radius:24px;max-width:560px}.terrace-card p{line-height:1.7;color:#5b4636;margin-top:12px}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+form{background:#fffaf0;border:1px solid #e6d7ba;border-radius:26px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;display:grid;gap:7px}input,select,textarea{padding:14px;border:1px solid #d8c5a2;border-radius:12px;font:inherit;background:#fff;width:100%}.full{grid-column:1/-1}
+.confirm{display:none;background:#eaf3e4;border:1px solid #9dbb8c;padding:18px;border-radius:16px;line-height:1.6}.confirm.show{display:block;animation:pop .45s}@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+footer{background:var(--ink);color:#e9dcc2;padding:44px clamp(18px,5vw,64px);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:820px){nav a:not(.cta){display:none}.hero,.book{grid-template-columns:1fr}.hero-img{min-height:440px}.rooms,.menu-grid{grid-template-columns:1fr}form{grid-template-columns:1fr}.stats{gap:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo">Demo concept — sample menu, rooms &amp; prices · Not the live website</div>
+<header><div class="logo">Tuğra <span>✦</span></div><nav><a href="#rooms">Rooms</a><a href="#menu">Menu</a><a href="#terrace">Terrace</a><a class="cta" href="#book">Book direct</a></nav></header>
+
+<div class="hero">
+ <div class="hero-copy">
+  <p class="eyebrow">Fatih · Istanbul · Türkiye</p>
+  <h1>Sleep above<br>the <em>old city,</em><br>eat like family.</h1>
+  <p class="lede">A cafe-restaurant and small hotel in Fatih — Turkish breakfasts that take their time, grilled dishes from the kitchen, and quiet rooms a short walk from Istanbul's historic heart.</p>
+  <div class="hero-actions"><a class="btn" href="#book">Check a room →</a><a class="btn ghost" href="#menu">See today's menu</a></div>
+  <div class="stats"><div><b>Cafe</b><span>All-day kitchen</span></div><div><b>Hotel</b><span>Direct booking</span></div><div><b>Terrace</b><span>Tea &amp; skyline</span></div></div>
+ </div>
+ <div class="hero-img"><img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?q=80&w=1600&auto=format&fit=crop" alt="Istanbul skyline with domes and minarets"><div class="arch"></div>
+ <div class="badge"><b>Old-city mornings</b><p>Tea first. Then the city. Sample imagery for this demo concept.</p></div></div>
+</div>
+
+<div class="marquee"><div class="track" id="track"></div></div>
+
+<section id="rooms"><div class="sec-head reveal"><h2>Rooms with<br><em>an arch &amp; a view</em></h2><p>Sample room types and nightly prices for demonstration — final details confirmed by the hotel.</p></div>
+<div class="rooms">
+ <article class="room reveal"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1000&auto=format&fit=crop" alt="Hotel bedroom"><div><h3>Standard Double</h3><p>A calm base for two, with breakfast downstairs in the cafe.</p><p class="price">Sample ₺2,450 / night</p></div></article>
+ <article class="room reveal"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1000&auto=format&fit=crop" alt="Bright hotel room with large bed"><div><h3>Family Room</h3><p>Space to spread out after a day between the bazaars and mosques.</p><p class="price">Sample ₺3,600 / night</p></div></article>
+ <article class="room reveal"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1000&auto=format&fit=crop" alt="Hotel room with city light"><div><h3>Terrace Room</h3><p>Wake up, step out, order Turkish coffee before the city stirs.</p><p class="price">Sample ₺4,200 / night</p></div></article>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="menu-wrap reveal">
+<p class="eyebrow" style="color:#f3d9a4">Cafe · Restorant · Buffet</p><h2 style="margin-top:12px">From the kitchen</h2>
+<div class="tabs"><button class="tab active" data-tab="breakfast">Turkish breakfast</button><button class="tab" data-tab="mains">Grill &amp; mains</button><button class="tab" data-tab="sweets">Sweets &amp; tea</button></div>
+<div class="menu-grid" id="menuGrid"></div>
+<p style="margin-top:22px;color:#cbb99d">Demo concept — sample menu and prices only.</p>
+</div></section>
+
+<section id="terrace" style="padding-top:0"><div class="terrace reveal">
+<img id="parallax" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1800&auto=format&fit=crop" alt="Cafe terrace tables">
+<div class="terrace-card"><p class="eyebrow">The terrace</p><h2>Tea, rooftops,<br><em>call to prayer.</em></h2><p>Breakfast in the morning light, gözleme and çay in the afternoon, dinner as the domes turn gold. The terrace is the reason guests come back downstairs.</p></div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="book">
+<div class="reveal"><p class="eyebrow">Direct booking enquiry</p><h2 style="margin:14px 0">Ask us<br><em>directly.</em></h2><p style="line-height:1.7;color:#5b4636">No platform fees, no middleman. Send an enquiry and the hotel replies with availability. This demo form confirms on screen only — nothing is sent.</p>
+<img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=1000&auto=format&fit=crop" alt="Tea being poured" style="width:100%;height:260px;object-fit:cover;border-radius:180px 180px 22px 22px;margin-top:26px"></div>
+<form id="bookForm" class="reveal">
+<label>Name<input required name="name" placeholder="Your name"></label>
+<label>Email<input required type="email" name="email" placeholder="you@email.com"></label>
+<label>Check-in<input required type="date" name="in"></label>
+<label>Check-out<input required type="date" name="out"></label>
+<label>Room<select name="room" id="roomSel"><option value="2450">Standard Double — sample ₺2,450</option><option value="3600">Family Room — sample ₺3,600</option><option value="4200">Terrace Room — sample ₺4,200</option></select></label>
+<label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label class="full">Anything we should know?<textarea name="notes" rows="3" placeholder="Early arrival, extra bed, breakfast time…"></textarea></label>
+<div class="full" id="estimate" style="font-weight:800;color:var(--wine)"></div>
+<button class="btn full" type="submit">Send booking enquiry →</button>
+<div class="confirm full" id="confirm"></div>
+</form></div></section>
+
+<footer><div><b style="font-family:Fraunces,serif;font-size:24px">Tuğra Cafe Restorant Hotel</b><p>Fatih, Istanbul, Türkiye</p></div><p>Demo concept — sample menu/prices. Photos: Unsplash.</p></footer>
+<script>
+const words=['Turkish breakfast ✦','Çay on the terrace ✦','Grill & gözleme ✦','Rooms in Fatih ✦','Baklava & coffee ✦'];
+document.getElementById('track').innerHTML=(words.join(' ')+' ').repeat(4).split('✦').map(w=>`<span>${w}✦</span>`).join('');
+const MENU={
+breakfast:[['Serpme kahvaltı','The full spread — cheeses, olives, eggs, honey, simit','₺420'],['Menemen','Eggs folded through tomato & peppers, warm bread','₺240'],['Gözleme','Hand-rolled, spinach & cheese or potato','₺190'],['Simit & çay','Sesame ring with endless tea refills','₺90']],
+mains:[['Adana kebab','Hand-minced, charcoal-grilled, bulgur & salad','₺520'],['Mixed grill','A tour of the grill for the table','₺780'],['Pide','Stone-baked flatbread, your choice of topping','₺340'],['Mercimek çorbası','Red lentil soup, lemon & mint','₺140']],
+sweets:[['Baklava','Pistachio layers, syrup, kaymak','₺210'],['Künefe','Warm cheese pastry, crushed pistachio','₺260'],['Turkish coffee','Slow-brewed, served with lokum','₺110'],['Çay','In the tulip glass, as it should be','₺50']]};
+const grid=document.getElementById('menuGrid');
+function render(k){grid.innerHTML=MENU[k].map(i=>`<div class="item"><div><strong>${i[0]}</strong><small>${i[1]}</small></div><b>${i[2]}</b></div>`).join('')}
+render('breakfast');
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');render(t.dataset.tab)});
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const px=document.getElementById('parallax');
+addEventListener('scroll',()=>{const r=px.parentElement.getBoundingClientRect();px.style.transform=`translateY(${(r.top)*-.08}px) scale(1.12)`},{passive:true});
+const form=document.getElementById('bookForm'),est=document.getElementById('estimate');
+function calc(){const a=form.in.value,b=form.out.value;if(!a||!b)return est.textContent='';const n=Math.round((new Date(b)-new Date(a))/864e5);est.textContent=n>0?`Demo estimate: ${n} night(s) × sample rate = ₺${(n*+form.room.value).toLocaleString()}`:'Check-out must be after check-in.';return n}
+form.addEventListener('change',calc);
+form.onsubmit=e=>{e.preventDefault();const n=calc();if(!(n>0))return;const c=document.getElementById('confirm');
+c.innerHTML=`<strong>Teşekkürler, ${form.name.value.split(' ')[0]}!</strong><br>Demo enquiry received for ${n} night(s), ${form.guests.value} guest(s). In the live site this would email the hotel directly — here, nothing was sent.`;
+c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'})};
+</script></body></html>

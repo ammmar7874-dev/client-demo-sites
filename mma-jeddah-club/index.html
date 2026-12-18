@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MMA Jeddah Club — Jeddah, Saudi Arabia | Demo Concept</title>
+<meta name="description" content="Demo concept website for MMA Jeddah Club, Jeddah, Saudi Arabia, founded 2012. Sample schedule and coaches.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Barlow,sans-serif;background:#0d0d0f;color:#f2efe9;overflow-x:hidden}
+:root{--red:#e10600;--paper:#f2efe9;--dark:#0d0d0f;--grey:#9a978f;--panel:#17171a}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo-bar{background:var(--red);color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:9px 16px}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(13,13,15,.92);backdrop-filter:blur(12px);border-bottom:1px solid #26262b}
+.logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.04em;text-transform:uppercase}.logo b{color:var(--red)}
+.links{display:flex;gap:28px;font-weight:600;text-transform:uppercase;font-size:13px;letter-spacing:.1em}
+.links a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:15px 28px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px;border:0;cursor:pointer;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:.25s;font-family:inherit}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px var(--paper);clip-path:none}
+/* HERO — full-bleed fight poster */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;filter:grayscale(35%) contrast(1.08);will-change:transform}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.25),rgba(13,13,15,.35) 45%,#0d0d0f 96%)}
+.hero-in{position:relative;z-index:2;padding:120px 5vw 64px;width:100%;max-width:1400px;margin:auto}
+.kicker{display:inline-block;background:var(--red);padding:7px 14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:12px;transform:skewX(-10deg)}
+h1{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(58px,11vw,168px);line-height:.92;margin:22px 0}
+h1 .outline{color:transparent;-webkit-text-stroke:2px var(--paper)}
+h1 .red{color:var(--red)}
+.lede{max-width:540px;font-size:18px;line-height:1.65;color:#d8d4cb}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.stats{display:flex;gap:0;margin-top:48px;border-top:1px solid #333338;flex-wrap:wrap}
+.stats div{padding:20px 34px 4px 0;margin-right:34px}
+.stats b{font-family:Anton,sans-serif;font-size:36px;display:block}.stats span{color:var(--grey);text-transform:uppercase;font-size:12px;letter-spacing:.14em}
+.marquee{background:var(--paper);color:var(--dark);overflow:hidden;padding:14px 0;transform:rotate(-1deg) scale(1.02)}
+.track{display:flex;gap:44px;width:max-content;animation:scroll 20s linear infinite;font-family:Anton,sans-serif;text-transform:uppercase;font-size:22px;white-space:nowrap}
+.track .r{color:var(--red)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:80px 5vw;max-width:1400px;margin:auto}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.eyebrow{color:var(--red);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+h2{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(40px,6vw,76px);line-height:.98;margin-top:10px}
+h2 .outline{color:transparent;-webkit-text-stroke:1.5px var(--paper)}
+.note{font-size:13px;background:#221a10;border:1px dashed #b9975b;color:#e8cf9f;padding:10px 14px}
+/* disciplines — diagonal cards */
+.disc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dcard{position:relative;height:420px;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%);cursor:pointer;background:var(--panel)}
+.dcard img{width:100%;height:100%;object-fit:cover;filter:grayscale(70%);transition:.55s}
+.dcard:hover img,.dcard.active img{filter:none;transform:scale(1.08)}
+.dcard .cap{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 22px;background:linear-gradient(transparent,rgba(0,0,0,.92))}
+.dcard h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:28px}
+.dcard p{color:#cfcbc2;font-size:14px;line-height:1.55;max-height:0;overflow:hidden;transition:.45s}
+.dcard:hover p,.dcard.active p{max-height:120px;margin-top:8px}
+.dcard .num{position:absolute;top:16px;left:18px;font-family:Anton,sans-serif;font-size:20px;color:var(--red);z-index:2}
+/* schedule */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.fbtn{padding:11px 20px;background:transparent;color:var(--paper);border:1.5px solid #3a3a40;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.08em;cursor:pointer;transition:.2s;font-family:inherit}
+.fbtn.active,.fbtn:hover{background:var(--red);border-color:var(--red)}
+.sched{border-top:2px solid #26262b}
+.slot{display:grid;grid-template-columns:130px 1fr 170px 130px;gap:18px;align-items:center;padding:20px 10px;border-bottom:1px solid #26262b;transition:.25s}
+.slot:hover{background:var(--panel);padding-left:20px}
+.slot .time{font-family:Anton,sans-serif;font-size:22px}
+.slot h3{text-transform:uppercase;font-size:18px;letter-spacing:.03em}
+.slot small{color:var(--grey)}
+.level{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:1px solid #3a3a40;padding:6px 10px;text-align:center}
+.level.adv{border-color:var(--red);color:#ff6b64}
+.book-slot{background:transparent;color:var(--paper);border:0;font-weight:700;text-transform:uppercase;cursor:pointer;text-align:right;font-family:inherit}
+.book-slot:hover{color:var(--red)}
+/* coaches */
+.coaches{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.coach{background:var(--panel);overflow:hidden;transition:.35s}
+.coach:hover{transform:translateY(-8px)}
+.coach img{height:330px;width:100%;object-fit:cover;filter:grayscale(85%);transition:.5s}
+.coach:hover img{filter:none;transform:scale(1.04)}
+.coach .body{padding:24px}.coach h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:24px}
+.coach .role{color:var(--red);font-weight:700;text-transform:uppercase;font-size:12px;letter-spacing:.14em;margin:6px 0 10px}
+.coach p{color:var(--grey);line-height:1.6;font-size:15px}
+/* trial split */
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--paper);color:var(--dark);overflow:hidden}
+.trial-img{position:relative;min-height:480px}
+.trial-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.trial-img .big{position:absolute;left:26px;bottom:22px;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(40px,5vw,68px);line-height:.95;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.trial-form{padding:48px}
+.trial-form h3{font-family:Anton,sans-serif;text-transform:uppercase;font-size:38px;line-height:1}
+.trial-form>p{color:#55524b;line-height:1.65;margin:14px 0 6px}
+label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:block;margin:18px 0 7px}
+input,select{width:100%;padding:14px 16px;border:2px solid #d8d3c8;font:inherit;background:#fff;color:var(--dark)}
+input:focus,select:focus{outline:2px solid var(--red);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.trial .btn{width:100%;justify-content:center;margin-top:26px;padding:17px}
+.confirm{display:none;margin-top:20px;background:#0d0d0f;color:var(--paper);padding:20px;line-height:1.65;border-left:6px solid var(--red)}
+.confirm.show{display:block;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:translateX(-14px);opacity:0}}
+footer{border-top:1px solid #26262b;padding:52px 5vw;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer p{color:var(--grey);line-height:1.65;max-width:400px}
+.reveal{opacity:0;transform:translateY(36px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:980px){.disc{grid-template-columns:1fr 1fr}.coaches{grid-template-columns:1fr}.trial{grid-template-columns:1fr}.trial-img{min-height:300px}}
+@media(max-width:640px){.links{display:none}.disc{grid-template-columns:1fr}.dcard{height:300px}.slot{grid-template-columns:86px 1fr;gap:8px}.level,.book-slot{justify-self:start;text-align:left}.trial-form{padding:32px 22px}.stats div{padding-right:18px;margin-right:14px}section{padding:58px 5vw}.hero-in{padding-top:90px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo-bar">Demo concept — sample schedule, coaches &amp; details for illustration only</div>
+<nav><a class="logo" href="#">MMA <b>Jeddah</b> Club</a><div class="links"><a href="#disciplines">Disciplines</a><a href="#schedule">Schedule</a><a href="#coaches">Coaches</a></div><a class="btn" href="#trial">Free trial</a></nav>
+
+<header class="hero">
+ <img class="bg" id="heroImg" src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=1800&q=80" alt="Mixed martial arts fighter training in a gym">
+ <div class="hero-in">
+  <span class="kicker">Jeddah · Saudi Arabia · Est. 2012</span>
+  <h1>Train<br><span class="outline">Fight</span><br><span class="red">Belong.</span></h1>
+  <p class="lede">Mixed martial arts, striking and grappling in the heart of Jeddah — for first-timers and competitors alike. Demo design with sample content.</p>
+  <div class="hero-cta"><a class="btn" href="#trial">Claim a free trial →</a><a class="btn ghost" href="#schedule">View schedule</a></div>
+  <div class="stats">
+   <div><b>2012</b><span>Founded</span></div>
+   <div><b>4</b><span>Disciplines</span></div>
+   <div><b>All levels</b><span>Beginners welcome</span></div>
+   <div><b>Jeddah</b><span>Saudi Arabia</span></div>
+  </div>
+ </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="disciplines" class="reveal">
+ <div class="sec-head"><div><p class="eyebrow">What we train</p><h2>The <span class="outline">disciplines</span></h2></div>
+ <p class="note">Demo concept — sample class descriptions. Tap a card to expand.</p></div>
+ <div class="disc" id="disc"></div>
+</section>
+
+<section id="schedule" class="reveal" style="padding-top:8px">
+ <div class="sec-head"><div><p class="eyebrow">Weekly timetable</p><h2>Class <span class="outline">schedule</span></h2></div>
+ <p class="note">Demo concept — sample schedule. Filter by discipline.</p></div>
+ <div class="filters" id="filters"></div>
+ <div class="sched" id="sched"></div>
+</section>
+
+<section id="coaches" class="reveal" style="padding-top:8px">
+ <div class="sec-head"><div><p class="eyebrow">Corner team</p><h2>Meet the <span class="outline">coaches</span></h2></div>
+ <p class="note">Demo concept — sample coach profiles, to be replaced with the real team.</p></div>
+ <div class="coaches" id="coachGrid"></div>
+</section>
+
+<section id="trial" class="reveal" style="padding-top:8px">
+ <div class="trial">
+  <div class="trial-img"><img loading="lazy" src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?auto=format&fit=crop&w=1200&q=80" alt="Athlete training with boxing gloves"><div class="big">First class<br>on us.</div></div>
+  <div class="trial-form">
+   <p class="eyebrow">Free trial signup</p><h3>Step on the mat</h3>
+   <p>Pick a discipline and a day — we’ll hold your trial spot. Working demo: nothing is sent or booked.</p>
+   <form id="trialForm">
+    <label for="name">Full name</label><input id="name" required placeholder="e.g. Khalid">
+    <div class="row"><div><label for="discSel">Discipline</label><select id="discSel"><option>MMA</option><option>Muay Thai</option><option>Brazilian Jiu-Jitsu</option><option>Boxing</option><option>Strength &amp; Conditioning</option></select></div>
+    <div><label for="level">Experience</label><select id="level"><option>Complete beginner</option><option>Some training</option><option>Experienced / competing</option></select></div></div>
+    <div class="row"><div><label for="day">Preferred day</label><select id="day"><option>Saturday</option><option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option></select></div>
+    <div><label for="phone">Mobile (optional)</label><input id="phone" type="tel" placeholder="+966 …"></div></div>
+    <button class="btn" type="submit">Book my free trial →</button>
+   </form>
+   <div class="confirm" id="confirm" role="status"></div>
+  </div>
+ </div>
+</section>
+
+<footer><div><div class="logo">MMA <b>Jeddah</b> Club</div><p style="margin-top:10px">Jeddah, Saudi Arabia · Founded 2012<br>Sample hours: Sat–Thu, 4 PM – 11 PM (demo)</p></div>
+<p>Demo concept website. Sample schedule, coaches and details — not the club’s official site. Exact address and contact to be added on launch.</p></footer>
+
+<script>
+const DISC=[
+ ["MMA","photo-1549719386-74dfcbf7dbed","Striking, wrestling and submissions combined — the complete game, taught step by step."],
+ ["Muay Thai","photo-1571731956672-f2b94d7dd0cb","The art of eight limbs: punches, kicks, knees and elbows, plus clinch work."],
+ ["Brazilian Jiu-Jitsu","photo-1552074284-5e88ef1aef18","Ground control, escapes and submissions. Technique over strength, gi and no-gi."],
+ ["Boxing","photo-1583473848882-f9a5bc7fd2ee","Footwork, head movement and hand speed — sharp fundamentals, hard rounds."]];
+document.getElementById('disc').innerHTML=DISC.map(([n,id,d],i)=>`<article class="dcard${i===0?' active':''}"><span class="num">0${i+1}</span><img loading="lazy" src="https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=80" alt="${n} training"><div class="cap"><h3>${n}</h3><p>${d}</p></div></article>`).join('');
+document.querySelectorAll('.dcard').forEach(c=>c.onclick=()=>{document.querySelectorAll('.dcard').forEach(x=>x.classList.remove('active'));c.classList.add('active')});
+const SLOTS=[
+ ["4:30 PM","Kids MMA","Sat · Mon · Wed","MMA","Beginner"],["5:30 PM","Boxing Fundamentals","Sat – Thu","Boxing","All levels"],
+ ["6:30 PM","Muay Thai","Sun · Tue · Thu","Muay Thai","All levels"],["7:30 PM","Brazilian Jiu-Jitsu (Gi)","Sat · Mon · Wed","Brazilian Jiu-Jitsu","All levels"],
+ ["7:30 PM","MMA — Striking & Takedowns","Sun · Tue","MMA","Intermediate"],["8:30 PM","MMA — Fight Team","Mon · Wed · Thu","MMA","Advanced"],
+ ["8:30 PM","No-Gi Grappling","Tue · Thu","Brazilian Jiu-Jitsu","Intermediate"],["9:30 PM","Strength & Conditioning","Sat · Wed","Strength","All levels"]];
+const CATS=['All','MMA','Muay Thai','Brazilian Jiu-Jitsu','Boxing','Strength'];
+const filters=document.getElementById('filters'),sched=document.getElementById('sched');
+function renderSched(cat){sched.innerHTML=SLOTS.filter(s=>cat==='All'||s[3]===cat).map(([t,n,d,c,l])=>`<div class="slot"><span class="time">${t}</span><div><h3>${n}</h3><small>${d}</small></div><span class="level${l==='Advanced'?' adv':''}">${l}</span><button class="book-slot" data-class="${n}">Trial →</button></div>`).join('');
+ sched.querySelectorAll('.book-slot').forEach(b=>b.onclick=()=>{const map={'Kids MMA':'MMA','Boxing Fundamentals':'Boxing','Muay Thai':'Muay Thai','Brazilian Jiu-Jitsu (Gi)':'Brazilian Jiu-Jitsu','No-Gi Grappling':'Brazilian Jiu-Jitsu','Strength & Conditioning':'Strength & Conditioning'};
+  document.getElementById('discSel').value=map[b.dataset.class]||'MMA';
+  document.getElementById('trial').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});}
+filters.innerHTML=CATS.map((c,i)=>`<button class="fbtn${i===0?' active':''}" data-cat="${c}">${c}</button>`).join('');
+filters.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{filters.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderSched(b.dataset.cat)});
+renderSched('All');
+const COACHES=[
+ ["Coach — Head MMA","photo-1567013127542-490d757e51fc","Sample profile. Head coach bio, record and credentials to be added with the club’s real details."],
+ ["Coach — Striking","photo-1595078475328-1ab05d0a6a0e","Sample profile. Muay Thai and boxing coach bio to be added with the club’s real details."],
+ ["Coach — Grappling","photo-1571019613454-1cb2f99b2d8b","Sample profile. Brazilian jiu-jitsu coach bio and belt rank to be added with the club’s real details."]];
+document.getElementById('coachGrid').innerHTML=COACHES.map(([n,id,d])=>`<article class="coach"><img loading="lazy" src="https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=80" alt="Sample coach photo"><div class="body"><h3>${n}</h3><p class="role">Sample profile — demo</p><p>${d}</p></div></article>`).join('');
+const words=['MMA','Muay Thai','Jiu-Jitsu','Boxing','Est. 2012','Jeddah'];
+document.getElementById('track').innerHTML=words.concat(words).map((w,i)=>`<span class="${i%2?'r':''}">${w} ✕</span>`).join('');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced){addEventListener('scroll',()=>{document.getElementById('heroImg').style.transform=`translateY(${scrollY*0.12}px)`},{passive:true})}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('trialForm').onsubmit=e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value;
+ const c=document.getElementById('confirm');
+ c.innerHTML=`<b>🥊 You’re in, ${v('name')}!</b><br>Free trial: <b>${v('discSel')}</b> · ${v('day')} · ${v('level')}.<br><small>Demo only — nothing was sent. On the live site, the club confirms by WhatsApp. Bring workout clothes and water; gloves provided for your first class (sample note).</small>`;
+ c.classList.add('show');c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});};
+</script></body></html>

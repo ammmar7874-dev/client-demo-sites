@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uluwatu Fitness Center — Demo Concept | Bali</title><meta name="description" content="Demo concept surf-fitness gym website for Uluwatu Fitness Center, Bali. Sample timetable and prices.">
+<link rel="preconnect" href="https://images.unsplash.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,800;0,900;1,900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Space Grotesk",system-ui,sans-serif;background:#f4ead8;color:#07332f;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.demo{background:#07332f;color:#ffe9a8;text-align:center;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.55rem 1rem}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:.9rem clamp(1rem,4vw,3rem);background:rgba(244,234,216,.9);backdrop-filter:blur(14px);border-bottom:2px solid #07332f}
+.logo{font-family:Archivo;font-weight:900;font-style:italic;font-size:1.35rem;line-height:.9}.logo span{color:#ff6b35}nav{display:flex;gap:1.3rem;font-weight:700;font-size:.9rem}nav a:hover{color:#ff6b35}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;background:#ff6b35;color:#fff;padding:.95rem 1.5rem;border-radius:999px;font-weight:800;border:2px solid #07332f;box-shadow:4px 4px 0 #07332f;cursor:pointer;transition:.25s;font:inherit}.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #07332f}.btn.teal{background:#0b7a6e}.btn.light{background:#fff;color:#07332f}
+.hero{position:relative;padding:clamp(2rem,5vw,4rem) clamp(1rem,4vw,3rem) 0}
+.hero-top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem}
+h1{font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(3.6rem,11.5vw,10rem);line-height:.84;letter-spacing:-.03em;margin:1rem 0}
+h1 .wave{color:#0b7a6e}h1 .sun{color:transparent;-webkit-text-stroke:3px #ff6b35}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1.2rem;align-items:stretch}
+.hero-img{border-radius:2rem;overflow:hidden;border:2px solid #07332f;box-shadow:8px 8px 0 #0b7a6e;min-height:420px;position:relative}
+.hero-img img{width:100%;height:115%;object-fit:cover;transform:translateY(var(--py,0))}
+.hero-img figcaption{position:absolute;left:1rem;bottom:1rem;background:#f4ead8;border:2px solid #07332f;border-radius:999px;padding:.55rem 1rem;font-weight:800}
+.hero-card{background:#07332f;color:#f4ead8;border-radius:2rem;padding:clamp(1.4rem,3vw,2.2rem);display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.hero-card p{font-size:1.15rem;line-height:1.65}.stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.stats div{border-top:1px solid #ffffff44;padding-top:.7rem}.stats b{font-family:Archivo;font-size:1.6rem;color:#ffd166;display:block}.stats small{color:#cfe8df}
+.marquee{margin-top:2.5rem;background:#ffd166;border-block:2px solid #07332f;overflow:hidden;padding:.7rem 0}.track{display:flex;width:max-content;animation:scroll 20s linear infinite;font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;white-space:nowrap;gap:2rem}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(4rem,8vw,6.5rem) clamp(1rem,4vw,3rem)}
+h2{font-family:Archivo;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(2.6rem,6.5vw,5rem);line-height:.9}h2 span{color:#ff6b35}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.2rem}.sec-head p{max-width:27rem;line-height:1.7;color:#33524d}
+.days{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.2rem}.day{padding:.65rem 1.1rem;border-radius:999px;border:2px solid #07332f;background:#fff;font-weight:800;cursor:pointer;font:inherit;transition:.2s}.day.active,.day:hover{background:#07332f;color:#ffd166;transform:translateY(-2px)}
+.table-wrap{overflow-x:auto;border:2px solid #07332f;border-radius:1.4rem;background:#fff;box-shadow:6px 6px 0 #ffd166}table{width:100%;border-collapse:collapse;min-width:640px}th,td{padding:1rem;text-align:left;border-bottom:1px solid #07332f22}th{background:#0b7a6e;color:#fff;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}tr:hover td{background:#fff7e6}.tag{display:inline-block;background:#ffe9a8;border:1px solid #07332f;border-radius:999px;padding:.2rem .65rem;font-size:.78rem;font-weight:800}
+.book{background:#ff6b35;color:#fff;border:2px solid #07332f;border-radius:999px;padding:.45rem .95rem;font-weight:800;cursor:pointer}.book.done{background:#0b7a6e}
+.program{background:#07332f;color:#f4ead8;border-radius:2.5rem;margin:0 clamp(.6rem,2vw,2rem)}
+.program .sec-head p{color:#cfe8df}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:#0a443e;border:1px solid #ffffff2b;border-radius:1.5rem;padding:1.4rem;transition:.3s}.step:hover{transform:translateY(-8px) rotate(-1deg);background:#0b7a6e}.step b{font-family:Archivo;font-style:italic;font-size:2.6rem;color:#ffd166}.step h3{margin:.6rem 0}.step p{color:#d7ece4;line-height:1.65;font-size:.94rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.gallery figure{border-radius:1.5rem;overflow:hidden;border:2px solid #07332f;position:relative}.gallery img{height:320px;width:100%;object-fit:cover;transition:.6s}.gallery figure:hover img{transform:scale(1.07)}.gallery figcaption{position:absolute;left:.8rem;bottom:.8rem;background:#f4ead8;border:2px solid #07332f;padding:.4rem .8rem;border-radius:999px;font-weight:800;font-size:.85rem}
+.app-split{display:grid;grid-template-columns:1fr auto;gap:clamp(2rem,6vw,5rem);align-items:center}
+.phone{width:min(330px,88vw);margin:auto;background:#111;border-radius:3rem;padding:.7rem;box-shadow:0 35px 70px #07332f55;transform:rotate(2deg);transition:.4s}.phone:hover{transform:rotate(0) translateY(-6px)}
+.screen{background:linear-gradient(180deg,#0b7a6e,#07332f);color:#fff;border-radius:2.4rem;padding:1.4rem;min-height:600px;overflow:hidden;position:relative}
+.notch{width:110px;height:24px;background:#111;border-radius:999px;margin:0 auto 1.2rem}.screen small{letter-spacing:.16em;text-transform:uppercase;color:#ffe9a8;font-weight:700}.screen h3{font-family:Archivo;font-style:italic;font-size:1.9rem;line-height:1;margin:.4rem 0 1.2rem}
+.app-card{background:#ffffff18;border:1px solid #ffffff33;border-radius:1.2rem;padding:1rem;margin-bottom:.8rem;backdrop-filter:blur(6px)}.app-card .row{display:flex;justify-content:space-between;align-items:center;gap:1rem}.app-card p{color:#d7ece4;font-size:.88rem;margin-top:.3rem;line-height:1.5}
+.toggle{background:#ffd166;color:#07332f;border:0;border-radius:999px;padding:.45rem .8rem;font-weight:800;cursor:pointer;white-space:nowrap}.toggle.on{background:#ff6b35;color:#fff}
+.progress{height:10px;background:#ffffff2b;border-radius:999px;overflow:hidden;margin-top:.7rem}.progress i{display:block;height:100%;width:35%;background:#ffd166;border-radius:999px;transition:.5s}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.plan{background:#fff;border:2px solid #07332f;border-radius:1.6rem;padding:1.7rem;transition:.3s}.plan:hover{transform:translateY(-8px);box-shadow:7px 7px 0 #0b7a6e}.plan.hot{background:#ffd166}.plan h3{font-family:Archivo;font-style:italic;text-transform:uppercase}.plan .amount{font-family:Archivo;font-size:2.3rem;font-weight:900;margin:.8rem 0}.plan ul{list-style:none;padding:0;display:grid;gap:.6rem;line-height:1.5;color:#33524d}.plan .btn{width:100%;margin-top:1.4rem}
+.signup{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}.signup img{height:100%;min-height:420px;width:100%;object-fit:cover;border-radius:2rem;border:2px solid #07332f;box-shadow:8px 8px 0 #ff6b35}
+form{display:grid;gap:1rem}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}label{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;display:grid;gap:.45rem}
+input,select,textarea{width:100%;padding:.95rem 1rem;border-radius:.9rem;border:2px solid #07332f;background:#fff;color:#07332f;font:inherit}input:focus,select:focus,textarea:focus{outline:3px solid #ffd166}
+.confirm{display:none;background:#dff5e9;border:2px solid #0b7a6e;padding:1.2rem;border-radius:1rem;line-height:1.65}.confirm.show{display:block;animation:pop .45s}@keyframes pop{from{transform:scale(.96);opacity:0}}
+footer{padding:3rem clamp(1rem,4vw,3rem);border-top:2px solid #07332f;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;line-height:1.7;color:#33524d}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:560px){table{min-width:0}th,td{padding:.65rem .5rem;font-size:.86rem}th:nth-child(3),td:nth-child(3){display:none}.book{padding:.4rem .7rem}}
+@media(max-width:860px){nav{display:none}.hero-grid,.signup,.app-split{grid-template-columns:1fr}.hero-img{min-height:340px}.steps,.gallery,.pricing{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}h1{font-size:4.1rem}.gallery img{height:240px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo">Demo concept — sample timetable / prices · Not the live business website</div>
+<header><a class="logo" href="#">ULUWATU<br><span>FITNESS CENTER</span></a><nav><a href="#timetable">Timetable</a><a href="#program">Surf-Fitness</a><a href="#app">Member App</a><a href="#join">Join</a></nav><a class="btn" href="#join">Free trial demo</a></header>
+<main>
+<div class="hero"><div class="hero-top reveal"><span>Uluwatu · Bali · Indonesia</span><span>Surf-fitness gym — demo concept</span></div>
+<h1 class="reveal">Train<br><span class="wave">For The</span><br><span class="sun">Swell</span></h1>
+<div class="hero-grid"><figure class="hero-img reveal"><img id="heroImg" src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1600&q=85&auto=format&fit=crop" alt="Surfer riding a wave"><figcaption>Ocean outside. Engine inside.</figcaption></figure>
+<aside class="hero-card reveal"><p>Strength, mobility and paddle power for surfers — plus everyday training for everyone who calls Uluwatu home. This is a demo concept with sample timetable and prices.</p>
+<div class="stats"><div><b>Demo</b><small>Sample classes &amp; prices</small></div><div><b>7 days</b><small>Sample timetable layout</small></div><div><b>App</b><small>Member concept below</small></div><div><b>Trial</b><small>Signup form demo</small></div></div>
+<a class="btn" href="#join">Claim a trial (demo) →</a></aside></div></div>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Strength ✦ Mobility ✦ Paddle Power ✦ Breathwork ✦ Recovery ✦ Bali ✦&nbsp;</span><span>Strength ✦ Mobility ✦ Paddle Power ✦ Breathwork ✦ Recovery ✦ Bali ✦&nbsp;</span></div></div>
+
+<section id="timetable"><div class="sec-head reveal"><h2>Class<br><span>timetable</span></h2><p>Demo concept — sample timetable. Pick a day, tap “Book” to preview the member booking flow. Nothing is sent.</p></div>
+<div class="days" id="days"></div><div class="table-wrap reveal"><table><thead><tr><th>Time</th><th>Class (sample)</th><th>Focus</th><th>Level</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="confirm" id="bookConfirm" style="margin-top:1rem"></div></section>
+
+<section id="program" class="program"><div class="sec-head reveal"><h2>Surf-fitness<br><span>program</span></h2><p>A four-part concept program structure. Final coaching content, schedule and pricing to be confirmed by the gym.</p></div>
+<div class="steps">
+<article class="step reveal"><b>01</b><h3>Paddle Power</h3><p>Pulling strength and shoulder endurance concepts for longer sessions in the water.</p></article>
+<article class="step reveal"><b>02</b><h3>Pop-Up &amp; Balance</h3><p>Explosive pop-up drills, single-leg strength and board-control mobility.</p></article>
+<article class="step reveal"><b>03</b><h3>Breath &amp; Calm</h3><p>Breathwork and composure practice concepts for hold-down confidence.</p></article>
+<article class="step reveal"><b>04</b><h3>Recover</h3><p>Mobility, stretching and recovery sessions to back up tomorrow’s surf.</p></article></div></section>
+
+<section><div class="sec-head reveal"><h2>Inside<br><span>the centre</span></h2><p>Demo imagery only — the live site would use the gym’s own photography of its space, equipment and coastline.</p></div>
+<div class="gallery">
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000&q=80&auto=format&fit=crop" alt="Gym training floor"><figcaption>Strength floor</figcaption></figure>
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1000&q=80&auto=format&fit=crop" alt="Person training with weights"><figcaption>Coached sessions</figcaption></figure>
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1000&q=80&auto=format&fit=crop" alt="Yoga and mobility practice"><figcaption>Mobility &amp; yoga</figcaption></figure>
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1000&q=80&auto=format&fit=crop" alt="Bodyweight training session"><figcaption>Bodyweight work</figcaption></figure>
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1000&q=80&auto=format&fit=crop" alt="High intensity workout"><figcaption>Conditioning</figcaption></figure>
+<figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&q=80&auto=format&fit=crop" alt="Tropical beach shoreline"><figcaption>Then, the ocean</figcaption></figure></div></section>
+
+<section id="app" class="app-split"><div class="reveal"><p style="letter-spacing:.25em;text-transform:uppercase;font-weight:800;color:#ff6b35">Member app concept</p>
+<h2 style="margin:1rem 0">Your week,<br><span>in your pocket.</span></h2><p style="line-height:1.8;color:#33524d;max-width:30rem">A phone-mockup concept showing how members could book classes, track a surf-fitness week and manage a trial. Try the buttons on the phone — they work in this demo.</p>
+<ul style="line-height:2;margin-top:1.2rem;padding-left:1.2rem"><li>One-tap class booking</li><li>Weekly training progress</li><li>Trial &amp; membership status</li></ul></div>
+<div class="phone reveal" aria-label="Phone mockup of member app concept"><div class="screen"><div class="notch"></div><small>Uluwatu Fitness · Demo app</small><h3>Morning,<br>surfer.</h3>
+<div class="app-card"><div class="row"><b>Surf Strength</b><button class="toggle" data-app>Book</button></div><p>Today · 07:00 · Sample class</p></div>
+<div class="app-card"><div class="row"><b>Mobility Flow</b><button class="toggle" data-app>Book</button></div><p>Today · 17:30 · Sample class</p></div>
+<div class="app-card"><div class="row"><b>This week</b><span id="weekLabel">2 / 5 sessions</span></div><div class="progress"><i id="weekBar"></i></div><p>Booking a class above updates your demo week.</p></div>
+<div class="app-card"><div class="row"><b>Trial pass</b><span class="tag">Demo</span></div><p>Sample status — real passes would sync with the gym system.</p></div>
+</div></div></section>
+
+<section><div class="sec-head reveal"><h2>Sample<br><span>memberships</span></h2><p>Demo concept — sample prices in Indonesian rupiah, shown only to demonstrate layout. Real plans to be confirmed by the business.</p></div>
+<div class="pricing">
+<article class="plan reveal"><h3>Trial</h3><div class="amount">Rp 0*</div><ul><li>✓ Sample trial concept</li><li>✓ One class booking demo</li><li>✓ Gym tour concept</li></ul><a class="btn light" href="#join">Start trial demo</a></article>
+<article class="plan hot reveal"><h3>Monthly</h3><div class="amount">Rp 000k*</div><ul><li>✓ Sample price placeholder</li><li>✓ Classes + open gym concept</li><li>✓ Member app concept</li></ul><a class="btn teal" href="#join">Join demo</a></article>
+<article class="plan reveal"><h3>Surf Program</h3><div class="amount">Rp 000k*</div><ul><li>✓ Sample price placeholder</li><li>✓ Surf-fitness block concept</li><li>✓ Progress tracking concept</li></ul><a class="btn light" href="#join">Ask in demo form</a></article></div>
+<p style="margin-top:1rem;color:#33524d">*Placeholder sample pricing for layout only — not an offer.</p></section>
+
+<section id="join" class="signup"><img class="reveal" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200&q=85&auto=format&fit=crop" alt="Bali coastal temple scenery">
+<div class="reveal"><h2>Trial /<br><span>membership</span></h2><p style="line-height:1.7;color:#33524d;margin:1rem 0 1.6rem">Demo signup form — submitting shows a confirmation state and sends nothing.</p>
+<form id="joinForm"><div class="grid2"><label>Your name<input required name="name" placeholder="Full name"></label><label>WhatsApp / phone<input required name="phone" type="tel" placeholder="+62 …"></label></div>
+<div class="grid2"><label>I’m interested in<select name="plan"><option>Free trial (demo)</option><option>Monthly membership</option><option>Surf-fitness program</option><option>Not sure yet</option></select></label>
+<label>Experience<select name="level"><option>Beginner</option><option>Intermediate</option><option>Advanced</option><option>Surfer, new to gym</option></select></label></div>
+<label>Preferred start date<input required name="date" type="date"></label>
+<label>Anything we should know?<textarea name="notes" rows="3" placeholder="Goals, injuries, surf level…"></textarea></label>
+<button class="btn" type="submit">Sign up (demo)</button><div class="confirm" id="joinConfirm"></div></form></div></section>
+</main>
+<footer><div><div class="logo">ULUWATU <span>FITNESS</span></div><p>Uluwatu, Bali, Indonesia<br>Demo concept — sample timetable/prices.</p></div><p>Address, hours &amp; phone to be confirmed<br>by the business before launch.</p><p><a href="#timetable">Timetable</a> · <a href="#program">Program</a> · <a href="#join">Join</a></p></footer>
+<script>
+const DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const BASE=[["06:30","Sunrise Surf Strength","Paddle power","All levels"],["09:00","Mobility Flow","Hips & shoulders","Beginner friendly"],["12:15","Lunch Express Circuit","Full body","Intermediate"],["17:30","Pop-Up Power","Explosive strength","All levels"],["19:00","Breath & Recover","Breathwork","All levels"]];
+const ALT=[["07:00","Weekend Strength Club","Heavy basics","All levels"],["09:30","Yoga for Surfers","Mobility","Beginner friendly"],["16:00","Balance Lab","Board control","All levels"],["17:30","Sunset Stretch","Recovery","All levels"]];
+const daysEl=document.getElementById('days'),rows=document.getElementById('rows');
+DAYS.forEach((d,i)=>{const b=document.createElement('button');b.className='day'+(i===0?' active':'');b.textContent=d;b.onclick=()=>{document.querySelectorAll('.day').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(d)};daysEl.appendChild(b)});
+function render(day){const data=(day==="Sat"||day==="Sun")?ALT:BASE;rows.innerHTML=data.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[1]} <span class="tag">sample</span></td><td>${c[2]}</td><td>${c[3]}</td><td><button class="book" data-name="${c[1]}" data-time="${c[0]}">Book</button></td></tr>`).join('');
+rows.querySelectorAll('.book').forEach(b=>b.onclick=()=>{b.textContent='Booked ✓';b.classList.add('done');const c=document.getElementById('bookConfirm');c.innerHTML=`<b>Demo booking confirmed ✓</b> ${b.dataset.name} on ${day} at ${b.dataset.time}. <small>Sample timetable — nothing was sent to the gym.</small>`;c.classList.add('show')});}
+render("Mon");
+let booked=2;document.querySelectorAll('[data-app]').forEach(b=>b.onclick=()=>{const on=b.classList.toggle('on');b.textContent=on?'Booked ✓':'Book';booked+=on?1:-1;booked=Math.max(0,Math.min(5,booked));document.getElementById('weekLabel').textContent=booked+' / 5 sessions';document.getElementById('weekBar').style.width=(booked/5*100)+'%'});
+document.getElementById('joinForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const c=document.getElementById('joinConfirm');c.innerHTML=`<b>Demo signup received ✓</b><br>Thanks ${f.get('name')} — interest: ${f.get('plan')}, starting ${f.get('date')} (${f.get('level')}).<br><small>Demo only: no details were sent to the business.</small>`;c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'})};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{document.getElementById('heroImg').style.setProperty('--py',(-Math.min(scrollY*.1,70))+'px')},{passive:true});
+</script></body></html>
