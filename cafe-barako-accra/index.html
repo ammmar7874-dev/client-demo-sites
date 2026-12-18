@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafe Barako — Accra, Ghana | Demo Concept</title>
+<meta name="description" content="Demo concept for Cafe Barako, Aviation Social Centre, Airport Residential Area, Accra — menu, events and WhatsApp ordering.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"Space Grotesk",sans-serif;background:#f4ecd8;color:#12261c;overflow-x:hidden}
+:root{--green:#0e3b28;--deep:#082418;--sun:#f2b705;--red:#d64524;--paper:#f4ecd8;--wa:#25d366}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo{background:var(--red);color:#fff;text-align:center;padding:9px 14px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px 4vw;background:var(--green);color:var(--paper);border-bottom:4px solid var(--sun)}
+.logo{font-family:"Archivo Black",sans-serif;font-size:25px;letter-spacing:.02em}.logo span{color:var(--sun)}
+nav{display:flex;gap:24px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}nav a:hover{color:var(--sun)}
+.cartbtn{background:var(--sun);color:var(--deep);border:0;padding:12px 20px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer;transition:.3s}.cartbtn:hover{transform:translateY(-2px) rotate(-1deg)}
+/* HERO — poster wall */
+.hero{background:var(--green);color:var(--paper);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;min-height:88vh}
+.hero-copy{padding:64px 4vw 54px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:12px;color:var(--sun)}
+.kicker:before{content:"";width:44px;height:3px;background:var(--red)}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(56px,8.6vw,128px);line-height:.92;text-transform:uppercase;margin:22px 0}
+h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--paper)}h1 .sun{color:var(--sun)}
+.lede{font-size:19px;line-height:1.65;max-width:540px;color:#e6dcc0}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:var(--deep);padding:16px 28px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font:inherit;transition:.3s}.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px #0006}
+.btn.wa{background:var(--wa);color:#06351a}.btn.line{background:transparent;color:var(--paper);border:2px solid var(--paper)}
+.hero-img{position:relative;min-height:420px}.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--green),transparent 34%)}
+.stamp{position:absolute;z-index:3;left:-54px;bottom:44px;width:132px;height:132px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:18px;transform:rotate(-10deg);border:3px dashed #ffffff88;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:rotate(-4deg) translateY(-10px)}}
+.ticker{background:var(--sun);color:var(--deep);overflow:hidden;padding:13px 0;border-block:3px solid var(--deep)}
+.track{display:flex;width:max-content;animation:marq 22s linear infinite;font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:19px;white-space:nowrap}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:88px 4vw}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-bottom:42px}
+h2{font-family:"Archivo Black",sans-serif;font-size:clamp(38px,5.4vw,72px);line-height:.98;text-transform:uppercase}h2 span{color:var(--red)}
+.sec-head p{max-width:430px;line-height:1.65;color:#44543f}
+/* menu — ticket stubs */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.tab{padding:12px 22px;border-radius:999px;border:2.5px solid var(--green);background:transparent;font:inherit;font-weight:700;cursor:pointer;transition:.25s}.tab:hover{transform:translateY(-2px)}.tab.sel{background:var(--green);color:var(--sun)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dish{background:#fffaf0;border:2.5px solid var(--green);border-radius:20px;overflow:hidden;transition:.4s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.dish:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:8px 10px 0 var(--sun)}
+.dish .ph{height:190px;overflow:hidden}.dish img{width:100%;height:100%;object-fit:cover;transition:.7s}.dish:hover img{transform:scale(1.1)}
+.dish .body{padding:20px;display:flex;flex-direction:column;flex:1}.dish h3{font-family:"Archivo Black",sans-serif;font-size:20px;text-transform:uppercase}
+.dish p{color:#55624e;line-height:1.55;margin:8px 0 16px;flex:1}
+.dish .row{display:flex;justify-content:space-between;align-items:center}.price{font-family:"Archivo Black",sans-serif;font-size:21px;color:var(--red)}
+.add{background:var(--green);color:#fff;border:0;padding:11px 17px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer;transition:.25s}.add:hover{background:var(--red);transform:scale(1.05)}.add.added{background:var(--wa);color:#06351a}
+/* order panel */
+.order{background:var(--deep);color:var(--paper);border-radius:38px;margin:0 2vw;padding:74px 5vw;display:grid;grid-template-columns:1fr 420px;gap:5vw;align-items:start;position:relative;overflow:hidden}
+.order:before{content:"BARAKO";position:absolute;font-family:"Archivo Black",sans-serif;font-size:19vw;color:#ffffff07;bottom:-4vw;left:0;line-height:1}
+.order h2 span{color:var(--sun)}.order .lede{margin-top:18px}
+.how{display:grid;gap:14px;margin-top:34px;position:relative;z-index:2}.how div{display:flex;gap:15px;align-items:center}.how b{width:38px;height:38px;flex:0 0 38px;border-radius:50%;background:var(--sun);color:var(--deep);display:grid;place-items:center}
+.chat{background:#e7dfcf;color:#12261c;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px #0008;position:relative;z-index:2;transform:rotate(1.2deg);transition:.45s}.chat:hover{transform:rotate(0)}
+.chat-head{background:#075e54;color:#fff;padding:16px 20px;display:flex;gap:13px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--deep);display:grid;place-items:center;font-family:"Archivo Black",sans-serif}
+.chat-head small{opacity:.85}
+.chat-body{padding:20px;min-height:270px;background-image:radial-gradient(#0e3b2814 1px,transparent 1px);background-size:18px 18px}
+.bubble{background:#fff;border-radius:4px 16px 16px 16px;padding:13px 15px;max-width:88%;line-height:1.55;box-shadow:0 2px 6px #0002;animation:pop .45s cubic-bezier(.2,1.3,.4,1)}
+.bubble.me{background:#dcf8c6;margin-left:auto;border-radius:16px 4px 16px 16px;margin-top:12px}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.cart-lines{margin-top:10px;display:grid;gap:7px}.cart-lines div{display:flex;justify-content:space-between;gap:14px;font-size:14.5px}
+.empty{color:#6b7263;font-size:14.5px}
+.chat-foot{padding:16px 20px 20px;background:#f0e9d8}
+.total{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin-bottom:14px}
+input{width:100%;padding:13px 15px;border-radius:14px;border:2px solid #0e3b2833;background:#fff;font:inherit;margin-bottom:12px}
+.chat .btn{width:100%;justify-content:center}
+.confirm{display:none;margin-top:14px;background:#dcf8c6;border:2px solid var(--wa);border-radius:16px;padding:15px;line-height:1.55}.confirm.show{display:block;animation:pop .5s}
+/* location / hours */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.mapcard{position:relative;border-radius:28px;overflow:hidden;min-height:460px;border:2.5px solid var(--green)}
+.mapcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.8s}.mapcard:hover img{transform:scale(1.05)}
+.mapcard .cap{position:absolute;left:22px;bottom:22px;right:22px;background:var(--paper);border:2.5px solid var(--green);border-radius:20px;padding:22px}
+.mapcard h3{font-family:"Archivo Black",sans-serif;font-size:24px;text-transform:uppercase}.mapcard p{margin-top:7px;line-height:1.6;color:#44543f}
+.hours{background:var(--sun);border:2.5px solid var(--green);border-radius:28px;padding:32px;box-shadow:8px 10px 0 var(--green)}
+.hours h3{font-family:"Archivo Black",sans-serif;font-size:28px;text-transform:uppercase;margin-bottom:18px}
+.hours .r{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:2px dashed #0e3b2855;font-weight:500}
+.hours .r.today{font-weight:700;color:var(--red)}
+.openbadge{display:inline-block;margin-top:18px;background:var(--green);color:#fff;padding:9px 16px;border-radius:999px;font-weight:700;font-size:13px}
+/* events — gig list */
+.gig{display:grid;grid-template-columns:120px 1fr auto;gap:26px;align-items:center;padding:28px 10px;border-top:3px solid var(--green);transition:.35s;cursor:pointer}
+.gig:last-child{border-bottom:3px solid var(--green)}
+.gig:hover{background:var(--green);color:var(--paper);padding-left:26px}
+.gig .date{font-family:"Archivo Black",sans-serif;font-size:19px;text-transform:uppercase;line-height:1.15}.gig .date span{color:var(--red);display:block;font-size:34px}
+.gig h3{font-family:"Archivo Black",sans-serif;font-size:clamp(21px,2.6vw,32px);text-transform:uppercase}.gig p{margin-top:6px;opacity:.82;line-height:1.55}
+.gig .arrow{font-size:34px;transition:.35s}.gig:hover .arrow{transform:translate(6px,-6px) rotate(45deg);color:var(--sun)}
+/* gallery rail */
+.rail{display:flex;gap:18px;overflow-x:auto;padding:6px 4vw 26px;scroll-snap-type:x mandatory}
+.rail figure{flex:0 0 340px;scroll-snap-align:start;border-radius:22px;overflow:hidden;border:2.5px solid var(--green);position:relative}
+.rail img{width:100%;height:400px;object-fit:cover;transition:.7s}.rail figure:hover img{transform:scale(1.08)}
+.rail figcaption{position:absolute;left:14px;bottom:14px;background:var(--paper);padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;border:2px solid var(--green)}
+footer{background:var(--green);color:var(--paper);padding:70px 4vw 38px}
+footer .big{font-family:"Archivo Black",sans-serif;font-size:clamp(40px,6.5vw,88px);text-transform:uppercase;line-height:.95}footer .big span{color:var(--sun)}
+.foot-row{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:26px;border-top:1px solid #f4ecd833;color:#d8cdae;line-height:1.7}
+.note{font-size:13px;color:#6b7263;margin-top:22px}
+.reveal{opacity:0;transform:translateY(38px);transition:.9s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,90px);background:var(--deep);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;z-index:60;transition:.45s cubic-bezier(.2,1.2,.4,1);box-shadow:0 20px 40px #0006;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:920px){nav{display:none}.hero-grid,.order,.visit{grid-template-columns:1fr}.hero-img{min-height:360px}.stamp{left:16px;bottom:16px;width:108px;height:108px}.menu-grid{grid-template-columns:1fr}.gig{grid-template-columns:82px 1fr}.gig .arrow{display:none}.rail figure{flex-basis:272px}.rail img{height:330px}section{padding:62px 5vw}.order{padding:52px 6vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo">Demo concept — sample menu, prices &amp; events · Not the live business website</div>
+<header><a class="logo" href="#">CAFE <span>BARAKO</span></a>
+<nav><a href="#menu">Menu</a><a href="#order">WhatsApp Order</a><a href="#visit">Visit</a><a href="#events">Events</a><a href="#gallery">Gallery</a></nav>
+<button class="cartbtn" id="cartBtn">🛒 Order · <span id="cartCount">0</span></button></header>
+
+<main>
+<div class="hero"><div class="hero-grid">
+ <div class="hero-copy">
+  <p class="kicker">Airport Residential Area · Accra</p>
+  <h1>Strong<br><span class="outline">coffee.</span><br><span class="sun">Accra</span><br>energy.</h1>
+  <p class="lede">Tucked inside the Aviation Social Centre, Cafe Barako is where Airport Residential comes to work, meet and refuel — bold coffee, honest plates and a garden-calm corner of the city.</p>
+  <div class="hero-cta"><a class="btn wa" href="#order">💬 Order on WhatsApp</a><a class="btn line" href="#menu">Explore the menu</a></div>
+ </div>
+ <div class="hero-img"><img data-parallax src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1400&auto=format&fit=crop" alt="Warm cafe interior with wooden tables">
+  <div class="stamp">Aviation Social Centre · Accra ·</div></div>
+</div></div>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="menu">
+ <div class="sec-head reveal"><h2>The menu<span>.</span></h2><p>Sample menu &amp; prices for this demo. Tap <b>+ Add</b> on anything and watch your WhatsApp order build itself below.</p></div>
+ <div class="tabs" id="tabs"><button class="tab sel" data-t="coffee">☕ Coffee</button><button class="tab" data-t="food">🍽️ Food</button><button class="tab" data-t="fresh">🥤 Fresh &amp; sweet</button></div>
+ <div class="menu-grid" id="menuGrid"></div>
+ <p class="note">* Sample items and Ghana cedi prices shown for demo purposes only.</p>
+</section>
+
+<section class="order" id="order">
+ <div class="reveal"><p class="kicker">No app. No sign-up.</p><h2 style="margin-top:16px">Order on<br><span>WhatsApp</span></h2>
+ <p class="lede">This is the demo ordering flow: build your order from the menu, add your name, and one tap opens WhatsApp with the whole order pre-written. Try it — nothing is sent in the demo.</p>
+ <div class="how"><div><b>1</b> Add items from the menu above</div><div><b>2</b> Check your order in the chat preview</div><div><b>3</b> Send — pickup or delivery arranged in chat</div></div></div>
+
+ <div class="chat reveal">
+  <div class="chat-head"><div class="avatar">B</div><div><b>Cafe Barako</b><br><small>online · demo preview</small></div></div>
+  <div class="chat-body">
+   <div class="bubble">Akwaaba! 👋 Welcome to Cafe Barako. What can we get ready for you today?</div>
+   <div class="bubble me" id="orderBubble"><b>My order:</b><div class="cart-lines" id="cartLines"><span class="empty">Your order is empty — add something tasty from the menu ↑</span></div></div>
+  </div>
+  <div class="chat-foot">
+   <input id="custName" placeholder="Your name (for pickup)" autocomplete="name">
+   <div class="total"><span>Sample total</span><span id="total">GH₵ 0</span></div>
+   <button class="btn wa" id="sendBtn">💬 Send order via WhatsApp</button>
+   <div class="confirm" id="confirm"></div>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="sec-head reveal"><h2>Find us<span>.</span></h2><p>Aviation Social Centre, Airport Residential Area, Accra. Sample opening hours for this concept — today is highlighted automatically.</p></div>
+ <div class="visit">
+  <div class="mapcard reveal"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=1400&auto=format&fit=crop" alt="Friends at a cafe table">
+   <div class="cap"><h3>📍 Aviation Social Centre</h3><p>Airport Residential Area, Accra, Ghana — minutes from Kotoka International Airport. Parking on site.*</p></div></div>
+  <div class="hours reveal"><h3>Opening hours*</h3><div id="hoursList"></div><span class="openbadge" id="openBadge"></span></div>
+ </div>
+</section>
+
+<section id="events" style="padding-top:10px">
+ <div class="sec-head reveal"><h2>On at<br>Barako<span>.</span></h2><p>Sample events calendar for this demo — hover or tap a row. In the live site each row books a table.</p></div>
+ <div id="gigs"></div>
+</section>
+
+<div id="gallery">
+ <div class="sec-head reveal" style="padding:0 4vw"><h2>The<br>gallery<span>.</span></h2><p>Swipe or scroll sideways →</p></div>
+ <div class="rail" id="rail"></div>
+</div>
+</main>
+
+<footer><p class="big">See you at<br><span>Barako.</span></p>
+<div class="foot-row"><p>Cafe Barako · Aviation Social Centre<br>Airport Residential Area, Accra, Ghana</p>
+<p>Demo concept site — sample menu,<br>prices, hours &amp; events throughout.</p>
+<a class="btn wa" href="#order">💬 Start a WhatsApp order</a></div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const words='Fresh Coffee ✦ All-Day Breakfast ✦ Garden Seating ✦ Fast Wi-Fi ✦ Airport Residential ✦ WhatsApp Ordering ✦ ';
+document.getElementById('track').innerHTML='<span>'+words.repeat(2)+'</span><span>'+words.repeat(2)+'</span>';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+if(!reduced){const p=document.querySelector('[data-parallax]');addEventListener('scroll',()=>{p.style.transform='translateY('+Math.min(scrollY*.08,60)+'px) scale(1.08)'},{passive:true})}
+
+const IMG={coffee:'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=900&auto=format&fit=crop',
+latte:'https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=900&auto=format&fit=crop',
+beans:'https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=900&auto=format&fit=crop',
+pancakes:'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=900&auto=format&fit=crop',
+bowl:'https://images.unsplash.com/photo-1540189549336-e6e99c629fe0?q=80&w=900&auto=format&fit=crop',
+burger:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=900&auto=format&fit=crop',
+juice:'https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=900&auto=format&fit=crop',
+cake:'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=900&auto=format&fit=crop',
+smoothie:'https://images.unsplash.com/photo-1505252585461-04db1eb84625?q=80&w=900&auto=format&fit=crop'};
+const MENU={
+coffee:[['Barako Espresso','Double shot, bold and straight up',25,'coffee'],['Cafe Latte','Silky steamed milk, house blend',38,'latte'],['Iced Americano','Double shot over ice, Accra-proof',35,'beans']],
+food:[['All-Day Breakfast','Eggs, toast, grilled tomato, sausage*',85,'pancakes'],['Garden Buddha Bowl','Grains, greens, tahini dressing',75,'bowl'],['Barako Burger','Beef, cheddar, house sauce, fries',95,'burger']],
+fresh:[['Fresh Orange Juice','Squeezed to order, nothing added',30,'juice'],['Chocolate Cake','A generous slice, warmed on request',42,'cake'],['Tropical Smoothie','Mango, pineapple, banana, yoghurt',40,'smoothie']]};
+const cart=new Map();let toastTimer;
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+function renderMenu(k){document.getElementById('menuGrid').innerHTML=MENU[k].map(i=>
+ '<article class="dish"><div class="ph"><img src="'+IMG[i[3]]+'" alt="'+i[0]+'"></div><div class="body"><h3>'+i[0]+'</h3><p>'+i[1]+'</p><div class="row"><span class="price">GH₵ '+i[2]+'</span><button class="add" data-add="'+i[0]+'|'+i[2]+'">+ Add</button></div></div></article>').join('');
+ document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const[n,p]=b.dataset.add.split('|');const cur=cart.get(n)||{p:+p,q:0};cur.q++;cart.set(n,cur);
+  b.textContent='✓ Added ×'+cur.q;b.classList.add('added');setTimeout(()=>{b.textContent='+ Add';b.classList.remove('added')},1400);
+  syncCart();toast(n+' added — GH₵ '+p+' · tap 🛒 to review')})}
+function syncCart(){let total=0,count=0,lines='';
+ cart.forEach((v,n)=>{total+=v.p*v.q;count+=v.q;lines+='<div><span>'+v.q+' × '+n+'</span><b>GH₵ '+(v.p*v.q)+'</b></div>'});
+ document.getElementById('cartLines').innerHTML=lines||'<span class="empty">Your order is empty — add something tasty from the menu ↑</span>';
+ document.getElementById('total').textContent='GH₵ '+total;document.getElementById('cartCount').textContent=count}
+renderMenu('coffee');syncCart();
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('sel'));t.classList.add('sel');renderMenu(t.dataset.t)});
+document.getElementById('cartBtn').onclick=()=>document.getElementById('order').scrollIntoView({behavior:reduced?'auto':'smooth'});
+document.getElementById('sendBtn').onclick=()=>{const c=document.getElementById('confirm');
+ if(!cart.size){toast('Add at least one item from the menu first ☕');document.getElementById('menu').scrollIntoView({behavior:reduced?'auto':'smooth'});return}
+ const name=(document.getElementById('custName').value.trim()||'friend').replace(/</g,'&lt;');
+ let total=0,lines='';cart.forEach((v,n)=>{total+=v.p*v.q;lines+=v.q+' × '+n+' — GH₵ '+(v.p*v.q)+'<br>'});
+ c.innerHTML='✅ <b>Demo order ready, '+name+'!</b><br>'+lines+'<b>Total: GH₵ '+total+'</b><br><small>In the live site this opens WhatsApp with this exact message pre-written. Nothing was sent in this demo.</small>';
+ c.classList.add('show');toast('Demo WhatsApp order prepared ✓')};
+
+// hours (sample) with today highlight + open-now badge
+const HOURS=[['Monday',7,21],['Tuesday',7,21],['Wednesday',7,21],['Thursday',7,21],['Friday',7,22],['Saturday',8,22],['Sunday',8,20]];
+const today=(new Date().getDay()+6)%7,hr=new Date().getHours();
+const fmt=h=>((h+11)%12+1)+':00 '+(h<12?'AM':'PM');
+document.getElementById('hoursList').innerHTML=HOURS.map((d,i)=>'<div class="r'+(i===today?' today':'')+'"><span>'+d[0]+(i===today?' · today':'')+'</span><span>'+fmt(d[1])+' – '+fmt(d[2])+'</span></div>').join('');
+const[,,open,close]=[0,0,HOURS[today][1],HOURS[today][2]];
+document.getElementById('openBadge').textContent=(hr>=open&&hr<close)?'🟢 Open now (sample hours) · closes '+fmt(close):'🔴 Closed now (sample hours) · opens '+fmt(open);
+
+// events (sample)
+const GIGS=[['FRI','Weekly','Live Acoustic Fridays','Local artists, garden seating and the full menu until late.*'],['SAT','Weekly','Weekend Brunch Club','Slow mornings, pancakes and bottomless filter coffee refills.*'],['SUN','Monthly','Community Market Morning','Local makers and bakers pop up in the garden.*']];
+document.getElementById('gigs').innerHTML=GIGS.map(g=>'<div class="gig reveal" tabindex="0"><div class="date"><span>'+g[0]+'</span>'+g[1]+'</div><div><h3>'+g[2]+'</h3><p>'+g[3]+'</p></div><div class="arrow">↗</div></div>').join('');
+document.querySelectorAll('.gig').forEach(g=>{io.observe(g);const go=()=>toast('Demo: this would open table booking for “'+g.querySelector('h3').textContent+'”');g.onclick=go;g.onkeydown=e=>{if(e.key==='Enter')go()}});
+
+// gallery
+const GAL=[['photo-1445116572660-236099ec97a0','The counter'],['photo-1495474472287-4d71bcdd2085','First pour'],['photo-1559925393-8be0ec4767c8','Garden tables'],['photo-1504753793650-d4a2b783c15e','Brunch o’clock'],['photo-1442512595331-e89e73853f31','Brew bar'],['photo-1521017432531-fbd92d768814','Good company']];
+document.getElementById('rail').innerHTML=GAL.map(g=>'<figure><img loading="lazy" src="https://images.unsplash.com/'+g[0]+'?q=80&w=900&auto=format&fit=crop" alt="'+g[1]+'"><figcaption>'+g[1]+'</figcaption></figure>').join('');
+</script></body></html>

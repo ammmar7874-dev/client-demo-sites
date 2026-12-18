@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinnamon in the Souq — Manama, Bahrain · Demo Concept</title>
+<meta name="description" content="Demo concept website for Cinnamon in the Souq, Bab Al Bahrain, Manama. Bahraini, French & English breakfast and souq-inspired dining. Sample menu.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#170a1e;--aub:#24102e;--aub2:#33173f;--rust:#c05a2e;--cinn:#a8481f;--saf:#e9a820;--saf2:#f4c95d;--cream:#f8efdc;--paper:#fdf7ea;--mut:#cbb8d6;--line:rgba(244,201,93,.28);--r:20px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Manrope,system-ui,sans-serif;background:var(--ink);color:var(--cream);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;line-height:1.02}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.demo-bar{background:var(--saf);color:#2a1503;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:.55rem 1rem}
+.pattern{height:14px;background:repeating-linear-gradient(45deg,var(--saf) 0 8px,transparent 8px 16px),repeating-linear-gradient(-45deg,var(--rust) 0 8px,var(--aub) 8px 16px);opacity:.9}
+.pattern.light{background:repeating-linear-gradient(45deg,var(--rust) 0 8px,transparent 8px 16px),repeating-linear-gradient(-45deg,var(--saf) 0 8px,var(--paper) 8px 16px)}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(23,10,30,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:.3s}
+header.scrolled{box-shadow:0 14px 40px rgba(0,0,0,.45)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;font-family:Fraunces,serif;font-weight:900;font-size:1.25rem;line-height:1}
+.logo small{display:block;font-family:Manrope;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--saf2);font-weight:800;margin-top:.25rem}
+.mark{width:42px;height:52px;border:2px solid var(--saf);border-radius:999px 999px 8px 8px;display:grid;place-items:center;color:var(--saf2);font-size:1.2rem;background:radial-gradient(circle at 50% 30%,rgba(233,168,32,.35),transparent 70%)}
+.links{display:flex;gap:1.8rem;font-weight:700;font-size:.92rem}.links a{opacity:.85;position:relative;padding:.3rem 0}.links a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--saf);transition:.3s}.links a:hover{opacity:1}.links a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--rust);color:#fff;font-weight:800;padding:.85rem 1.5rem;border-radius:999px;border:1px solid transparent;transition:.25s;box-shadow:0 10px 28px rgba(192,90,46,.35)}
+.btn:hover{transform:translateY(-3px);background:var(--cinn);box-shadow:0 16px 34px rgba(192,90,46,.45)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--cream);box-shadow:none}.btn.ghost:hover{border-color:var(--saf);color:var(--saf2)}
+.btn.saf{background:var(--saf);color:#2a1503}.btn.saf:hover{background:var(--saf2)}
+/* hero */
+.hero{position:relative;padding:4.2rem 0 0;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(192,90,46,.38),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(233,168,32,.16),transparent 60%),linear-gradient(180deg,var(--aub),var(--ink))}
+.hero:before{content:"قرفة";position:absolute;right:-1rem;top:2rem;font-family:Fraunces,serif;font-size:clamp(7rem,18vw,15rem);font-weight:900;color:transparent;-webkit-text-stroke:1px rgba(244,201,93,.14);pointer-events:none;line-height:1}
+.eyebrow{display:inline-flex;gap:.6rem;align-items:center;color:var(--saf2);font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:.72rem}
+.eyebrow:before{content:"";width:38px;height:1px;background:var(--saf)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative}
+h1{font-size:clamp(3.2rem,8.2vw,6.6rem);font-weight:900;letter-spacing:-.02em;margin:1rem 0 1.2rem}
+h1 em{color:var(--saf2);font-style:italic;font-weight:700}h1 .rust{color:#e07a45}
+.lede{font-size:1.13rem;color:#e8dcc8;max-width:34rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.9rem 0 2.2rem}
+.hero-meta{display:flex;gap:2rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.3rem}
+.hero-meta b{font-family:Fraunces,serif;font-size:1.5rem;color:var(--saf2);display:block;line-height:1}
+.hero-meta span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.collage{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:1rem;align-items:end}
+.arch{border-radius:999px 999px 16px 16px;overflow:hidden;border:1px solid var(--line);position:relative;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);will-change:transform}
+.arch.a1{height:340px;margin-bottom:3.2rem}.arch.a2{height:500px}.arch.a3{height:290px;margin-bottom:5.5rem}
+.arch figcaption{position:absolute;left:.8rem;right:.8rem;bottom:.8rem;background:rgba(23,10,30,.78);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:.55rem .8rem;font-size:.78rem;font-weight:800;letter-spacing:.06em}
+.arch figcaption span{color:var(--saf2)}
+/* ticker */
+.ticker{margin-top:3.6rem;border-block:1px solid var(--line);background:rgba(51,23,63,.65);overflow:hidden;padding:.9rem 0;white-space:nowrap}
+.ticker-track{display:inline-flex;gap:2.6rem;padding-right:2.6rem;animation:tick 30s linear infinite;font-family:Fraunces,serif;font-size:1.15rem;font-style:italic;color:var(--saf2)}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track i{color:var(--rust);font-style:normal}
+@keyframes tick{to{transform:translateX(-100%)}}
+/* sections */
+section{padding:5.5rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.8rem}
+h2{font-size:clamp(2.3rem,5vw,3.9rem);font-weight:900;margin:.8rem 0 .9rem}h2 em{color:var(--saf2);font-style:italic}
+.sec-head p{color:#e3d3c2}
+/* story strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:linear-gradient(160deg,var(--aub2),#1d0c26);border:1px solid var(--line);border-radius:var(--r);padding:1.9rem;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:rgba(244,201,93,.6);box-shadow:0 24px 48px rgba(0,0,0,.45)}
+.card .ic{font-size:1.7rem;margin-bottom:.9rem}.card h3{font-size:1.45rem;margin-bottom:.5rem}.card p{color:#dccdbb;font-size:.96rem}
+/* menu */
+.menu-sec{background:var(--paper);color:#2b1620}
+.menu-sec .eyebrow{color:var(--cinn)}.menu-sec .eyebrow:before{background:var(--cinn)}
+.menu-sec h2 em{color:var(--rust)}.menu-sec .sec-head p{color:#6b4a3a}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.tab{background:transparent;border:1.5px solid #d9bfa4;color:#5b3423;font-weight:800;padding:.7rem 1.3rem;border-radius:999px;transition:.25s}
+.tab:hover{border-color:var(--rust);transform:translateY(-2px)}
+.tab[aria-selected=true]{background:var(--aub);color:var(--saf2);border-color:var(--aub);box-shadow:0 12px 26px rgba(36,16,46,.3)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3rem}
+.menu-grid.anim{animation:fadeUp .45s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.dish{display:flex;gap:1rem;padding:1.05rem 1.1rem;border-radius:16px;transition:.25s;border:1px solid transparent}
+.dish:hover{background:#fff;border-color:#ecd9bd;transform:translateY(-3px);box-shadow:0 16px 34px rgba(90,45,20,.12)}
+.dish img{width:76px;height:92px;object-fit:cover;border-radius:999px 999px 10px 10px;flex:none}
+.dish h3{font-size:1.18rem;display:flex;align-items:baseline;gap:.6rem}
+.dish h3 .dots{flex:1;border-bottom:2px dotted #d9bfa4;min-width:1.2rem}
+.price{color:var(--cinn);font-family:Fraunces,serif;white-space:nowrap}
+.dish p{color:#75543f;font-size:.92rem;margin-top:.25rem}
+.tag{display:inline-block;background:#fbe8c8;color:#8a4d12;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.18rem .55rem;border-radius:999px;margin-top:.45rem}
+.menu-note{margin-top:2rem;font-size:.88rem;color:#8a6a52;border-top:1px dashed #d9bfa4;padding-top:1.1rem}
+/* chef */
+.chef{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+.chef .arch{height:560px}
+.chef .arch img{transform:scale(1.1)}
+.quote{font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;color:var(--cream);margin:1.4rem 0}
+.sig{color:var(--saf2);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+.chef p.body{color:#e3d3c2;margin-bottom:1rem}
+.pills{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}.pill{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.84rem;font-weight:700;color:var(--saf2)}
+/* private */
+.private{background:radial-gradient(800px 420px at 100% 0,rgba(192,90,46,.3),transparent 60%),var(--aub)}
+.priv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.priv{border-radius:var(--r);overflow:hidden;background:#1d0c26;border:1px solid var(--line);transition:.3s}
+.priv:hover{transform:translateY(-8px);box-shadow:0 28px 54px rgba(0,0,0,.5);border-color:rgba(244,201,93,.6)}
+.priv .ph{height:210px;overflow:hidden}.priv img{width:100%;height:100%;object-fit:cover;transition:.6s}.priv:hover img{transform:scale(1.08)}
+.priv .bd{padding:1.6rem}.priv h3{font-size:1.5rem;margin-bottom:.45rem}.priv p{color:#dccdbb;font-size:.95rem}
+.priv .cap{margin-top:1rem;color:var(--saf2);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+/* reserve + visit */
+.reserve-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+form{background:linear-gradient(160deg,var(--aub2),#1d0c26);border:1px solid var(--line);border-radius:24px;padding:2rem}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--saf2);margin-bottom:.45rem}
+input,select,textarea{width:100%;background:rgba(23,10,30,.65);border:1px solid var(--line);border-radius:12px;color:var(--cream);padding:.85rem 1rem;font:inherit;transition:.2s;color-scheme:dark}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--saf);box-shadow:0 0 0 3px rgba(233,168,32,.22)}
+.full{grid-column:1/-1}
+.stepper{display:flex;align-items:center;gap:.8rem;background:rgba(23,10,30,.65);border:1px solid var(--line);border-radius:12px;padding:.45rem .6rem}
+.stepper button{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--saf2);font-size:1.2rem;font-weight:800;transition:.2s}
+.stepper button:hover{background:var(--rust);color:#fff;border-color:var(--rust)}
+.stepper output{flex:1;text-align:center;font-weight:800}
+.visit{background:var(--paper);color:#2b1620;border-radius:24px;overflow:hidden;border:1px solid #ecd9bd}
+.visit .ph{height:190px}.visit .ph img{width:100%;height:100%;object-fit:cover}
+.visit .bd{padding:1.8rem}.visit h3{font-size:1.7rem;margin-bottom:1rem}
+.hrow{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px dashed #e3cba6;font-size:.95rem}
+.hrow b{color:var(--cinn)}
+.visit a.mail{color:var(--cinn);font-weight:800;word-break:break-all}
+footer{border-top:1px solid var(--line);padding:2.6rem 0;background:#120718}
+.foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;color:var(--mut);font-size:.9rem}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);background:var(--saf);color:#2a1503;font-weight:800;padding:1rem 1.6rem;border-radius:16px;box-shadow:0 24px 50px rgba(0,0,0,.5);z-index:99;transition:.45s cubic-bezier(.2,.9,.3,1.2);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}
+@media(max-width:900px){.links{display:none}.hero-grid,.chef,.reserve-grid{grid-template-columns:1fr}.strip,.priv-grid{grid-template-columns:1fr}.menu-grid{grid-template-columns:1fr}.chef .arch{height:420px}}
+@media(max-width:480px){
+ section{padding:3.6rem 0}.hero{padding-top:2.6rem}
+ .collage{gap:.55rem}.arch.a1{height:190px;margin-bottom:1.6rem}.arch.a2{height:300px}.arch.a3{height:165px;margin-bottom:2.8rem}
+ .arch figcaption{display:none}.fgrid{grid-template-columns:1fr}.hero-meta{gap:1.2rem}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.6rem;scrollbar-width:none}.tab{white-space:nowrap}
+ .dish img{width:60px;height:74px}form{padding:1.4rem}.btn{padding:.8rem 1.25rem}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.ticker-track{animation:none;flex-wrap:wrap;white-space:normal}}
+</style></head><body>
+<div class="demo-bar">Demo concept website — sample menu &amp; prices, not the restaurant's official site</div>
+<header id="hdr"><div class="wrap"><nav>
+<a class="logo" href="#top"><span class="mark">✦</span><span>Cinnamon<small>in the Souq · Manama</small></span></a>
+<div class="links"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#private">Private Dining</a><a href="#visit">Visit</a></div>
+<a class="btn" href="#reserve">Reserve a table</a>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap"><div class="hero-grid">
+<div>
+<span class="eyebrow">Bab Al Bahrain · Manama Souq</span>
+<h1>Breakfast where the <em>spice market</em> <span class="rust">wakes up.</span></h1>
+<p class="lede">Tucked by the old gateway of the Manama Souq, Cinnamon in the Souq serves Bahraini, French and English breakfasts — balaleet and karak beside croissants and eggs benedict — in a room scented with cinnamon, cardamom and saffron.</p>
+<div class="hero-cta"><a class="btn saf" href="#menu">Explore the sample menu</a><a class="btn ghost" href="#reserve">Book a table →</a></div>
+<div class="hero-meta">
+<div><b>3</b><span>Breakfast traditions</span></div>
+<div><b>7 days</b><span>Open every week*</span></div>
+<div><b>Bab Al</b><span>Bahrain gateway</span></div>
+</div>
+</div>
+<div class="collage" aria-hidden="false">
+<figure class="arch a1"><img data-para="18" src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop" alt="Colourful spice sacks at a souq market"><figcaption><span>✦</span> The spice stalls</figcaption></figure>
+<figure class="arch a2"><img data-para="-14" src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?q=80&w=1000&auto=format&fit=crop" alt="French toast with berries, served for breakfast"><figcaption><span>✦</span> French mornings</figcaption></figure>
+<figure class="arch a3"><img data-para="24" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="A cup of coffee with latte art"><figcaption><span>✦</span> Karak &amp; qahwa</figcaption></figure>
+</div>
+</div></div>
+<div class="ticker" aria-hidden="true"><div style="display:flex"><div class="ticker-track" id="tick1"></div><div class="ticker-track" id="tick2"></div></div></div>
+</div>
+<div class="pattern"></div>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Three tables, one souq</span><h2>One kitchen, <em>three mornings</em></h2><p>The concept in one line: the breakfasts Bahrain grew up with, the ones its cafés borrowed from Paris and London, and the spice market outside the door tying them together.</p></div>
+<div class="strip">
+<article class="card reveal"><div class="ic">🫖</div><h3>Bahraini</h3><p>Balaleet with saffron eggs, machboos-spiced beans, khubz from the tandoor and karak poured strong — the souq's own start to the day.</p></article>
+<article class="card reveal d1"><div class="ic">🥐</div><h3>French</h3><p>Flaky croissants, pain perdu with cinnamon sugar, café crème. A little Paris, five minutes from the gold souq.</p></article>
+<article class="card reveal d2"><div class="ic">🍳</div><h3>English</h3><p>The full works — eggs your way, grilled tomato, beans and toast — for slow weekends and hungry travellers.</p></article>
+</div></div></section>
+
+<section class="menu-sec" id="menu"><div class="pattern light" style="margin:-5.5rem 0 4rem"></div><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Sample menu · demo prices in BHD</span><h2>From the <em>souq</em> to the table</h2><p>A concept menu showing how the real one could be presented — dishes and prices are illustrative for this demo.</p></div>
+<div class="tabs" role="tablist" aria-label="Menu courses" id="tabs"></div>
+<div class="menu-grid" id="menuGrid" role="tabpanel"></div>
+<p class="menu-note">✦ Demo only — final dishes, allergen information and prices to be confirmed by the restaurant. Vegetarian and halal options can be flagged here in the live version.</p>
+</div></section>
+
+<section id="story"><div class="wrap"><div class="chef">
+<figure class="arch reveal"><img data-para="-12" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000&auto=format&fit=crop" alt="Warm restaurant dining room with wooden tables"></figure>
+<div class="reveal d1">
+<span class="eyebrow">Chef &amp; story</span>
+<h2>Named for the spice that <em>built the trade routes</em></h2>
+<p class="quote">“Every morning the souq arrives at our door — cinnamon bark, dried limes, saffron threads. We just put it on a plate.”</p>
+<p class="body">Bab Al Bahrain has welcomed traders since 1949, and the lanes behind it still trade in spices, pearls and gold. This demo imagines the restaurant's story told the way guests experience it: heritage first, menu second, with the chef's daily walk through the market as the thread.</p>
+<p class="body">In the live site this section would carry the real chef's name, photo and signature dishes — supplied by the restaurant, never invented.</p>
+<p class="sig">— The Cinnamon kitchen (demo copy)</p>
+<div class="pills"><span class="pill">Saffron</span><span class="pill">Cardamom</span><span class="pill">Dried lime</span><span class="pill">Cinnamon bark</span><span class="pill">Rose water</span></div>
+</div></div></div></section>
+
+<section class="private" id="private"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Gatherings</span><h2>Private dining, <em>souq style</em></h2><p>Concept packages for family breakfasts, majlis-style gatherings and small celebrations.</p></div>
+<div class="priv-grid">
+<article class="priv reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=900&auto=format&fit=crop" alt="Restaurant tables set for a group"></div><div class="bd"><h3>The Arch Room</h3><p>Breakfast majlis under arched niches, sharing platters of balaleet, foul and fresh khubz.</p><p class="cap">Demo · up to 14 guests</p></div></article>
+<article class="priv reveal d1"><div class="ph"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=900&auto=format&fit=crop" alt="Elegant plated dinner in low light"></div><div class="bd"><h3>Chef's Souq Table</h3><p>A guided tasting through the spice stalls — five courses built around one market basket.</p><p class="cap">Demo · up to 8 guests</p></div></article>
+<article class="priv reveal d2"><div class="ph"><img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=900&auto=format&fit=crop" alt="Celebration table with shared dishes"></div><div class="bd"><h3>Whole-House Mornings</h3><p>The full dining room for Eid breakfasts, birthdays and company mornings before the souq rush.</p><p class="cap">Demo · up to 40 guests</p></div></article>
+</div></div></section>
+
+<section id="reserve"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Reservations · demo form</span><h2>Save your seat <em>by the arch</em></h2><p>This form is a working demo — it shows the confirmation experience, but nothing is sent or booked.</p></div>
+<div class="reserve-grid">
+<form id="bookForm" class="reveal" novalidate>
+<div class="fgrid">
+<div><label for="name">Your name</label><input id="name" required placeholder="e.g. Fatima Al Khalifa" autocomplete="name"></div>
+<div><label for="phone">Phone / WhatsApp</label><input id="phone" required placeholder="+973 …" autocomplete="tel"></div>
+<div><label for="date">Date</label><input id="date" type="date" required></div>
+<div><label for="time">Time</label><select id="time"><option>8:00 AM</option><option>9:00 AM</option><option selected>10:00 AM</option><option>12:30 PM</option><option>6:30 PM</option><option>8:00 PM</option></select></div>
+<div><label>Guests</label><div class="stepper"><button type="button" id="minus" aria-label="Fewer guests">−</button><output id="guestsOut">2 guests</output><button type="button" id="plus" aria-label="More guests">+</button></div></div>
+<div><label for="area">Seating</label><select id="area"><option>Main dining room</option><option>By the arches</option><option>Private — Arch Room</option><option>Outdoor / souq view</option></select></div>
+<div class="full"><label for="notes">Notes (occasion, allergies…)</label><textarea id="notes" rows="3" placeholder="Anything we should know?"></textarea></div>
+<div class="full"><button class="btn saf" type="submit" style="width:100%;justify-content:center">Request this table (demo)</button></div>
+</div></form>
+
+<aside class="visit reveal d1" id="visit">
+<div class="ph"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=900&auto=format&fit=crop" alt="Grilled skewers over open flame"></div>
+<div class="bd"><h3>Hours &amp; location</h3>
+<div class="hrow"><span>Location</span><b>Bab Al Bahrain, Manama Souq</b></div>
+<div class="hrow"><span>Mon – Thu*</span><b>8:00 AM – 10:00 PM</b></div>
+<div class="hrow"><span>Fri – Sat*</span><b>8:00 AM – 11:00 PM</b></div>
+<div class="hrow"><span>Sunday*</span><b>9:00 AM – 9:00 PM</b></div>
+<div class="hrow"><span>Email</span><a class="mail" href="mailto:cinnamonbahrain@gmail.com">cinnamonbahrain@gmail.com</a></div>
+<p style="margin-top:1rem;font-size:.86rem;color:#8a6a52">*Demo hours — to be replaced with the restaurant's real opening times and a Google Maps pin in the live version.</p>
+<a class="btn" href="mailto:cinnamonbahrain@gmail.com" style="margin-top:1.2rem">Email the restaurant</a>
+</div></aside>
+</div></div></section>
+</main>
+<div class="pattern"></div>
+<footer><div class="wrap foot">
+<div><strong class="serif" style="color:var(--cream);font-size:1.2rem">Cinnamon in the Souq</strong><br>Bab Al Bahrain · Manama · Bahrain</div>
+<div>Demo concept prepared for presentation.<br>Sample menu &amp; prices — not an official website.</div>
+<div><a href="mailto:cinnamonbahrain@gmail.com">cinnamonbahrain@gmail.com</a></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ticker */
+const spices=['Cinnamon bark','Saffron threads','Green cardamom','Dried lime','Baharat','Rose water','Smoked paprika','Star anise','Turmeric','Cloves'];
+const tickHTML=spices.map(s=>`<span>${s}</span><i>✦</i>`).join('');
+$('#tick1').innerHTML=tickHTML;$('#tick2').innerHTML=tickHTML;
+/* menu data — demo */
+const IMG={
+ balaleet:'photo-1631515243349-e0cb75fb8d3a',eggs:'photo-1525351484163-7529414344d8',toast:'photo-1484723091739-30a097e8f929',
+ coffee:'photo-1495474472287-4d71bcdd2085',grill:'photo-1555939594-58d7cb561ad1',plate:'photo-1546833999-b9f581a1996d',
+ bowl:'photo-1540189549336-e6e99c629fe0',curry:'photo-1565557623262-b51c2513a641',samosa:'photo-1601050690597-df0568f70950',
+ table:'photo-1504674900247-0877df9cc836',beans:'photo-1547592180-85f173990554',cake:'photo-1551024506-0bccd828d307'};
+const u=id=>`https://images.unsplash.com/${IMG[id]}?q=80&w=400&auto=format&fit=crop`;
+const MENU={
+ 'Bahraini Breakfast':[
+  ['Balaleet','Saffron-sweet vermicelli, cardamom eggs, rose water','3.500','balaleet','House signature'],
+  ['Foul & Khubz','Slow fava beans, cumin, olive oil, tandoor bread','2.800','beans',''],
+  ['Shakshuka Souq Style','Eggs poached in spiced tomato, dried lime, herbs','3.200','eggs','Vegetarian'],
+  ['Machboos Breakfast Bowl','Spiced rice, shredded chicken, crispy onions','4.000','curry','']],
+ 'French':[
+  ['Pain Perdu','Cinnamon brioche, caramelised banana, date syrup','3.800','toast','House signature'],
+  ['Croissant Basket','Butter & almond croissants, jam, café crème','3.000','table',''],
+  ['Eggs Benedict','Poached eggs, hollandaise, toasted muffin','4.200','eggs',''],
+  ['Crêpes Suzette','Orange, saffron butter, toasted almonds','3.600','cake','']],
+ 'English':[
+  ['The Full Souq','Eggs, beans, grilled tomato, mushrooms, toast','4.500','plate','Most ordered'],
+  ['Avocado & Egg Toast','Sourdough, smashed avocado, chilli, poached egg','3.400','bowl','Vegetarian'],
+  ['Buttermilk Pancakes','Honey, berries, cinnamon dust','3.300','toast',''],
+  ['Porridge & Dates','Oats, Bahraini dates, pistachio, milk','2.500','bowl','']],
+ 'Mains & Grill':[
+  ['Chicken Tikka Skewers','Charcoal-grilled, baharat, garlic toum','5.500','grill',''],
+  ['Hammour Sayadiya','Gulf fish, caramelised onion rice, tamarind','7.000','plate','Catch of the day'],
+  ['Lamb Ouzi (for two)','Slow lamb, spiced rice, nuts, yoghurt','12.000','curry','Sharing'],
+  ['Samosa Plate','Vegetable & cheese samosas, mint chutney','2.200','samosa','Vegetarian']],
+ 'Sweets & Qahwa':[
+  ['Umm Ali','Baked pastry, milk, pistachio, cinnamon','2.800','cake','House signature'],
+  ['Date Pudding','Warm date cake, salted caramel, cream','3.000','cake',''],
+  ['Arabic Qahwa','Cardamom coffee, dates on the side','1.500','coffee',''],
+  ['Karak Chai','Strong spiced tea, evaporated milk','1.200','coffee','']]};
+const tabsEl=$('#tabs'),grid=$('#menuGrid');
+Object.keys(MENU).forEach((k,i)=>{
+ const b=document.createElement('button');b.className='tab';b.textContent=k;b.setAttribute('role','tab');
+ b.setAttribute('aria-selected',i===0);b.onclick=()=>select(k,b);tabsEl.appendChild(b);});
+function render(k){
+ grid.innerHTML=MENU[k].map(([n,d,p,img,tag])=>`<article class="dish"><img src="${u(img)}" alt="${n}" loading="lazy">
+  <div style="flex:1"><h3>${n}<span class="dots"></span><span class="price">BD ${p}</span></h3><p>${d}</p>${tag?`<span class="tag">${tag}</span>`:''}</div></article>`).join('');
+ grid.classList.remove('anim');void grid.offsetWidth;grid.classList.add('anim');}
+function select(k,btn){$$('.tab').forEach(t=>t.setAttribute('aria-selected',t===btn));render(k);}
+render(Object.keys(MENU)[0]);
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+$$('.reveal').forEach(el=>io.observe(el));
+/* header + parallax */
+addEventListener('scroll',()=>{$('#hdr').classList.toggle('scrolled',scrollY>30)},{passive:true});
+if(!reduced){
+ const layers=$$('[data-para]');let ticking=false;
+ const move=()=>{layers.forEach(img=>{const r=img.parentElement.getBoundingClientRect();
+   const off=(r.top+r.height/2-innerHeight/2)/innerHeight* +img.dataset.para;
+   img.style.transform=`scale(1.14) translateY(${off.toFixed(1)}px)`});ticking=false};
+ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(move)}},{passive:true});move();}
+/* reservation demo */
+let guests=2;const out=$('#guestsOut');
+const setG=n=>{guests=Math.min(20,Math.max(1,n));out.textContent=guests+(guests===1?' guest':' guests')};
+$('#plus').onclick=()=>setG(guests+1);$('#minus').onclick=()=>setG(guests-1);
+const dateEl=$('#date');dateEl.min=new Date().toISOString().slice(0,10);
+let toastTimer;
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');
+ clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),5200);}
+$('#bookForm').addEventListener('submit',e=>{e.preventDefault();
+ const name=$('#name').value.trim(),phone=$('#phone').value.trim();
+ if(!name||!phone||!dateEl.value){toast('Please add your name, phone and a date — demo form, nothing is sent.');return;}
+ const nice=new Date(dateEl.value+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ toast(`✦ Demo request noted, ${name.split(' ')[0]} — ${guests} guest${guests>1?'s':''}, ${nice} at ${$('#time').value}. (Concept only — no booking was made.)`);
+ e.target.reset();setG(2);});
+</script></body></html>

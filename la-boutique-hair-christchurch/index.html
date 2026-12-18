@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Boutique Hair — Demo Concept | Christchurch</title><meta name="description" content="Demo concept salon website for La Boutique Hair, Christchurch, New Zealand. Sample services and prices.">
+<link rel="preconnect" href="https://images.unsplash.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Jost,system-ui,sans-serif;background:#faf6f1;color:#221a17;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.demo{background:#221a17;color:#f3d9c8;text-align:center;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;padding:.6rem 1rem}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);background:rgba(250,246,241,.9);backdrop-filter:blur(14px);border-bottom:1px solid #221a1722}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600}.logo em{color:#b06a4a}nav{display:flex;gap:1.6rem;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}nav a:hover{color:#b06a4a}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;background:#221a17;color:#faf6f1;padding:.95rem 1.7rem;border-radius:999px;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;font-weight:600;border:1px solid #221a17;cursor:pointer;transition:.3s;font-family:inherit}.btn:hover{background:#b06a4a;border-color:#b06a4a;transform:translateY(-3px)}.btn.line{background:transparent;color:#221a17}.btn.line:hover{color:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:92svh}
+.hero-copy{padding:clamp(2.5rem,6vw,5.5rem);display:flex;flex-direction:column;justify-content:center}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:#b06a4a;font-weight:600}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(4rem,9vw,7.8rem);line-height:.92;margin:1.2rem 0}h1 em{color:#b06a4a}
+.lede{font-size:1.13rem;line-height:1.8;color:#5c4a42;max-width:30rem}.cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+.hero-note{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid #221a1726;display:flex;gap:2.2rem;flex-wrap:wrap;color:#5c4a42}.hero-note b{font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:#221a17;display:block}
+.collage{position:relative;background:#ead9cb;overflow:hidden;min-height:560px}
+.collage .main{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;transform:translateY(var(--py,0))}
+.collage .small{position:absolute;left:1.4rem;bottom:1.4rem;width:42%;height:44%;object-fit:cover;border:8px solid #faf6f1;border-radius:1rem;transform:rotate(-4deg);box-shadow:0 25px 50px #221a1744;transition:.4s}.collage .small:hover{transform:rotate(0) scale(1.03)}
+.stamp{position:absolute;top:1.4rem;right:1.4rem;width:118px;height:118px;border:1px solid #faf6f1;border-radius:50%;color:#fff;display:grid;place-items:center;text-align:center;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;padding:1rem;animation:spin 16s linear infinite;background:#221a1733;backdrop-filter:blur(4px)}@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{overflow:hidden;border-block:1px solid #221a1726;padding:1rem 0;background:#fff}.track{display:flex;width:max-content;gap:3rem;animation:scroll 26s linear infinite;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;white-space:nowrap;color:#8a6a5c}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:clamp(4rem,8vw,6.5rem) clamp(1rem,5vw,4rem)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:2.6rem}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(3rem,6.5vw,5.2rem);line-height:.95}h2 em{color:#b06a4a}.sec-head p{line-height:1.8;color:#5c4a42;max-width:27rem;justify-self:end}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}.tab{padding:.7rem 1.3rem;border-radius:999px;border:1px solid #221a1744;background:transparent;font:inherit;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;font-weight:600;cursor:pointer;transition:.25s}.tab.active,.tab:hover{background:#221a17;color:#faf6f1}
+.price-list{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem}.service{padding:1.35rem 0;border-bottom:1px solid #221a1722;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;transition:.25s}.service:hover{padding-left:.7rem;border-color:#b06a4a}
+.service h3{font-family:"Cormorant Garamond",serif;font-size:1.65rem;font-weight:600}.service p{color:#6d584e;line-height:1.65;margin-top:.3rem;font-size:.95rem}.service .from{text-align:right}.service .from small{display:block;letter-spacing:.18em;text-transform:uppercase;font-size:.65rem;color:#b06a4a}.service .from b{font-family:"Cormorant Garamond",serif;font-size:1.7rem}
+.pick{margin-top:.6rem;background:none;border:0;border-bottom:1px solid #b06a4a;color:#b06a4a;font:inherit;font-weight:600;cursor:pointer;padding:0}.pick:hover{color:#221a17}
+.editorial{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center;background:#221a17;color:#faf6f1;margin:0 clamp(.6rem,2vw,2rem);border-radius:2.5rem}
+.editorial img{height:560px;width:100%;object-fit:cover;border-radius:12rem 12rem 1.5rem 1.5rem}
+.editorial p{line-height:1.85;color:#e3d2c6;margin-top:1.2rem;max-width:30rem}.editorial h2 em{color:#e0a37f}
+.steps{display:grid;gap:1rem;margin-top:2rem}.step{display:flex;gap:1.2rem;align-items:start;background:#ffffff10;border:1px solid #ffffff22;border-radius:1.2rem;padding:1.1rem 1.3rem}.step b{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.8rem;color:#e0a37f}.step span{line-height:1.65;color:#e3d2c6}
+.stylists{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.stylist{background:#fff;border-radius:1.6rem;overflow:hidden;border:1px solid #221a171a;transition:.35s}.stylist:hover{transform:translateY(-8px);box-shadow:0 25px 45px #b06a4a2b}
+.stylist img{height:340px;width:100%;object-fit:cover;filter:saturate(.92)}.stylist div{padding:1.4rem}.stylist h3{font-family:"Cormorant Garamond",serif;font-size:1.8rem}.stylist .role{letter-spacing:.2em;text-transform:uppercase;font-size:.7rem;color:#b06a4a;font-weight:600;margin:.3rem 0 .7rem}.stylist p{color:#6d584e;line-height:1.65;font-size:.94rem}
+.booking{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.booking-visual{position:relative}.booking-visual img{height:620px;width:100%;object-fit:cover;border-radius:1.6rem}
+.booking-visual figcaption{position:absolute;left:1.2rem;right:1.2rem;bottom:1.2rem;background:rgba(250,246,241,.94);border-radius:1.1rem;padding:1.2rem 1.4rem;line-height:1.6;color:#5c4a42}.booking-visual figcaption b{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:#221a17}
+form{display:grid;gap:1rem}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}label{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#8a6a5c;display:grid;gap:.45rem}
+input,select,textarea{width:100%;padding:.95rem 1rem;border-radius:.9rem;border:1px solid #221a1733;background:#fff;color:#221a17;font:inherit;text-transform:none;letter-spacing:0}input:focus,select:focus,textarea:focus{outline:2px solid #b06a4a}
+.chips{display:flex;gap:.55rem;flex-wrap:wrap}.chip{padding:.6rem 1rem;border-radius:999px;border:1px solid #221a1744;background:#fff;cursor:pointer;font:inherit;font-weight:600;transition:.2s}.chip.active,.chip:hover{background:#b06a4a;color:#fff;border-color:#b06a4a}
+.confirm{display:none;background:#eef6ee;border:1px solid #5d8a5d;padding:1.25rem;border-radius:1rem;line-height:1.7}.confirm.show{display:block;animation:pop .45s}@keyframes pop{from{transform:scale(.96);opacity:0}}
+footer{padding:3rem clamp(1rem,5vw,4rem);border-top:1px solid #221a1722;display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;color:#6d584e;line-height:1.75}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .85s,transform .85s}.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){nav{display:none}.hero,.sec-head,.editorial,.booking{grid-template-columns:1fr}.collage{min-height:62svh;order:-1}.price-list,.stylists{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.sec-head p{justify-self:start}.editorial img,.booking-visual img{height:380px}h1{font-size:4.2rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo">Demo concept — sample services / prices · Not the live business website</div>
+<header><a class="logo" href="#">La Boutique <em>Hair</em></a><nav><a href="#services">Services</a><a href="#stylists">Stylists</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book online</a></header>
+<main>
+<div class="hero"><div class="hero-copy reveal"><p class="eyebrow">Hair salon · Christchurch, New Zealand</p><h1>Beautiful<br>hair, <em>quietly</em><br>considered.</h1>
+<p class="lede">A calm, editorial demo concept for La Boutique Hair — services and sample prices up front, stylist profiles, and online booking in under a minute.</p>
+<div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn line" href="#services">View sample prices</a></div>
+<div class="hero-note"><div><b>Demo</b>Sample services &amp; prices</div><div><b>NZ$</b>New Zealand dollars shown</div><div><b>Online</b>Booking form concept</div></div></div>
+<div class="collage"><img class="main" id="heroImg" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1500&q=85&auto=format&fit=crop" alt="Bright hair salon interior">
+<img class="small" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800&q=80&auto=format&fit=crop" alt="Hair washing at a salon basin">
+<div class="stamp">La Boutique · Christchurch · Demo ·</div></div></div>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Cut &amp; finish — Colour — Balayage — Treatments — Occasion styling —&nbsp;</span><span>Cut &amp; finish — Colour — Balayage — Treatments — Occasion styling —&nbsp;</span></div></div>
+
+<section id="services"><div class="sec-head reveal"><h2>Services<br>&amp; <em>sample prices</em></h2><p>Demo concept — sample services/prices only, in NZ$. Choose a category, then tap “Book this” to carry the service into the booking form.</p></div>
+<div class="tabs"><button class="tab active" data-cat="cut">Cut &amp; Style</button><button class="tab" data-cat="colour">Colour</button><button class="tab" data-cat="care">Treatments</button></div>
+<div class="price-list" id="priceList"></div></section>
+
+<section class="editorial"><img class="reveal" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=1200&q=85&auto=format&fit=crop" alt="Stylist finishing hair and makeup">
+<div class="reveal"><p class="eyebrow" style="color:#e0a37f">The appointment, reimagined</p><h2 style="margin-top:1rem">No phone tag.<br><em>Just book.</em></h2>
+<p>This concept shows how a boutique salon can turn Instagram browsers into booked clients: clear services, honest sample pricing, and a booking form that asks only what matters.</p>
+<div class="steps"><div class="step"><b>1</b><span><strong>Choose a service</strong> — with a sample “from” price before you commit.</span></div>
+<div class="step"><b>2</b><span><strong>Pick a stylist &amp; time</strong> — or choose “first available”.</span></div>
+<div class="step"><b>3</b><span><strong>Confirm in seconds</strong> — the live version can email or text a reminder.</span></div></div></div></section>
+
+<section id="stylists"><div class="sec-head reveal"><h2>Meet the<br><em>stylists</em></h2><p>Sample profiles for layout only — names, photos and specialties are placeholders to be replaced with the salon’s real team.</p></div>
+<div class="stylists">
+<article class="stylist reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80&auto=format&fit=crop" alt="Sample stylist portrait placeholder"><div><h3>Sample Stylist One</h3><p class="role">Sample profile · Colour placeholder</p><p>Placeholder bio — the live site would introduce this stylist’s real specialties and favourite services here.</p></div></article>
+<article class="stylist reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80&auto=format&fit=crop" alt="Sample stylist portrait placeholder"><div><h3>Sample Stylist Two</h3><p class="role">Sample profile · Cutting placeholder</p><p>Placeholder bio — real qualifications and experience would be confirmed by the salon before launch.</p></div></article>
+<article class="stylist reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800&q=80&auto=format&fit=crop" alt="Sample stylist portrait placeholder"><div><h3>Sample Stylist Three</h3><p class="role">Sample profile · Styling placeholder</p><p>Placeholder bio — clients could book directly with this stylist from the form below.</p></div></article></div></section>
+
+<section id="book" class="booking"><figure class="booking-visual reveal"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=1200&q=85&auto=format&fit=crop" alt="Hair styling detail in a salon">
+<figcaption><b>Before you book</b><br>Sample prices are “from” prices for this demo. A consultation confirms the final service and price in the live version.</figcaption></figure>
+<div class="reveal"><p class="eyebrow">Online booking</p><h2 style="margin:1rem 0">Reserve<br><em>your chair.</em></h2>
+<form id="bookForm"><div class="grid2"><label>Your name<input required name="name" placeholder="Full name"></label><label>Mobile<input required name="phone" type="tel" placeholder="02x …"></label></div>
+<label>Service<select name="service" id="serviceSelect"></select></label>
+<label>Stylist<select name="stylist"><option>First available</option><option>Sample Stylist One</option><option>Sample Stylist Two</option><option>Sample Stylist Three</option></select></label>
+<div class="grid2"><label>Date<input required name="date" type="date"></label><label>Preferred time</label></div>
+<div class="chips" id="timeChips"></div>
+<label>Notes<textarea name="notes" rows="3" placeholder="Hair history, inspiration, sensitivities…"></textarea></label>
+<button class="btn" type="submit">Request booking (demo)</button><div class="confirm" id="bookConfirm"></div></form></div></section>
+</main>
+<footer><div><div class="logo">La Boutique <em>Hair</em></div><p>Christchurch, New Zealand<br>Demo concept — sample services/prices.</p></div>
+<p>Address, hours &amp; phone to be confirmed<br>by the salon before launch.</p><p><a href="#services">Services</a> · <a href="#stylists">Stylists</a> · <a href="#book">Book</a></p></footer>
+<script>
+const SERVICES={
+cut:[["Cut & Finish (sample)","Consultation, wash, precision cut and blow-dry finish — sample description.",75],["Restyle (sample)","A bigger change with extra consultation time — sample service.",95],["Blow Wave (sample)","Wash and smooth or bouncy blow-dry styling — sample service.",55],["Fringe Trim (sample)","A quick fringe refresh between appointments — sample service.",15]],
+colour:[["Full Colour (sample)","All-over colour concept with gloss finish — sample service.",140],["Half Head Foils (sample)","Foils through the top and sides — sample service.",160],["Balayage (sample)","Hand-painted lightening concept with toner — sample service.",220],["Toner & Gloss (sample)","Refresh tone and shine between colour visits — sample service.",65]],
+care:[["Repair Treatment (sample)","In-salon strengthening treatment concept — sample service.",45],["Scalp Ritual (sample)","Cleanse, massage and treatment concept — sample service.",60],["Occasion Styling (sample)","Up-styling concept for events — sample service.",90],["Bridal Trial (sample)","Trial styling concept before the day — sample service.",110]]};
+const list=document.getElementById('priceList'),select=document.getElementById('serviceSelect');
+select.innerHTML=Object.values(SERVICES).flat().map(s=>`<option>${s[0]} — from NZ$${s[2]}</option>`).join('');
+function render(cat){list.innerHTML=SERVICES[cat].map(s=>`<article class="service"><div><h3>${s[0]}</h3><p>${s[1]}</p><button class="pick" data-service="${s[0]} — from NZ$${s[2]}">Book this →</button></div><div class="from"><small>From</small><b>NZ$${s[2]}</b></div></article>`).join('');
+list.querySelectorAll('.pick').forEach(b=>b.onclick=()=>{select.value=b.dataset.service;document.getElementById('book').scrollIntoView({behavior:'smooth'})});}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');render(t.dataset.cat)});render('cut');
+let chosenTime='10:00';const chips=document.getElementById('timeChips');
+["9:00","10:00","11:30","13:00","14:30","16:00"].forEach(t=>{const b=document.createElement('button');b.type='button';b.className='chip'+(t===chosenTime?' active':'');b.textContent=t;b.onclick=()=>{chosenTime=t;chips.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active')};chips.appendChild(b)});
+document.getElementById('bookForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const c=document.getElementById('bookConfirm');
+c.innerHTML=`<b>Demo booking request received ✓</b><br>Thanks ${f.get('name')} — ${f.get('service')} with ${f.get('stylist')} on ${f.get('date')} at ${chosenTime}.<br><small>Demo only: no appointment was sent to the salon.</small>`;c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'})};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{document.getElementById('heroImg').style.setProperty('--py',(-Math.min(scrollY*.08,60))+'px')},{passive:true});
+</script></body></html>

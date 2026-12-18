@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Kingfisher Cafe — Bristol | Demo Concept</title>
+<meta name="description" content="Demo concept website for The Kingfisher Cafe, an independent, locally focused cafe and venue at 46 High Street, Bristol. Sample menu and prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f8f1df; --paper2:#fdf9ee; --ink:#17302e; --teal:#0e3f3c; --teal2:#14665f;
+  --orange:#e86a17; --orange2:#f59a3c; --line:rgba(14,63,60,.18);
+  --serif:"Fraunces",Georgia,serif; --sans:"Archivo",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55;overflow-x:hidden}
+::selection{background:var(--orange);color:#fff}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+
+/* grain + demo badge */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.35;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.demo-badge{position:fixed;left:14px;bottom:14px;z-index:70;background:var(--teal);color:var(--paper2);
+ font-size:.72rem;font-weight:600;letter-spacing:.04em;padding:.5rem .8rem;border-radius:999px;box-shadow:0 10px 28px rgba(14,63,60,.35)}
+.demo-badge b{color:var(--orange2)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(248,241,223,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.logo-mark{width:40px;height:40px;border-radius:50%;background:var(--teal);display:grid;place-items:center;flex:none;transition:transform .5s var(--ease)}
+.logo:hover .logo-mark{transform:rotate(-12deg) scale(1.06)}
+.logo-mark svg{width:24px;height:24px}
+.logo span{font-family:var(--serif);font-weight:900;font-size:1.12rem;line-height:1;color:var(--teal)}
+.logo small{display:block;font-family:var(--sans);font-weight:600;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-top:.2rem}
+.links{display:flex;gap:1.7rem;align-items:center}
+.links a{text-decoration:none;font-weight:600;font-size:.92rem;position:relative;padding:.2rem 0}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.links a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;
+ padding:.8rem 1.45rem;border-radius:999px;border:0;cursor:pointer;font-family:var(--sans);font-size:.95rem;
+ box-shadow:0 12px 26px rgba(232,106,23,.35);transition:box-shadow .35s,background .35s;will-change:transform}
+.btn:hover{background:#d35d10;box-shadow:0 18px 34px rgba(232,106,23,.45)}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal);box-shadow:none}
+.btn.ghost:hover{background:var(--teal);color:var(--paper2)}
+.btn.small{padding:.6rem 1.15rem;font-size:.88rem}
+
+/* hero */
+.hero{position:relative;padding:clamp(2.4rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);overflow:hidden}
+.hero::after{content:"KINGFISHER";position:absolute;right:-.5rem;top:2.2rem;font-family:var(--serif);font-weight:900;
+ font-size:clamp(4rem,11vw,9.5rem);letter-spacing:.02em;color:transparent;-webkit-text-stroke:1px rgba(14,63,60,.14);
+ writing-mode:vertical-rl;pointer-events:none;line-height:1}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--teal2)}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--orange)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;margin-top:1.2rem}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(3rem,7.6vw,6.2rem);line-height:.96;letter-spacing:-.015em;color:var(--teal)}
+h1 em{font-style:italic;font-weight:600;color:var(--orange)}
+h1 .thin{display:block;font-weight:400;font-style:italic;font-size:.52em;color:var(--ink);margin-top:.35rem}
+.lede{font-size:clamp(1.02rem,1.6vw,1.18rem);max-width:34rem;margin:1.5rem 0 2rem;color:#33514d}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center}
+.hero-meta{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.hero-meta div b{font-family:var(--serif);font-size:1.35rem;color:var(--teal);display:block;line-height:1.1}
+.hero-meta div span{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#5b726d;font-weight:600}
+
+/* collage */
+.collage{position:relative;min-height:560px}
+.collage figure{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 60px rgba(14,63,60,.28)}
+.collage figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.2s var(--ease)}
+.collage figure:hover img{transform:scale(1.2) rotate(.6deg)}
+.c-main{width:72%;height:78%;right:0;top:0;z-index:2}
+.c-two{width:46%;height:44%;left:0;bottom:6%;z-index:3;border:6px solid var(--paper)}
+.c-three{width:34%;height:30%;left:6%;top:-2%;z-index:1;transform:rotate(-4deg)}
+.stamp{position:absolute;z-index:4;right:4%;bottom:2%;width:118px;height:118px;border-radius:50%;background:var(--orange);color:#fff;
+ display:grid;place-items:center;text-align:center;font-family:var(--serif);font-style:italic;font-size:.92rem;line-height:1.25;padding:1rem;
+ transform:rotate(8deg);box-shadow:0 18px 36px rgba(232,106,23,.45);animation:bob 5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(5deg) translateY(-9px)}}
+.tag-card{position:absolute;z-index:4;left:-2%;bottom:52%;background:var(--paper2);border:1px solid var(--line);border-radius:14px;
+ padding:.75rem 1rem;box-shadow:0 18px 38px rgba(14,63,60,.18);transform:rotate(-3deg)}
+.tag-card b{font-family:var(--serif);color:var(--teal)}
+.tag-card span{display:block;font-size:.78rem;color:#5b726d}
+
+/* marquee */
+.marquee{background:var(--teal);color:var(--paper);overflow:hidden;padding:.95rem 0;transform:rotate(-1.1deg) scale(1.02)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--serif);font-style:italic;font-size:1.25rem;padding:0 1.4rem;white-space:nowrap}
+.marquee-track i{color:var(--orange2);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(3.6rem,8vw,6.5rem) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+h2{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.02;color:var(--teal);margin-top:.7rem}
+h2 em{font-style:italic;font-weight:600;color:var(--orange)}
+.sec-head p{max-width:26rem;color:#44625d}
+
+/* specials strip */
+.specials{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.special{background:var(--paper2);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.special:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:0 26px 48px rgba(14,63,60,.2)}
+.special .ph{height:190px;overflow:hidden}
+.special .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.special:hover .ph img{transform:scale(1.1)}
+.special .body{padding:1.3rem 1.4rem 1.5rem}
+.special .day{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.special h3{font-family:var(--serif);font-size:1.45rem;color:var(--teal);margin:.35rem 0 .4rem}
+.special p{font-size:.94rem;color:#44625d}
+
+/* menu */
+.menu-sec{background:var(--teal);color:var(--paper);border-radius:clamp(24px,4vw,44px);margin:0 clamp(.6rem,2vw,1.6rem);padding:clamp(3.4rem,7vw,5.5rem) 0;position:relative;overflow:hidden}
+.menu-sec::before{content:"MENU";position:absolute;left:-1rem;bottom:-2.6rem;font-family:var(--serif);font-weight:900;font-size:clamp(6rem,16vw,13rem);
+ color:transparent;-webkit-text-stroke:1px rgba(248,241,223,.13);line-height:1;pointer-events:none}
+.menu-sec h2{color:var(--paper)} .menu-sec .eyebrow{color:var(--orange2)} .menu-sec .sec-head p{color:#bcd4cf}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.2rem;position:relative;z-index:2}
+.tab{background:transparent;color:var(--paper);border:1.5px solid rgba(248,241,223,.4);border-radius:999px;padding:.65rem 1.35rem;
+ font-family:var(--sans);font-weight:700;font-size:.92rem;cursor:pointer;transition:all .35s var(--ease)}
+.tab:hover{border-color:var(--orange2);transform:translateY(-2px)}
+.tab[aria-selected="true"]{background:var(--orange);border-color:var(--orange);color:#fff;box-shadow:0 12px 26px rgba(232,106,23,.4)}
+.menu-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);position:relative;z-index:2;align-items:start}
+.menu-list{list-style:none}
+.menu-item{display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:baseline;padding:1.05rem .6rem;border-bottom:1px solid rgba(248,241,223,.16);
+ cursor:pointer;border-radius:10px;transition:background .3s,transform .3s var(--ease)}
+.menu-item:hover,.menu-item.active{background:rgba(248,241,223,.07);transform:translateX(8px)}
+.menu-item .no{font-family:var(--serif);font-style:italic;color:var(--orange2);font-size:.95rem}
+.menu-item h3{font-family:var(--serif);font-size:1.28rem;font-weight:600;line-height:1.2}
+.menu-item p{font-size:.88rem;color:#bcd4cf;margin-top:.15rem;max-width:30rem}
+.menu-item .price{font-family:var(--serif);font-size:1.2rem;color:var(--orange2);white-space:nowrap}
+.menu-item .thumb{display:none}
+.preview{position:sticky;top:110px;border-radius:22px;overflow:hidden;box-shadow:0 34px 64px rgba(0,0,0,.4);aspect-ratio:4/5;background:#0a2e2b}
+.preview img{width:100%;height:100%;object-fit:cover;transition:opacity .45s var(--ease),transform 1.4s var(--ease)}
+.preview figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.6rem 1.4rem 1.2rem;color:#fff;
+ background:linear-gradient(transparent,rgba(6,32,30,.88));font-family:var(--serif);font-style:italic;font-size:1.15rem}
+.preview.swap img{opacity:.15;transform:scale(1.08)}
+.menu-note{margin-top:1.6rem;font-size:.85rem;color:#9dbcb5;position:relative;z-index:2}
+.panel{display:none}.panel.on{display:block;animation:panelIn .55s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.story-ph{position:relative}
+.story-ph .main{border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 34px 64px rgba(14,63,60,.28)}
+.story-ph .main img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.story-ph .inset{position:absolute;right:-7%;bottom:-7%;width:52%;aspect-ratio:1;border-radius:18px;overflow:hidden;border:7px solid var(--paper);box-shadow:0 24px 48px rgba(14,63,60,.3)}
+.story-ph .inset img{width:100%;height:100%;object-fit:cover}
+.story-copy p{color:#3d5a55;margin-bottom:1.1rem;max-width:36rem}
+.story-copy p b{color:var(--teal)}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.8rem}
+.value{border-top:2px solid var(--orange);padding-top:.8rem}
+.value h3{font-family:var(--serif);color:var(--teal);font-size:1.12rem;margin-bottom:.25rem}
+.value p{font-size:.9rem;margin:0}
+
+/* visit + booking */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:stretch}
+.visit-card{background:var(--paper2);border:1px solid var(--line);border-radius:24px;padding:clamp(1.6rem,3.5vw,2.4rem);
+ transition:transform .5s var(--ease),box-shadow .5s}
+.visit-card:hover{transform:translateY(-6px);box-shadow:0 28px 52px rgba(14,63,60,.18)}
+.visit-card h3{font-family:var(--serif);font-size:1.7rem;color:var(--teal);margin-bottom:1.1rem}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.hours li.today{font-weight:700;color:var(--orange)}
+.hours li.today::after{content:"today";font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:var(--orange);color:#fff;border-radius:999px;padding:.15rem .55rem;align-self:center}
+.addr{margin-top:1.3rem;color:#44625d}
+.addr b{color:var(--teal)}
+.addr a{color:var(--orange);font-weight:700;text-decoration:none;border-bottom:2px solid transparent;transition:border-color .3s}
+.addr a:hover{border-color:var(--orange)}
+form label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal2);margin-bottom:.4rem}
+form input,form select{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:#fff;
+ font-family:var(--sans);font-size:1rem;color:var(--ink);transition:border-color .3s,box-shadow .3s}
+form input:focus,form select:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 4px rgba(232,106,23,.16)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.f-group{margin-bottom:1.05rem}
+.guests{display:flex;align-items:center;gap:1rem}
+.guests button{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--teal);background:transparent;color:var(--teal);
+ font-size:1.25rem;cursor:pointer;transition:all .25s;flex:none}
+.guests button:hover{background:var(--teal);color:#fff;transform:scale(1.08)}
+.guests output{font-family:var(--serif);font-size:1.5rem;color:var(--teal);min-width:2ch;text-align:center}
+.form-note{font-size:.82rem;color:#6a837d;margin-top:.9rem}
+
+/* footer */
+footer{background:var(--teal);color:#cfe2dd;padding:3.4rem 0 6.5rem;margin-top:2rem}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:flex-start}
+footer .big{font-family:var(--serif);font-weight:900;font-size:clamp(2rem,5vw,3.4rem);color:var(--paper);line-height:1.05}
+footer .big em{color:var(--orange2);font-style:italic;font-weight:600}
+footer a{color:var(--orange2);text-decoration:none;font-weight:600}
+footer a:hover{text-decoration:underline}
+.foot-meta{font-size:.9rem;line-height:1.9}
+.foot-base{border-top:1px solid rgba(248,241,223,.18);margin-top:2.4rem;padding-top:1.4rem;font-size:.82rem;color:#9dbcb5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);z-index:80;background:var(--teal);color:var(--paper2);
+ padding:1rem 1.4rem;border-radius:16px;box-shadow:0 26px 54px rgba(14,63,60,.45);max-width:min(92vw,480px);text-align:center;
+ transition:transform .6s var(--ease)}
+.toast.show{transform:translate(-50%,0)}
+.toast b{color:var(--orange2);font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:.2rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-delay="1"]{transition-delay:.12s}.reveal[data-delay="2"]{transition-delay:.24s}.reveal[data-delay="3"]{transition-delay:.36s}
+
+@media(max-width:900px){
+  .links a:not(.btn){display:none}
+  .hero-grid,.menu-grid,.story-grid,.visit-grid{grid-template-columns:1fr}
+  .collage{min-height:430px;margin-top:.5rem}
+  .specials{grid-template-columns:1fr}
+  .preview{display:none}
+  .menu-item{grid-template-columns:52px 1fr auto;align-items:center}
+  .menu-item .no{display:none}
+  .menu-item .thumb{display:block;width:52px;height:52px;border-radius:12px;object-fit:cover}
+  .menu-item:hover{transform:none}
+  .story-ph .inset{right:0}
+  .tag-card{left:0}
+  .hero::after{display:none}
+}
+@media(max-width:430px){
+  .f-row{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+  .collage{min-height:380px}
+  .stamp{width:96px;height:96px;font-size:.8rem}
+  .hero-meta{gap:1.2rem}
+  .demo-badge{font-size:.66rem;left:10px;bottom:10px;max-width:78vw}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .marquee-track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-badge"><b>Demo concept</b> — sample menu &amp; prices, not the live cafe site</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="The Kingfisher Cafe home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 15c4-1 7-4 8.5-8L21 4l-5.5 6c1 4-1 8-5 9.5L8 22l1-4.5C6.5 17 4.5 16.2 3 15Z" fill="#f59a3c"/><circle cx="15.5" cy="8.5" r="1.3" fill="#0e3f3c"/></svg>
+      </span>
+      <span>The Kingfisher<small>Cafe · Bristol</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#specials">Specials</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit</a>
+      <a class="btn small magnetic" href="#book">Book a table</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Independent · Locally focused · 46 High Street, Bristol</p>
+      <div class="hero-grid">
+        <div>
+          <h1 class="reveal" data-delay="1">Slow mornings,<br><em>bright</em> coffee,<span class="thin">a cafe that belongs to its street.</span></h1>
+          <p class="lede reveal" data-delay="2">The Kingfisher is an independent, locally focused cafe and venue in Bristol — daily specials, proper coffee and a room that hosts the neighbourhood, from quiet laptop corners to evening events.</p>
+          <div class="hero-cta reveal" data-delay="3">
+            <a class="btn magnetic" href="#book">Book a table →</a>
+            <a class="btn ghost magnetic" href="#menu">See the menu</a>
+          </div>
+          <div class="hero-meta reveal" data-delay="3">
+            <div><b>Daily</b><span>Fresh specials board</span></div>
+            <div><b>Local</b><span>Bristol roasters &amp; bakers</span></div>
+            <div><b>Venue</b><span>Events &amp; private hire</span></div>
+          </div>
+        </div>
+        <div class="collage reveal" data-delay="2" aria-label="Cafe photography collage">
+          <figure class="c-three" data-parallax="14"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=700&auto=format&fit=crop" alt="Latte art being poured into a cup"></figure>
+          <figure class="c-main" data-parallax="-10"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop" alt="Warm independent cafe interior with wooden tables"></figure>
+          <figure class="c-two" data-parallax="20"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=800&auto=format&fit=crop" alt="Brunch plate with eggs and toast"></figure>
+          <div class="tag-card"><b>Today’s board</b><span>Soup, sourdough &amp; a slice of cake</span></div>
+          <div class="stamp">fresh from<br>the counter,<br>every day</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="ticker"></div></div>
+
+  <!-- SPECIALS -->
+  <section id="specials">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="eyebrow">This week at the Kingfisher</p><h2>The specials <em>board</em></h2></div>
+        <p>On Facebook today, specials disappear down the feed. On your own site, the week’s board lives here — updated in minutes, found by anyone searching “cafe near me”.</p>
+      </div>
+      <div class="specials">
+        <article class="special reveal">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?q=80&w=900&auto=format&fit=crop" alt="Avocado toast with seeds"></div>
+          <div class="body"><p class="day">Weekday mornings</p><h3>Brunch, done properly</h3><p>Sourdough, eggs how you like them, and coffee that arrives hot — the slow start the High Street deserves.</p></div>
+        </article>
+        <article class="special reveal" data-delay="1">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=900&auto=format&fit=crop" alt="Fresh croissants on a tray"></div>
+          <div class="body"><p class="day">From the counter</p><h3>Bakes &amp; cakes</h3><p>Croissants in the morning, cakes by the slice all day. When it’s gone, it’s gone — the board says what’s left.</p></div>
+        </article>
+        <article class="special reveal" data-delay="2">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=900&auto=format&fit=crop" alt="Friends gathered around a cafe table"></div>
+          <div class="body"><p class="day">Evenings &amp; events</p><h3>A venue, too</h3><p>Book clubs, workshops, small celebrations — an events calendar and enquiry form, instead of Messenger threads.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-sec" id="menu" style="padding-top:clamp(3.4rem,7vw,5.5rem)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="eyebrow">Sample menu</p><h2>Eat &amp; drink,<br><em>by the index</em></h2></div>
+        <p>Hover or tap a line to preview the plate. Tabs switch the board — breakfast, lunch, coffee &amp; cake.</p>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="Menu sections">
+        <button class="tab" role="tab" aria-selected="true" data-panel="breakfast">Breakfast</button>
+        <button class="tab" role="tab" aria-selected="false" data-panel="lunch">Lunch</button>
+        <button class="tab" role="tab" aria-selected="false" data-panel="coffee">Coffee &amp; cake</button>
+      </div>
+      <div class="menu-grid">
+        <div>
+          <div class="panel on" id="panel-breakfast"><ul class="menu-list" data-menu="breakfast"></ul></div>
+          <div class="panel" id="panel-lunch"><ul class="menu-list" data-menu="lunch"></ul></div>
+          <div class="panel" id="panel-coffee"><ul class="menu-list" data-menu="coffee"></ul></div>
+          <p class="menu-note">Demo concept — sample dishes and prices for illustration. The live menu would carry the cafe’s real board, allergens and dietary marks.</p>
+        </div>
+        <figure class="preview" id="preview">
+          <img id="previewImg" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=900&auto=format&fit=crop" alt="Preview of the selected dish">
+          <figcaption id="previewCap">Kingfisher brunch plate</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap story-grid">
+      <div class="story-ph reveal">
+        <div class="main"><img data-parallax-img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=1000&auto=format&fit=crop" alt="Barista pouring milk at the espresso machine"></div>
+        <div class="inset"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=700&auto=format&fit=crop" alt="Coffee cup by a bright window"></div>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow reveal">Our story</p>
+        <h2 class="reveal" data-delay="1" style="margin-bottom:1.4rem">Independent, and<br><em>proudly local</em></h2>
+        <p class="reveal" data-delay="2">The Kingfisher describes itself simply: <b>an independent, locally focused cafe and venue</b>. That one line is the whole brand — no chain playbook, just a High Street room that knows its regulars and its suppliers by name.</p>
+        <p class="reveal" data-delay="2">Right now that story lives only on a Facebook page, where menus, opening hours and event details sink beneath the feed. This concept gives it a permanent home: one page that answers “what’s on, what’s cooking, and can I book?” in ten seconds.</p>
+        <div class="values">
+          <div class="value reveal"><h3>Local first</h3><p>Bristol roasters, bakers and makers on the counter — named, not hidden.</p></div>
+          <div class="value reveal" data-delay="1"><h3>Everyone’s table</h3><p>Families, freelancers, book clubs — walk-ins welcome, bookings easy.</p></div>
+          <div class="value reveal"><h3>Events welcome</h3><p>Workshops and small celebrations with a proper enquiry route.</p></div>
+          <div class="value reveal" data-delay="1"><h3>Honest board</h3><p>Daily specials published once, seen everywhere — no feed required.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT + BOOK -->
+  <section id="visit" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div><p class="eyebrow">Visit us</p><h2>Hours, address<br>&amp; <em>a table with your name on it</em></h2></div>
+        <p>Opening hours and booking in one place — the two things people search for, answered without a phone call.</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card reveal">
+          <h3>Opening hours</h3>
+          <ul class="hours" id="hours">
+            <li data-day="1"><span>Monday</span><span>8:00 – 16:00</span></li>
+            <li data-day="2"><span>Tuesday</span><span>8:00 – 16:00</span></li>
+            <li data-day="3"><span>Wednesday</span><span>8:00 – 16:00</span></li>
+            <li data-day="4"><span>Thursday</span><span>8:00 – 16:00</span></li>
+            <li data-day="5"><span>Friday</span><span>8:00 – 17:00</span></li>
+            <li data-day="6"><span>Saturday</span><span>9:00 – 17:00</span></li>
+            <li data-day="0"><span>Sunday</span><span>9:30 – 15:00</span></li>
+          </ul>
+          <p class="addr"><b>The Kingfisher Cafe</b><br>46 High Street, Bristol BS9 3DZ<br>
+          <a href="mailto:mixcafeltd@gmail.com">mixcafeltd@gmail.com</a> ·
+          <a href="https://www.facebook.com/pg/The-Kingfisher-Cafe-154132411960116/" target="_blank" rel="noopener">Facebook</a></p>
+          <p class="form-note">Sample hours for this demo — the live site would show the cafe’s real times, including event evenings.</p>
+        </div>
+        <div class="visit-card reveal" data-delay="1" id="book">
+          <h3>Book a table <span style="font-size:.85rem;font-family:var(--sans);color:var(--orange);font-weight:700">(demo)</span></h3>
+          <form id="bookForm" novalidate>
+            <div class="f-group"><label for="bName">Your name</label><input id="bName" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required></div>
+            <div class="f-row">
+              <div class="f-group"><label for="bDate">Date</label><input id="bDate" name="date" type="date" required></div>
+              <div class="f-group"><label for="bTime">Time</label>
+                <select id="bTime" name="time"><option>09:00</option><option>10:30</option><option selected>12:00</option><option>13:30</option><option>15:00</option></select></div>
+            </div>
+            <div class="f-group"><label>Guests</label>
+              <div class="guests">
+                <button type="button" id="gMinus" aria-label="Fewer guests">−</button>
+                <output id="gOut" aria-live="polite">2</output>
+                <button type="button" id="gPlus" aria-label="More guests">+</button>
+                <span style="color:#6a837d;font-size:.9rem">people</span>
+              </div>
+            </div>
+            <button class="btn magnetic" type="submit" style="width:100%;justify-content:center">Request this table →</button>
+            <p class="form-note">Demo form — nothing is sent. The live version emails the cafe and confirms instantly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="big">See you on<br>the <em>High Street.</em></p>
+        <p style="margin-top:1rem">46 High Street, Bristol BS9 3DZ</p>
+      </div>
+      <div class="foot-meta">
+        <a href="#menu">Menu</a> · <a href="#specials">Specials</a> · <a href="#book">Book a table</a><br>
+        <a href="mailto:mixcafeltd@gmail.com">mixcafeltd@gmail.com</a><br>
+        <a href="https://www.facebook.com/pg/The-Kingfisher-Cafe-154132411960116/" target="_blank" rel="noopener">Follow on Facebook</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© The Kingfisher Cafe, Bristol — demo concept</span>
+      <span>Demo concept — sample menu, prices &amp; hours. Photography: Unsplash.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* marquee */
+const words = ['Daily specials','Bristol coffee','Fresh bakes','Events & venue hire','Walk-ins welcome','46 High Street'];
+const seq = words.map(w=>`<span>${w} <i>✦</i></span>`).join('');
+document.getElementById('ticker').innerHTML = seq + seq;
+
+/* menu data (sample) */
+const U = id => `https://images.unsplash.com/${id}?q=80&w=900&auto=format&fit=crop`;
+const MENU = {
+  breakfast:[
+    {n:'Kingfisher brunch plate',d:'Eggs, sourdough, mushrooms, beans & greens — the full works, veggie style.',p:'£11.50',img:U('photo-1525351484163-7529414344d8')},
+    {n:'Avocado & seeds on sourdough',d:'Smashed avocado, chilli, toasted seeds, lemon.',p:'£8.95',img:U('photo-1541519227354-08fa5d50c44d')},
+    {n:'Buttermilk pancakes',d:'Berries, maple and a knob of salted butter.',p:'£8.50',img:U('photo-1567620905732-2d1ec7ab7445')},
+    {n:'Granola, yoghurt & honey',d:'House granola with seasonal fruit.',p:'£6.95',img:U('photo-1488477181946-6428a0291777')},
+  ],
+  lunch:[
+    {n:'Soup of the day',d:'Whatever’s simmering — always with sourdough and butter.',p:'£6.50',img:U('photo-1547592166-23ac45744acd')},
+    {n:'Toasted sourdough sandwich',d:'Cheese, chutney and greens, pressed until crisp.',p:'£8.25',img:U('photo-1528735602780-2552fd46c7af')},
+    {n:'Buddha bowl',d:'Grains, roast veg, hummus and tahini — bright and filling.',p:'£10.50',img:U('photo-1512621776951-a57141f2eefd')},
+    {n:'Sourdough flatbread',d:'Tomato, mozzarella and basil, baked until blistered.',p:'£9.25',img:U('photo-1565299624946-b28f40a0ae38')},
+  ],
+  coffee:[
+    {n:'Flat white',d:'Double shot, velvet milk, Bristol-roasted beans.',p:'£3.60',img:U('photo-1541167760496-1628856ab772')},
+    {n:'Filter of the day',d:'Single-origin, brewed slow. Ask what’s on.',p:'£3.20',img:U('photo-1495474472287-4d71bcdd2085')},
+    {n:'Cake by the slice',d:'The counter decides — carrot, lemon, chocolate, seasonal.',p:'£4.25',img:U('photo-1578985545062-69928b1d9587')},
+    {n:'Croissant & jam',d:'Flaky, warm, gone by eleven on Saturdays.',p:'£3.95',img:U('photo-1555507036-ab1f4038808a')},
+  ]
+};
+const preview=document.getElementById('preview'), pImg=document.getElementById('previewImg'), pCap=document.getElementById('previewCap');
+function setPreview(item){
+  if(pCap.textContent===item.n) return;
+  preview.classList.add('swap');
+  setTimeout(()=>{ pImg.src=item.img; pCap.textContent=item.n; preview.classList.remove('swap'); }, reduced?0:220);
+}
+document.querySelectorAll('[data-menu]').forEach(ul=>{
+  const items=MENU[ul.dataset.menu];
+  ul.innerHTML=items.map((it,i)=>`
+    <li class="menu-item${i===0?' active':''}" tabindex="0" data-i="${i}">
+      <span class="no">0${i+1}</span>
+      <img class="thumb" src="${it.img}" alt="" loading="lazy">
+      <div><h3>${it.n}</h3><p>${it.d}</p></div>
+      <span class="price">${it.p}</span>
+    </li>`).join('');
+  ul.querySelectorAll('.menu-item').forEach(li=>{
+    const activate=()=>{ ul.querySelectorAll('.menu-item').forEach(x=>x.classList.remove('active')); li.classList.add('active'); setPreview(items[+li.dataset.i]); };
+    li.addEventListener('mouseenter',activate);
+    li.addEventListener('click',activate);
+    li.addEventListener('focus',activate);
+  });
+});
+
+/* tabs */
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected','false'));
+    tab.setAttribute('aria-selected','true');
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
+    const panel=document.getElementById('panel-'+tab.dataset.panel);
+    panel.classList.add('on');
+    setPreview(MENU[tab.dataset.panel][0]);
+  });
+});
+
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* parallax */
+if(!reduced){
+  const layers=[...document.querySelectorAll('[data-parallax]')];
+  const storyImg=document.querySelector('[data-parallax-img]');
+  let ticking=false;
+  addEventListener('scroll',()=>{
+    if(ticking) return; ticking=true;
+    requestAnimationFrame(()=>{
+      const y=scrollY;
+      layers.forEach(el=>{ el.style.translate=`0 ${Math.min(y,700)*+el.dataset.parallax/100}px`; });
+      if(storyImg){ const r=storyImg.parentElement.getBoundingClientRect();
+        const p=(r.top+r.height/2-innerHeight/2)/innerHeight;
+        storyImg.style.transform=`scale(1.15) translateY(${p*-26}px)`; }
+      ticking=false;
+    });
+  },{passive:true});
+}
+
+/* magnetic buttons */
+if(!reduced && matchMedia('(pointer:fine)').matches){
+  document.querySelectorAll('.magnetic').forEach(btn=>{
+    btn.addEventListener('mousemove',e=>{
+      const r=btn.getBoundingClientRect();
+      btn.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`;
+    });
+    btn.addEventListener('mouseleave',()=>{ btn.style.transform=''; btn.style.transition='transform .5s cubic-bezier(.22,1,.36,1)';
+      setTimeout(()=>btn.style.transition='',500); });
+  });
+}
+
+/* today highlight */
+const today=new Date().getDay();
+document.querySelectorAll('#hours li').forEach(li=>{ if(+li.dataset.day===today) li.classList.add('today'); });
+
+/* booking form */
+let guests=2;
+const gOut=document.getElementById('gOut');
+document.getElementById('gPlus').onclick=()=>{ guests=Math.min(12,guests+1); gOut.textContent=guests; };
+document.getElementById('gMinus').onclick=()=>{ guests=Math.max(1,guests-1); gOut.textContent=guests; };
+const dateInput=document.getElementById('bDate');
+dateInput.min=new Date().toISOString().split('T')[0];
+const toast=document.getElementById('toast'); let toastTimer;
+document.getElementById('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('bName').value.trim();
+  const date=dateInput.value, time=document.getElementById('bTime').value;
+  if(!name||!date){
+    toast.innerHTML='<b>Nearly there</b>Add your name and a date, and the table is yours to request.';
+  }else{
+    const nice=new Date(date+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+    toast.innerHTML=`<b>Table requested, ${name.split(' ')[0]} ✓</b>${guests} guest${guests>1?'s':''} · ${nice} at ${time}. Demo only — the live site would email the cafe to confirm.`;
+    e.target.reset(); guests=2; gOut.textContent=2;
+  }
+  toast.classList.add('show');
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>toast.classList.remove('show'),5200);
+});
+</script>
+</body>
+</html>

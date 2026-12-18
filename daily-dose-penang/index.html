@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Dose Cafe — George Town, Penang | Demo Concept</title>
+<meta name="description" content="Demo concept website for The Daily Dose Cafe, George Town, Penang. Tropical apothecary café — coffee, brunch and sweet things, prescribed daily. Pet-friendly.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500;1,9..144,700&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ivory:#fff8ea;--paper:#fdf1d7;--cream:#fffdf6;--ink:#20302a;--ink2:#43584e;
+ --pandan:#1e5b3f;--pandan2:#2e7d5b;--sage:#b7cfae;--mint:#e3eedb;
+ --turmeric:#e9a426;--amber:#c97b12;--terra:#c75b39;--line:#d9c9a3;
+ --shadow:0 24px 50px -18px rgba(30,60,45,.35);--r:20px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.5;mix-blend-mode:multiply;
+ background-image:radial-gradient(rgba(120,90,30,.06) 1px,transparent 1px);background-size:5px 5px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.mono{font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:.68rem;font-weight:600}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3{font-family:Fraunces,serif;line-height:.98;font-weight:900}
+h2{font-size:clamp(2.2rem,5.2vw,3.9rem);letter-spacing:-.02em}
+h2 em{font-style:italic;font-weight:500;color:var(--pandan2)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;color:var(--amber)}
+.eyebrow::before{content:"℞";font-family:Fraunces,serif;font-size:1.25rem;letter-spacing:0;color:var(--terra)}
+.lead{color:var(--ink2);font-size:1.06rem;max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--pandan);color:#fff8ea;border:2px solid var(--pandan);
+ padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer;
+ transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px) rotate(-.5deg);background:var(--pandan2);box-shadow:0 14px 28px -10px rgba(30,91,63,.55)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{background:transparent;color:var(--pandan)}
+.btn.ghost:hover{background:var(--mint)}
+.btn.amber{background:var(--turmeric);border-color:var(--turmeric);color:#3a2703}
+.btn.amber:hover{background:#f4b63f}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+/* ticker */
+.ticker{background:var(--pandan);color:#f3e9c9;overflow:hidden;padding:.5rem 0;border-bottom:2px dashed rgba(255,248,234,.35)}
+.ticker-track{display:flex;gap:0;width:max-content;animation:tick 30s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{white-space:nowrap;padding-right:2.6rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+.ticker b{color:var(--turmeric)}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,248,234,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo-mark{width:44px;height:44px;border-radius:50%;background:var(--pandan);color:var(--turmeric);display:grid;place-items:center;
+ font-family:Fraunces,serif;font-size:1.5rem;font-weight:900;border:2px dashed rgba(255,248,234,.6);outline:2px solid var(--pandan);outline-offset:2px;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.logo:hover .logo-mark{transform:rotate(-14deg) scale(1.08)}
+.logo b{font-family:Fraunces,serif;font-size:1.12rem;line-height:1;display:block}
+.logo small{font-family:"IBM Plex Mono",monospace;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.nav-links{display:flex;gap:1.7rem;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:.92rem;position:relative;padding:.2rem 0}
+.nav-links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--turmeric);border-radius:3px;transition:width .3s cubic-bezier(.22,1,.36,1)}
+.nav-links a:not(.btn):hover::after{width:100%}
+.nav-links .btn{padding:.6rem 1.2rem}
+/* hero */
+.hero{position:relative;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);overflow:hidden}
+.hero::before{content:"℞";position:absolute;right:-4rem;top:-6rem;font-family:Fraunces,serif;font-size:34rem;line-height:1;
+ color:transparent;-webkit-text-stroke:2px rgba(46,125,91,.14);transform:rotate(12deg);pointer-events:none}
+.leaf{position:absolute;border-radius:0 60% 0 60%;background:linear-gradient(135deg,var(--sage),var(--pandan2));opacity:.35;pointer-events:none;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-8deg) translateY(0)}to{transform:rotate(10deg) translateY(-16px)}}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;position:relative}
+.hero h1{font-size:clamp(3.1rem,8.4vw,6.4rem);letter-spacing:-.025em;margin:.9rem 0 1.2rem}
+.hero h1 .dose{color:var(--pandan);font-style:italic;font-weight:500;position:relative;white-space:nowrap}
+.hero h1 .dose::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14em;background:var(--turmeric);border-radius:99px;z-index:-1;transform:scaleX(0);transform-origin:left;animation:underline 1s .7s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes underline{to{transform:scaleX(1)}}
+.hero .lead{font-size:1.14rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.2rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.hero-meta div b{font-family:Fraunces,serif;font-size:1.35rem;display:block;color:var(--pandan)}
+.hero-meta div span{color:var(--ink2);font-size:.82rem}
+/* prescription card */
+.rx-stage{position:relative}
+.rx-photo{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/4.6;transform:rotate(2deg)}
+.rx-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.rx-stage:hover .rx-photo img{transform:scale(1.06)}
+.rx-card{position:absolute;left:-2.2rem;bottom:2.2rem;width:min(340px,86%);background:var(--cream);border:1.5px solid var(--line);
+ border-radius:6px 6px 18px 18px;box-shadow:var(--shadow);padding:1.25rem 1.35rem 1.1rem;transform:rotate(-3deg);
+ transition:transform .45s cubic-bezier(.34,1.4,.64,1)}
+.rx-card:hover{transform:rotate(-1deg) translateY(-6px)}
+.rx-card::before{content:"";position:absolute;top:0;left:0;right:0;height:10px;border-radius:6px 6px 0 0;
+ background:repeating-linear-gradient(90deg,var(--pandan) 0 14px,var(--turmeric) 14px 28px)}
+.rx-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px dashed var(--line);padding:.45rem 0 .7rem;margin-bottom:.8rem}
+.rx-head .rx-sym{font-family:Fraunces,serif;font-size:2rem;font-weight:900;color:var(--terra);line-height:1}
+.rx-body{min-height:118px}
+.rx-body.swap{animation:rxswap .55s cubic-bezier(.22,1,.36,1)}
+@keyframes rxswap{0%{opacity:0;transform:translateY(16px) rotate(.6deg)}100%{opacity:1;transform:none}}
+.rx-body h3{font-size:1.55rem;margin:.25rem 0 .3rem}
+.rx-body p{color:var(--ink2);font-size:.9rem}
+.rx-dose{display:flex;justify-content:space-between;align-items:center;margin-top:.85rem;padding-top:.7rem;border-top:1.5px dashed var(--line)}
+.rx-dose .price{font-family:Fraunces,serif;font-weight:900;font-size:1.3rem;color:var(--pandan)}
+.rx-dots{display:flex;gap:.45rem;margin-top:.9rem}
+.rx-dots button{width:26px;height:6px;border-radius:99px;border:0;background:var(--line);cursor:pointer;padding:0;transition:background .3s,transform .3s}
+.rx-dots button.on{background:var(--turmeric);transform:scaleY(1.5)}
+.stamp-badge{position:absolute;top:-1.1rem;right:1.2rem;width:96px;height:96px;border-radius:50%;border:2.5px dashed var(--terra);
+ color:var(--terra);display:grid;place-items:center;text-align:center;transform:rotate(12deg);background:rgba(255,248,234,.85);
+ font-family:"IBM Plex Mono",monospace;font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;line-height:1.5;
+ animation:stampin .7s .9s cubic-bezier(.34,1.8,.64,1) both}
+@keyframes stampin{from{opacity:0;transform:rotate(30deg) scale(1.9)}to{opacity:1;transform:rotate(12deg) scale(1)}}
+/* sections */
+section{padding:clamp(3.4rem,7vw,5.6rem) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.sec-head .lead{margin-top:.8rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{background:var(--cream);border:1.5px solid var(--line);border-radius:var(--r);padding:1.7rem;position:relative;overflow:hidden;
+ transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.step:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:var(--shadow)}
+.step .num{font-family:Fraunces,serif;font-size:3.4rem;font-weight:900;color:transparent;-webkit-text-stroke:1.5px var(--sage);line-height:1}
+.step h3{font-size:1.4rem;margin:.7rem 0 .45rem}
+.step p{color:var(--ink2);font-size:.94rem}
+.step .tag{position:absolute;top:1.2rem;right:1.2rem;background:var(--mint);color:var(--pandan);padding:.3rem .65rem;border-radius:99px}
+/* menu */
+.menu-sec{background:var(--pandan);color:#f7efda;position:relative;overflow:hidden}
+.menu-sec::before{content:"℞ ℞ ℞";position:absolute;left:-1rem;bottom:-3.5rem;font-family:Fraunces,serif;font-size:11rem;font-weight:900;
+ color:transparent;-webkit-text-stroke:1.5px rgba(255,248,234,.12);white-space:nowrap;pointer-events:none}
+.menu-sec h2 em{color:var(--turmeric)}
+.menu-sec .lead{color:#cfdec9}
+.menu-sec .eyebrow{color:var(--turmeric)}
+.tabs{display:inline-flex;background:rgba(255,248,234,.1);border:1.5px solid rgba(255,248,234,.3);border-radius:999px;padding:.35rem;position:relative;margin-bottom:2.2rem;max-width:100%}
+.tab-ind{position:absolute;top:.35rem;bottom:.35rem;border-radius:999px;background:var(--turmeric);transition:left .45s cubic-bezier(.65,0,.25,1.3),width .45s cubic-bezier(.65,0,.25,1.3)}
+.tabs button{position:relative;z-index:1;background:none;border:0;color:#f7efda;font-family:Archivo,sans-serif;font-weight:700;
+ font-size:.95rem;padding:.65rem 1.5rem;border-radius:999px;cursor:pointer;transition:color .3s;white-space:nowrap}
+.tabs button.on{color:#3a2703}
+.slips{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;position:relative}
+.slip{background:var(--cream);color:var(--ink);border-radius:8px 8px 20px 20px;padding:1.5rem 1.5rem 1.3rem;position:relative;
+ box-shadow:0 18px 36px -16px rgba(0,0,0,.45);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.slip:nth-child(odd){transform:rotate(-.7deg)}.slip:nth-child(even){transform:rotate(.7deg)}
+.slip:hover{transform:rotate(0) translateY(-8px)}
+.slip::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;border-radius:8px 8px 0 0;
+ background:repeating-linear-gradient(90deg,var(--terra) 0 12px,transparent 12px 24px);opacity:.75}
+.slip .mono{color:var(--amber)}
+.slip h3{font-size:1.42rem;margin:.45rem 0 .4rem}
+.slip p{color:var(--ink2);font-size:.92rem;min-height:4.2em}
+.slip-foot{display:flex;justify-content:space-between;align-items:center;border-top:1.5px dashed var(--line);margin-top:1rem;padding-top:.85rem}
+.slip-foot .price{font-family:Fraunces,serif;font-weight:900;font-size:1.35rem;color:var(--pandan)}
+.slip-foot .qty{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.panel{display:none}
+.panel.on{display:grid;animation:panelin .55s cubic-bezier(.22,1,.36,1)}
+@keyframes panelin{from{opacity:0;transform:translateX(38px)}to{opacity:1;transform:none}}
+.menu-note{margin-top:1.8rem;color:#cfdec9;font-size:.88rem;position:relative}
+/* pets */
+.pets-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.pets-photo{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.4;position:relative}
+.pets-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.22,1,.36,1)}
+.pets-photo:hover img{transform:scale(1.07) rotate(.5deg)}
+.pets-photo figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(255,248,234,.92);padding:.5rem .9rem;border-radius:99px}
+.pet-list{list-style:none;padding:0;margin-top:1.6rem;display:grid;gap:.9rem}
+.pet-list li{display:flex;gap:.85rem;align-items:flex-start;background:var(--cream);border:1.5px solid var(--line);border-radius:16px;padding:1rem 1.15rem;transition:transform .3s,border-color .3s}
+.pet-list li:hover{transform:translateX(8px);border-color:var(--sage)}
+.pet-list .paw{flex:none;width:36px;height:36px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:1.05rem}
+.pet-list b{display:block}
+.pet-list span{color:var(--ink2);font-size:.9rem}
+/* gallery */
+.gallery-sec{padding-bottom:0}
+.g-strip{display:flex;gap:1rem;overflow-x:auto;padding:.4rem .2rem 1.6rem;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--sage) transparent}
+.g-item{flex:0 0 min(320px,78vw);scroll-snap-align:start;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:3/3.7;box-shadow:0 16px 34px -16px rgba(30,60,45,.4)}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.22,1,.36,1),filter .6s}
+.g-item:hover img{transform:scale(1.13) rotate(1deg)}
+.g-item figcaption{position:absolute;inset:auto 0 0 0;padding:2.4rem 1.2rem 1.05rem;color:#fff8ea;
+ background:linear-gradient(transparent,rgba(20,40,30,.82));transform:translateY(8px);opacity:.92;transition:transform .45s,opacity .45s}
+.g-item:hover figcaption{transform:none;opacity:1}
+.g-item figcaption b{font-family:Fraunces,serif;font-size:1.2rem;display:block}
+.g-item figcaption span{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--turmeric)}
+/* loyalty */
+.loyalty{background:var(--paper);border-block:1.5px dashed var(--line)}
+.loyal-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.stamp-card{background:var(--cream);border:2px solid var(--pandan);border-radius:24px;padding:1.8rem;box-shadow:var(--shadow);transform:rotate(-1.2deg);transition:transform .4s}
+.stamp-card:hover{transform:rotate(0)}
+.stamp-card .card-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px dashed var(--line);padding-bottom:.9rem;margin-bottom:1.3rem}
+.stamp-card .card-head b{font-family:Fraunces,serif;font-size:1.3rem}
+.stamps{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.stamp{aspect-ratio:1;border-radius:50%;border:2.5px dashed var(--sage);background:var(--ivory);cursor:pointer;display:grid;place-items:center;
+ font-family:Fraunces,serif;font-size:1.5rem;color:var(--sage);transition:transform .25s,border-color .25s,background .25s;padding:0}
+.stamp:hover{transform:scale(1.1) rotate(-6deg);border-color:var(--pandan2)}
+.stamp.filled{background:var(--pandan);border:2.5px solid var(--pandan);color:var(--turmeric);animation:pop .45s cubic-bezier(.34,1.9,.64,1)}
+.stamp.free{border-color:var(--turmeric);color:var(--amber);background:#fdf3d3}
+.stamp.free.filled{background:var(--turmeric);color:#3a2703;border-color:var(--turmeric)}
+@keyframes pop{0%{transform:scale(1.7) rotate(-18deg)}60%{transform:scale(.92)}100%{transform:scale(1)}}
+.loyal-status{margin-top:1.3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.loyal-status p{font-weight:600;font-size:.95rem}
+.progress{height:10px;background:var(--mint);border-radius:99px;margin-top:.8rem;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pandan2),var(--turmeric));border-radius:99px;transition:width .6s cubic-bezier(.22,1,.36,1)}
+.link-btn{background:none;border:0;color:var(--terra);font-weight:700;cursor:pointer;font-family:Archivo,sans-serif;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+/* visit + form */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.hours{background:var(--cream);border:1.5px solid var(--line);border-radius:var(--r);padding:1.7rem;margin-top:1.8rem}
+.hours div{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.hours div:last-child{border:0}
+.hours b{color:var(--pandan)}
+.visit-photo{border-radius:24px;overflow:hidden;margin-top:1.4rem;aspect-ratio:16/8.5;box-shadow:var(--shadow)}
+.visit-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.visit-photo:hover img{transform:scale(1.06)}
+form.res{background:var(--pandan);color:#f7efda;border-radius:26px;padding:2rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+form.res::before{content:"℞";position:absolute;right:-.5rem;top:-2.6rem;font-family:Fraunces,serif;font-size:9rem;font-weight:900;color:rgba(255,248,234,.09)}
+form.res h3{font-size:1.9rem;margin-bottom:.4rem;position:relative}
+form.res p{color:#cfdec9;font-size:.94rem;margin-bottom:1.5rem;position:relative}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.45rem;color:var(--turmeric)}
+.field{margin-bottom:1.05rem;position:relative}
+input,select,textarea{width:100%;padding:.85rem 1rem;border-radius:14px;border:1.5px solid rgba(255,248,234,.35);
+ background:rgba(255,248,234,.08);color:#fff8ea;font-family:Archivo,sans-serif;font-size:.98rem;transition:border-color .25s,background .25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--turmeric);background:rgba(255,248,234,.15)}
+select option{color:var(--ink)}
+::placeholder{color:rgba(247,239,218,.55)}
+form.res .btn{width:100%;justify-content:center;margin-top:.4rem;position:relative}
+.check{display:flex;gap:.6rem;align-items:center;font-family:Archivo,sans-serif;text-transform:none;letter-spacing:0;font-size:.9rem;color:#f7efda;cursor:pointer}
+.check input{width:auto;accent-color:var(--turmeric);transform:scale(1.25)}
+/* footer */
+footer{background:var(--ink);color:#d8e2d2;padding:3.2rem 0 2rem}
+.foot-grid{display:flex;justify-content:space-between;gap:2.5rem;flex-wrap:wrap}
+footer .logo b{color:#fff8ea}
+footer a{color:var(--turmeric);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-note{border-top:1px dashed rgba(255,248,234,.25);margin-top:2.4rem;padding-top:1.4rem;font-size:.85rem;color:#a9bda6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast */
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);z-index:80;background:var(--ink);color:#fff8ea;
+ padding:1rem 1.5rem;border-radius:18px;box-shadow:var(--shadow);display:flex;gap:.8rem;align-items:center;max-width:min(480px,92vw);
+ transition:transform .55s cubic-bezier(.34,1.4,.64,1);border:1.5px solid var(--turmeric)}
+.toast.show{transform:translate(-50%,0)}
+.toast .rx-sym{font-family:Fraunces,serif;font-size:1.7rem;color:var(--turmeric);line-height:1}
+.toast b{display:block}
+.toast span{font-size:.88rem;color:#cfdec9}
+.demo-flag{position:fixed;right:1rem;bottom:1rem;z-index:70;background:var(--turmeric);color:#3a2703;padding:.45rem .9rem;border-radius:99px;
+ font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+@media(max-width:900px){
+ .hero-grid,.pets-grid,.loyal-grid,.visit-grid{grid-template-columns:1fr}
+ .steps,.slips{grid-template-columns:1fr 1fr}
+ .rx-photo{aspect-ratio:4/3.4}
+ .rx-card{left:.8rem;bottom:1rem}
+ .nav-links a:not(.btn){display:none}
+}
+@media(max-width:560px){
+ .steps,.slips{grid-template-columns:1fr}
+ .f-row{grid-template-columns:1fr}
+ .hero h1{font-size:3.15rem}
+ .tabs{width:100%}.tabs button{flex:1;padding:.65rem .4rem;font-size:.88rem}
+ .stamp-badge{width:80px;height:80px;right:.4rem}
+ .slip p{min-height:0}
+ .demo-flag{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+ .rv{opacity:1;transform:none}
+ .ticker-track{animation:none;flex-wrap:wrap;width:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker">
+<span>℞ Take one coffee <b>·</b> twice daily</span><span>Now dispensing in George Town, Penang</span><span>Pet-friendly — paws welcome <b>·</b> puppuccinos on request</span><span>Brunch served till sold out</span><span>Side effects may include <b>smiling</b></span><span>Demo concept — sample menu &amp; prices</span>
+</div></div>
+
+<header><div class="wrap"><nav>
+ <a class="logo" href="#top"><span class="logo-mark">℞</span><span><b>The Daily Dose</b><small>Cafe · Penang</small></span></a>
+ <div class="nav-links">
+  <a href="#menu">Menu</a><a href="#pets">Pet-Friendly</a><a href="#gallery">Gallery</a><a href="#loyalty">Loyalty</a><a href="#visit">Visit</a>
+  <a class="btn" href="#reserve">Book a table</a>
+ </div>
+</nav></div></header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+ <span class="leaf" style="width:90px;height:90px;left:-30px;top:12%"></span>
+ <span class="leaf" style="width:54px;height:54px;left:44%;top:4%;animation-delay:-3s"></span>
+ <span class="leaf" style="width:70px;height:70px;right:6%;bottom:6%;animation-delay:-5s"></span>
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow mono rv in">Tropical apothecary café · George Town</span>
+   <h1>Your daily <span class="dose">dose</span>,<br>prescribed.</h1>
+   <p class="lead">Coffee, brunch and something sweet — measured out with pandan, turmeric and Penang sunshine. Walk in tired, walk out treated. Dogs very welcome; they get a prescription too.</p>
+   <div class="hero-cta">
+    <a class="btn" href="#menu">Read the prescription ↓</a>
+    <a class="btn ghost" href="#reserve">Reserve a table</a>
+   </div>
+   <div class="hero-meta">
+    <div><b>7 days</b><span>a week, dispensing</span></div>
+    <div><b>Pet-friendly</b><span>paws at the table</span></div>
+    <div><b>George Town</b><span>heritage streets, Penang</span></div>
+   </div>
+  </div>
+  <div class="rx-stage rv in">
+   <div class="rx-photo"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1100&auto=format&fit=crop" alt="Warm café interior with plants and wooden tables"></div>
+   <div class="stamp-badge">Dispensed<br>fresh<br>daily</div>
+   <article class="rx-card" aria-live="polite">
+    <div class="rx-head"><span class="rx-sym">℞</span><span class="mono" id="rxNo">No. 001 · Today</span></div>
+    <div class="rx-body" id="rxBody">
+     <span class="mono" id="rxCat" style="color:var(--amber)">Morning dose</span>
+     <h3 id="rxName">Pandan Cloud Latte</h3>
+     <p id="rxDesc">Double shot under pandan-steamed milk, a whisper of gula melaka. Take before emails.</p>
+    </div>
+    <div class="rx-dose"><span class="mono" id="rxQty">Qty: 1 cup · refill often</span><span class="price" id="rxPrice">RM 14</span></div>
+    <div class="rx-dots" id="rxDots" role="tablist" aria-label="Today's prescriptions"></div>
+   </article>
+  </div>
+ </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section style="padding-top:1rem"><div class="wrap">
+ <div class="sec-head rv">
+  <div><span class="eyebrow mono">Dosage instructions</span><h2>How the <em>treatment</em> works</h2></div>
+  <p class="lead">No appointment needed. Side effects are mild and mostly delicious.</p>
+ </div>
+ <div class="steps">
+  <article class="step rv"><span class="tag mono">Step 01</span><div class="num">01</div><h3>Walk in, sit down</h3><p>Find a seat among the plants in George Town. Bring your dog — water bowl and a puppuccino prescription are on us.</p></article>
+  <article class="step rv d1"><span class="tag mono">Step 02</span><div class="num">02</div><h3>Pick your dose</h3><p>Coffee for focus, brunch for recovery, something sweet for morale. Our menu is written like a prescription slip, priced like a café.</p></article>
+  <article class="step rv d2"><span class="tag mono">Step 03</span><div class="num">03</div><h3>Repeat daily</h3><p>Collect a stamp with every visit. Eight stamps in, your next coffee is dispensed free — doctor's orders.</p></article>
+ </div>
+</div></section>
+
+<!-- MENU -->
+<section class="menu-sec" id="menu"><div class="wrap">
+ <div class="sec-head rv">
+  <div><span class="eyebrow mono">The dispensary</span><h2>Today's <em>prescriptions</em></h2>
+  <p class="lead">Sample menu for this demo concept — final dishes and prices to be confirmed by the café.</p></div>
+ </div>
+ <div class="tabs rv" role="tablist" aria-label="Menu categories">
+  <span class="tab-ind" id="tabInd"></span>
+  <button class="on" data-tab="coffee" role="tab" aria-selected="true">☕ Coffee</button>
+  <button data-tab="brunch" role="tab" aria-selected="false">🍳 Brunch</button>
+  <button data-tab="sweet" role="tab" aria-selected="false">🍰 Sweet</button>
+ </div>
+
+ <div class="slips panel on" id="panel-coffee">
+  <article class="slip"><span class="mono">℞ Coffee · 01</span><h3>Pandan Cloud Latte</h3><p>Double shot, pandan-steamed milk, gula melaka drizzle. Our signature morning dose.</p><div class="slip-foot"><span class="qty">Qty 1 cup · hot/iced</span><span class="price">RM 14</span></div></article>
+  <article class="slip"><span class="mono">℞ Coffee · 02</span><h3>Turmeric Golden Shot</h3><p>Espresso pulled over turmeric, ginger and honeyed oat milk. Warm, earthy, quietly heroic.</p><div class="slip-foot"><span class="qty">Qty 1 cup · hot</span><span class="price">RM 15</span></div></article>
+  <article class="slip"><span class="mono">℞ Coffee · 03</span><h3>Classic Flat White</h3><p>Single-origin beans, velvet milk, no fuss. For purists on a maintenance dose.</p><div class="slip-foot"><span class="qty">Qty 1 cup · hot</span><span class="price">RM 12</span></div></article>
+  <article class="slip"><span class="mono">℞ Coffee · 04</span><h3>Calamansi Cold Brew</h3><p>18-hour cold brew brightened with calamansi and mint. Penang heat, neutralised.</p><div class="slip-foot"><span class="qty">Qty 1 glass · iced</span><span class="price">RM 14</span></div></article>
+  <article class="slip"><span class="mono">℞ Coffee · 05</span><h3>Matcha Pandan Fizz</h3><p>Ceremonial matcha, pandan syrup, soda sparkle. Green on green, in a good way.</p><div class="slip-foot"><span class="qty">Qty 1 glass · iced</span><span class="price">RM 16</span></div></article>
+  <article class="slip"><span class="mono">℞ Coffee · 06</span><h3>Kopi Apothecary</h3><p>Local kopi, condensed milk, a pinch of sea salt. Old-school remedy, George Town style.</p><div class="slip-foot"><span class="qty">Qty 1 cup · hot/iced</span><span class="price">RM 9</span></div></article>
+ </div>
+
+ <div class="slips panel" id="panel-brunch">
+  <article class="slip"><span class="mono">℞ Brunch · 01</span><h3>Shakshuka Prescription</h3><p>Spiced tomato, baked eggs, sourdough for mopping. Take with friends; share the pan.</p><div class="slip-foot"><span class="qty">Serves 1–2 · till 3pm</span><span class="price">RM 26</span></div></article>
+  <article class="slip"><span class="mono">℞ Brunch · 02</span><h3>Smashed Avo &amp; Egg</h3><p>Sourdough, smashed avocado, chilli crunch, poached egg, herbs from the counter garden.</p><div class="slip-foot"><span class="qty">Qty 1 plate</span><span class="price">RM 22</span></div></article>
+  <article class="slip"><span class="mono">℞ Brunch · 03</span><h3>Nasi Lemak, Café Dose</h3><p>Coconut rice, sambal with backbone, crispy chicken, egg, peanuts, cucumber. A local classic, plated gently.</p><div class="slip-foot"><span class="qty">Qty 1 plate</span><span class="price">RM 24</span></div></article>
+  <article class="slip"><span class="mono">℞ Brunch · 04</span><h3>Turmeric Chicken Bowl</h3><p>Golden turmeric chicken, herbed rice, pickled vegetables, lime. Recovery food, properly seasoned.</p><div class="slip-foot"><span class="qty">Qty 1 bowl</span><span class="price">RM 25</span></div></article>
+  <article class="slip"><span class="mono">℞ Brunch · 05</span><h3>Pandan Pancake Stack</h3><p>Fluffy pandan pancakes, coconut cream, gula melaka syrup, toasted coconut flakes.</p><div class="slip-foot"><span class="qty">Qty 1 stack</span><span class="price">RM 21</span></div></article>
+  <article class="slip"><span class="mono">℞ Brunch · 06</span><h3>Garden Buddha Bowl</h3><p>Roast pumpkin, greens, grains, tahini-lime dressing. The green prescription, no side effects.</p><div class="slip-foot"><span class="qty">Qty 1 bowl · vegan</span><span class="price">RM 23</span></div></article>
+ </div>
+
+ <div class="slips panel" id="panel-sweet">
+  <article class="slip"><span class="mono">℞ Sweet · 01</span><h3>Gula Melaka Cheesecake</h3><p>Baked cheesecake under warm palm-sugar caramel. One slice, taken slowly.</p><div class="slip-foot"><span class="qty">Qty 1 slice</span><span class="price">RM 16</span></div></article>
+  <article class="slip"><span class="mono">℞ Sweet · 02</span><h3>Pandan Kaya Croissant</h3><p>Flaky croissant filled with pandan kaya custard. Best warm, best often.</p><div class="slip-foot"><span class="qty">Qty 1 piece</span><span class="price">RM 13</span></div></article>
+  <article class="slip"><span class="mono">℞ Sweet · 03</span><h3>Ondeh-Ondeh Cake</h3><p>Pandan sponge, coconut, gula melaka heart — the kuih, re-prescribed as cake.</p><div class="slip-foot"><span class="qty">Qty 1 slice</span><span class="price">RM 15</span></div></article>
+  <article class="slip"><span class="mono">℞ Sweet · 04</span><h3>Burnt Basque Cheesecake</h3><p>Caramelised top, molten middle. A strong dose; consider sharing. Or don't.</p><div class="slip-foot"><span class="qty">Qty 1 slice</span><span class="price">RM 17</span></div></article>
+  <article class="slip"><span class="mono">℞ Sweet · 05</span><h3>Calamansi Tart</h3><p>Sharp calamansi curd, torched meringue, buttery shell. Sunshine, measured in grams.</p><div class="slip-foot"><span class="qty">Qty 1 tart</span><span class="price">RM 14</span></div></article>
+  <article class="slip"><span class="mono">℞ Sweet · 06</span><h3>Puppuccino (for dogs)</h3><p>Whipped pup-safe cream cup for four-legged patients. Tail-wagging is a known side effect.</p><div class="slip-foot"><span class="qty">Qty 1 cup · dogs only</span><span class="price">Free*</span></div></article>
+ </div>
+ <p class="menu-note mono">* Sample demo menu &amp; prices in RM — to be replaced with the café's real menu. Ask about allergens; we will always tell you what's in your dose.</p>
+</div></section>
+
+<!-- PETS -->
+<section id="pets"><div class="wrap pets-grid">
+ <figure class="pets-photo rv">
+  <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?q=80&w=1100&auto=format&fit=crop" alt="Happy dog enjoying time with people">
+  <figcaption class="mono">Paws welcome here</figcaption>
+ </figure>
+ <div class="rv d1">
+  <span class="eyebrow mono">Pet-friendly policy</span>
+  <h2>Four-legged patients <em>welcome</em></h2>
+  <p class="lead" style="margin-top:.9rem">The Daily Dose is known in George Town as a place where your dog is not tolerated — they're expected. Here's the house prescription for a good visit:</p>
+  <ul class="pet-list">
+   <li><span class="paw">🐾</span><div><b>At your table, not outside it</b><span>Leashed, well-behaved pets sit with you in the pet-friendly area.</span></div></li>
+   <li><span class="paw">🥣</span><div><b>Water bowl on arrival</b><span>Fresh water and a puppuccino prescription, on the house.</span></div></li>
+   <li><span class="paw">🌿</span><div><b>Calm café manners</b><span>Keep paws off tables and voices low — everyone is here to recover.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<!-- GALLERY -->
+<section class="gallery-sec" id="gallery" style="padding-top:0"><div class="wrap">
+ <div class="sec-head rv">
+  <div><span class="eyebrow mono">From the dispensary</span><h2>Measured, poured, <em>plated</em></h2></div>
+  <p class="lead">Scroll sideways →</p>
+ </div>
+</div>
+<div class="wrap"><div class="g-strip rv">
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop" alt="Latte art in a cup"><figcaption><span>Dose 01 · Coffee</span><b>Latte, prescribed daily</b></figcaption></figure>
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=800&auto=format&fit=crop" alt="Brunch plate with eggs and toast"><figcaption><span>Dose 02 · Brunch</span><b>Eggs, exactly as ordered</b></figcaption></figure>
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=800&auto=format&fit=crop" alt="Matcha being whisked"><figcaption><span>Dose 03 · Green</span><b>Matcha, whisked to order</b></figcaption></figure>
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop" alt="Fresh croissants"><figcaption><span>Dose 04 · Baked</span><b>Croissants out of the oven</b></figcaption></figure>
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=800&auto=format&fit=crop" alt="Pancake stack with berries"><figcaption><span>Dose 05 · Sweet</span><b>The weekend stack</b></figcaption></figure>
+ <figure class="g-item"><img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=800&auto=format&fit=crop" alt="Coffee on a café table by the window"><figcaption><span>Dose 06 · Slow</span><b>Window seat therapy</b></figcaption></figure>
+</div></div>
+</section>
+
+<!-- LOYALTY -->
+<section class="loyalty" id="loyalty"><div class="wrap loyal-grid">
+ <div class="rv">
+  <span class="eyebrow mono">Repeat prescription</span>
+  <h2>Eight stamps.<br><em>One free coffee.</em></h2>
+  <p class="lead" style="margin-top:1rem">Try it — tap the stamps on the card, just like a real visit. Fill all eight and the ninth dose is on us. In the live site this card can live on your phone, no paper to lose.</p>
+  <a class="btn amber" href="#reserve" style="margin-top:1.6rem">Start your card — book a table</a>
+ </div>
+ <div class="stamp-card rv d1">
+  <div class="card-head"><b>℞ Loyalty Card</b><span class="mono" style="color:var(--amber)">Patient: You</span></div>
+  <div class="stamps" id="stamps"></div>
+  <div class="progress"><i id="progBar"></i></div>
+  <div class="loyal-status">
+   <p id="loyalMsg">Tap a stamp to begin your treatment.</p>
+   <button class="link-btn" id="stampReset" type="button">Reset card</button>
+  </div>
+ </div>
+</div></section>
+
+<!-- VISIT + RESERVE -->
+<section id="visit"><div class="wrap visit-grid">
+ <div class="rv">
+  <span class="eyebrow mono">Visit the dispensary</span>
+  <h2>George Town,<br><em>Penang</em></h2>
+  <p class="lead" style="margin-top:1rem">Tucked among George Town's heritage streets — come for the coffee, stay for the slow afternoon. Exact address, map link and phone to be added with the café's confirmed details.</p>
+  <div class="hours">
+   <div><span>Monday – Friday</span><b>9:00am – 6:00pm</b></div>
+   <div><span>Saturday – Sunday</span><b>9:00am – 7:00pm</b></div>
+   <div><span>Brunch kitchen</span><b>9:00am – 3:00pm</b></div>
+   <div><span>Email</span><b><a href="mailto:dailydosepenang@gmail.com" style="color:var(--pandan)">dailydosepenang@gmail.com</a></b></div>
+  </div>
+  <div class="visit-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1100&auto=format&fit=crop" alt="Barista pouring latte art"></div>
+  <p class="mono" style="margin-top:.8rem;color:var(--amber)">Hours shown are sample demo hours</p>
+ </div>
+
+ <form class="res rv d1" id="reserve" novalidate>
+  <h3>Book your dose</h3>
+  <p>Reserve a table for brunch, coffee, or a quiet corner with your dog. Demo form — it confirms on screen only, nothing is sent.</p>
+  <div class="f-row">
+   <div class="field"><label for="rname">Your name</label><input id="rname" required placeholder="e.g. Mei Ling" autocomplete="name"></div>
+   <div class="field"><label for="rphone">Phone / WhatsApp</label><input id="rphone" type="tel" placeholder="+60 …" autocomplete="tel"></div>
+  </div>
+  <div class="f-row">
+   <div class="field"><label for="rdate">Date</label><input id="rdate" type="date" required></div>
+   <div class="field"><label for="rtime">Time</label>
+    <select id="rtime"><option>9:30am</option><option>10:30am</option><option selected>11:30am</option><option>12:30pm</option><option>2:00pm</option><option>4:00pm</option></select></div>
+  </div>
+  <div class="f-row">
+   <div class="field"><label for="rguests">Guests</label>
+    <select id="rguests"><option>1 person</option><option selected>2 people</option><option>3 people</option><option>4 people</option><option>5+ people</option></select></div>
+   <div class="field"><label for="rarea">Seating</label>
+    <select id="rarea"><option>Indoor</option><option>Pet-friendly area</option><option>Window seat</option><option>No preference</option></select></div>
+  </div>
+  <div class="field"><label for="rnote">Notes for the pharmacist</label><textarea id="rnote" rows="2" placeholder="Birthday, allergies, bringing a very good dog…"></textarea></div>
+  <label class="check"><input type="checkbox" id="rdog"> I'm bringing my dog 🐾</label>
+  <button class="btn amber" type="submit" style="margin-top:1.2rem">Confirm reservation ℞</button>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="foot-grid">
+  <div>
+   <a class="logo" href="#top"><span class="logo-mark">℞</span><span><b>The Daily Dose</b><small>Cafe · Penang</small></span></a>
+   <p style="margin-top:1rem;max-width:34ch;font-size:.94rem">A tropical apothecary café in George Town, Penang. Coffee, brunch and sweet things — prescribed daily, pets welcome.</p>
+  </div>
+  <div>
+   <p class="mono" style="color:var(--turmeric);margin-bottom:.8rem">Explore</p>
+   <p style="display:grid;gap:.45rem"><a href="#menu">Menu</a><a href="#pets">Pet-friendly</a><a href="#loyalty">Loyalty card</a><a href="#reserve">Book a table</a></p>
+  </div>
+  <div>
+   <p class="mono" style="color:var(--turmeric);margin-bottom:.8rem">Contact</p>
+   <p style="display:grid;gap:.45rem"><span>George Town, Penang, Malaysia</span><a href="mailto:dailydosepenang@gmail.com">dailydosepenang@gmail.com</a><span>Instagram / Facebook — to be linked</span></p>
+  </div>
+ </div>
+ <div class="foot-note">
+  <span>© The Daily Dose Cafe — demo concept website. Sample menu, prices &amp; hours; not the café's official site.</span>
+  <span class="mono">℞ Take daily · Refills unlimited</span>
+ </div>
+</div></footer>
+
+<div class="demo-flag">Demo concept</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="rx-sym">℞</span><div><b id="toastTitle">Prescription received</b><span id="toastMsg"></span></div></div>
+
+<script>
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ticker duplicate for seamless loop */
+const tick=document.getElementById('ticker');tick.innerHTML+=tick.innerHTML;
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
+/* rotating prescription card */
+const rx=[
+ {no:'No. 001 · Today',cat:'Morning dose',name:'Pandan Cloud Latte',desc:'Double shot under pandan-steamed milk, a whisper of gula melaka. Take before emails.',qty:'Qty: 1 cup · refill often',price:'RM 14'},
+ {no:'No. 002 · Today',cat:'Recovery dose',name:'Shakshuka Prescription',desc:'Spiced tomato, baked eggs, sourdough for mopping. Best taken with friends, pan shared.',qty:'Serves 1–2 · till 3pm',price:'RM 26'},
+ {no:'No. 003 · Today',cat:'Morale dose',name:'Ondeh-Ondeh Cake',desc:'Pandan sponge, coconut, a gula melaka heart. The kuih, re-prescribed as cake.',qty:'Qty: 1 slice · slowly',price:'RM 15'},
+ {no:'No. 004 · For good dogs',cat:'Pawtient dose',name:'Puppuccino',desc:'Whipped pup-safe cream for four-legged patients. Tail-wagging is a known side effect.',qty:'Qty: 1 cup · dogs only',price:'Free'}
+];
+const dots=document.getElementById('rxDots');let rxI=0,rxTimer;
+rx.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Prescription '+(i+1));
+ b.onclick=()=>{showRx(i);restartRx()};dots.appendChild(b)});
+function showRx(i){rxI=i;const r=rx[i],body=document.getElementById('rxBody');
+ document.getElementById('rxNo').textContent=r.no;document.getElementById('rxCat').textContent=r.cat;
+ document.getElementById('rxName').textContent=r.name;document.getElementById('rxDesc').textContent=r.desc;
+ document.getElementById('rxQty').textContent=r.qty;document.getElementById('rxPrice').textContent=r.price;
+ [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===i));
+ if(!reduced){body.classList.remove('swap');void body.offsetWidth;body.classList.add('swap')}}
+function restartRx(){clearInterval(rxTimer);if(!reduced)rxTimer=setInterval(()=>showRx((rxI+1)%rx.length),4200)}
+showRx(0);restartRx();
+/* menu tabs with sliding indicator */
+const tabs=[...document.querySelectorAll('.tabs button')],ind=document.getElementById('tabInd');
+function moveInd(btn){ind.style.left=btn.offsetLeft+'px';ind.style.width=btn.offsetWidth+'px'}
+tabs.forEach(btn=>btn.onclick=()=>{
+ tabs.forEach(b=>{b.classList.toggle('on',b===btn);b.setAttribute('aria-selected',b===btn)});
+ document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='panel-'+btn.dataset.tab));
+ moveInd(btn)});
+addEventListener('resize',()=>moveInd(document.querySelector('.tabs button.on')));
+requestAnimationFrame(()=>moveInd(tabs[0]));
+/* loyalty stamps */
+const stampsEl=document.getElementById('stamps'),msg=document.getElementById('loyalMsg'),bar=document.getElementById('progBar');
+let filled=0;const TOTAL=8;
+for(let i=0;i<TOTAL;i++){const s=document.createElement('button');s.type='button';
+ s.className='stamp'+(i===TOTAL-1?' free':'');s.textContent=i===TOTAL-1?'★':'℞';
+ s.setAttribute('aria-label','Stamp '+(i+1));s.onclick=()=>setStamps(filled===i+1?i:i+1);stampsEl.appendChild(s)}
+function setStamps(n){filled=n;
+ [...stampsEl.children].forEach((s,i)=>s.classList.toggle('filled',i<n));
+ bar.style.width=(n/TOTAL*100)+'%';
+ msg.textContent=n===0?'Tap a stamp to begin your treatment.'
+  :n<TOTAL?`${n} of ${TOTAL} stamps — ${TOTAL-n} more visit${TOTAL-n>1?'s':''} to your free coffee.`
+  :'🎉 Card complete! Your next coffee is dispensed free.';
+ if(n===TOTAL)showToast('Free coffee unlocked ℞','Show this card at the counter — demo only, but imagine the taste.')}
+document.getElementById('stampReset').onclick=()=>setStamps(0);
+/* toast + reservation */
+const toast=document.getElementById('toast');let toastT;
+function showToast(title,text){document.getElementById('toastTitle').textContent=title;
+ document.getElementById('toastMsg').textContent=text;toast.classList.add('show');
+ clearTimeout(toastT);toastT=setTimeout(()=>toast.classList.remove('show'),5200)}
+const dateEl=document.getElementById('rdate');
+dateEl.min=new Date().toISOString().split('T')[0];
+document.getElementById('reserve').addEventListener('submit',e=>{e.preventDefault();
+ const name=document.getElementById('rname').value.trim();
+ if(!name||!dateEl.value){showToast('A little more info, please','Add your name and a date so we can write your prescription.');return}
+ const when=new Date(dateEl.value+'T12:00').toLocaleDateString('en-MY',{weekday:'short',day:'numeric',month:'short'});
+ const dog=document.getElementById('rdog').checked?' Puppuccino will be ready. 🐾':'';
+ showToast(`Table reserved, ${name.split(' ')[0]} ℞`,
+  `${document.getElementById('rguests').value} · ${when} at ${document.getElementById('rtime').value} · ${document.getElementById('rarea').value}.${dog} (Demo — nothing was sent.)`);
+ e.target.reset()});
+</script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Classy Luxuriant Spa — Cebu City | Demo Concept</title>
+<meta name="description" content="Demo concept website and booking app for Classy Luxuriant Spa, Cebu City. Sample treatments and prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf5ee;--paper:#fffaf3;--blush:#e9c8c2;--blush2:#d9a79e;--plum:#3c1d32;--plum2:#552a47;--gold:#b28a4e;--ink:#34262f;--mut:#7c6873;--line:#e3d3c8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--ivory);color:var(--ink);font-family:Jost,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.serif{font-family:"Cormorant Garamond",serif}.wrap{width:min(1240px,92vw);margin:auto}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;font-weight:600;color:var(--gold)}
+/* top */
+.demo-bar{background:var(--plum);color:#f3e3d8;text-align:center;padding:.55rem 1rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase}
+.demo-bar b{color:var(--blush)}
+header{position:sticky;top:0;z-index:50;background:rgba(250,245,238,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;gap:1rem}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.65rem;line-height:.9}.logo em{color:var(--plum2)}.logo small{display:block;font-family:Jost;font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-top:.3rem}
+nav.links{display:flex;gap:2rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}nav.links a{position:relative;padding:.3rem 0}nav.links a:after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:.35s}nav.links a:hover:after{width:100%}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--plum);padding:.85rem 1.5rem;border-radius:999px;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;cursor:pointer;background:transparent;color:var(--plum);transition:color .35s;isolation:isolate}
+.btn:before{content:"";position:absolute;inset:0;background:var(--plum);transform:translateX(-101%);transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:-1}
+.btn:hover{color:#fff}.btn:hover:before{transform:none}
+.btn.solid{background:var(--plum);color:#fff}.btn.solid:before{background:var(--gold)}
+.btn.light{border-color:#e9c8c2;color:#fff}.btn.light:before{background:var(--blush2)}
+/* hero magazine */
+.hero{padding:2.2rem 0 5rem;position:relative}
+.issue{display:flex;justify-content:space-between;gap:1rem;border-top:2px solid var(--plum);border-bottom:1px solid var(--line);padding:.7rem 0;font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--mut)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;margin-top:3rem;align-items:center}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(3.4rem,8.2vw,7.6rem);line-height:.86;letter-spacing:-.02em;color:var(--plum)}
+h1 em{font-style:italic;font-weight:400;color:var(--blush2)}h1 .thin{display:block;font-size:.42em;letter-spacing:.08em;font-style:italic;color:var(--gold);margin-bottom:.6rem}
+.lede{font-size:1.12rem;line-height:1.75;color:#5f4b57;max-width:34rem;margin:1.6rem 0;font-weight:300}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.open-note{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--mut)}.dot{width:8px;height:8px;border-radius:50%;background:#7a9a6d;box-shadow:0 0 0 5px #e4ead9;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 2px #e4ead9}}
+.collage{position:relative;min-height:560px}
+.collage .main{width:78%;height:520px;object-fit:cover;border-radius:220px 220px 18px 18px;filter:saturate(.82);transition:.7s}
+.collage:hover .main{filter:saturate(1.08)}
+.collage .small{position:absolute;right:0;bottom:8px;width:48%;height:270px;object-fit:cover;border:10px solid var(--ivory);border-radius:14px;transform:rotate(2.5deg);transition:.6s}
+.collage:hover .small{transform:rotate(0) translateY(-6px)}
+.badge{position:absolute;left:-14px;bottom:52px;background:var(--plum);color:#f7e8dd;padding:1.1rem 1.25rem;border-radius:14px;max-width:220px;box-shadow:0 24px 50px rgba(60,29,50,.28)}
+.badge b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-style:italic;font-weight:500;display:block}.badge span{font-size:.78rem;line-height:1.5;color:#dfc4cf}
+.vert{position:absolute;right:-8px;top:20px;writing-mode:vertical-rl;letter-spacing:.42em;font-size:.62rem;text-transform:uppercase;color:var(--gold)}
+/* marquee */
+.marquee{border-block:1px solid var(--line);padding:1rem 0;overflow:hidden;white-space:nowrap;background:var(--paper)}
+.marquee div{display:inline-block;animation:scroll 30s linear infinite;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.35rem;color:var(--plum2)}
+.marquee span{margin:0 1.4rem}.marquee i{color:var(--gold);font-style:normal}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:5.5rem 0}.sec-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2rem;margin-bottom:2.6rem}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.5rem,5vw,4.4rem);line-height:.95;color:var(--plum)}h2 em{color:var(--blush2)}
+.sec-head p{max-width:26rem;color:var(--mut);line-height:1.7;font-weight:300}
+/* treatments index */
+.index{border-top:2px solid var(--plum)}
+.trow{display:grid;grid-template-columns:64px 1fr auto auto;gap:1.4rem;align-items:baseline;padding:1.35rem .6rem;border-bottom:1px solid var(--line);cursor:pointer;transition:.35s;position:relative}
+.trow:hover{background:var(--paper);padding-left:1.2rem}
+.trow .no{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--gold);font-size:1.1rem}
+.trow h3{font-family:"Cormorant Garamond",serif;font-size:1.75rem;font-weight:600;color:var(--plum);display:inline}
+.trow p{color:var(--mut);font-weight:300;margin-top:.2rem;max-width:38rem;line-height:1.55}
+.trow .dur{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.trow .price{font-family:"Cormorant Garamond",serif;font-size:1.55rem;color:var(--plum2);white-space:nowrap}.trow .price small{font-size:.62rem;font-family:Jost;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;text-align:right}
+.note{font-size:.8rem;color:var(--mut);margin-top:1rem;font-style:italic;font-family:"Cormorant Garamond",serif;font-size:1rem}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.45s}
+.card:hover{transform:translateY(-8px);box-shadow:0 28px 55px rgba(60,29,50,.16);border-color:var(--blush)}
+.card .ph{overflow:hidden;aspect-ratio:4/4.6}.card img{width:100%;height:100%;object-fit:cover;filter:grayscale(.85) sepia(.18);transform:scale(1.02);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{filter:grayscale(0);transform:scale(1.09)}
+.card .bd{padding:1.25rem}.card h3{font-family:"Cormorant Garamond",serif;font-size:1.55rem;color:var(--plum)}
+.card .role{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:.3rem 0 .7rem}
+.card p{color:var(--mut);font-weight:300;line-height:1.6;font-size:.94rem}
+.tag{display:inline-block;margin-top:.9rem;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--blush);color:var(--plum2);padding:.32rem .6rem;border-radius:999px}
+/* phone section */
+.app-sec{background:radial-gradient(900px 500px at 85% 10%,#6b3757,transparent 60%),var(--plum);color:#f6e9df;border-radius:36px;margin:0 auto;width:min(1320px,96vw);padding:5rem 0;overflow:hidden;position:relative}
+.app-grid{display:grid;grid-template-columns:1fr auto;gap:4rem;align-items:center}
+.app-sec h2{color:#fff}.app-sec .lede{color:#dfc4cf}
+.feat{display:grid;gap:1rem;margin:2rem 0;max-width:30rem}
+.feat div{display:flex;gap:1rem;align-items:flex-start;border-top:1px solid rgba(233,200,194,.25);padding-top:1rem}
+.feat b{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--blush);font-size:1.3rem}.feat p{color:#e6d2da;font-weight:300;line-height:1.6}.feat p strong{color:#fff;font-weight:500}
+.phone{width:min(370px,92vw);aspect-ratio:370/740;background:#1d1019;border-radius:52px;padding:12px;box-shadow:0 50px 100px rgba(0,0,0,.45),inset 0 0 0 2px #5a3a4e;position:relative;justify-self:center;transform:rotate(1.2deg);transition:.6s}
+.phone:hover{transform:rotate(0)}
+.screen{background:var(--ivory);color:var(--ink);border-radius:42px;height:100%;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:104px;height:26px;background:#1d1019;border-radius:999px;z-index:5}
+.status{display:flex;justify-content:space-between;padding:.85rem 1.5rem .2rem;font-size:.72rem;font-weight:600;color:var(--plum)}
+.app-head{padding:.7rem 1.35rem 1rem;display:flex;justify-content:space-between;align-items:center}
+.app-head .hi{font-size:.72rem;color:var(--mut);letter-spacing:.14em;text-transform:uppercase}
+.app-head h3{font-family:"Cormorant Garamond",serif;font-size:1.65rem;color:var(--plum);line-height:1}
+.avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--blush)}
+.viewport{flex:1;overflow:hidden}
+.track{display:flex;height:100%;transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.pane{min-width:100%;padding:.4rem 1.25rem 1.2rem;overflow-y:auto;scrollbar-width:none}.pane::-webkit-scrollbar{display:none}
+.pane h4{font-family:"Cormorant Garamond",serif;font-size:1.35rem;color:var(--plum);margin:.4rem 0 .8rem}
+.svc{display:flex;gap:.85rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.65rem;margin-bottom:.65rem;cursor:pointer;transition:.3s;text-align:left;width:100%;font-family:Jost}
+.svc:hover,.svc.sel{border-color:var(--blush2);box-shadow:0 10px 24px rgba(60,29,50,.12);transform:translateX(3px)}
+.svc img{width:56px;height:56px;border-radius:12px;object-fit:cover;filter:grayscale(.5);transition:.4s}.svc:hover img,.svc.sel img{filter:none}
+.svc b{font-family:"Cormorant Garamond",serif;font-size:1.12rem;color:var(--plum);display:block;line-height:1.05}
+.svc span{font-size:.74rem;color:var(--mut)}.svc .p{margin-left:auto;font-weight:600;color:var(--plum2);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem .85rem;font-size:.8rem;cursor:pointer;font-family:Jost;transition:.25s}
+.chip.sel{background:var(--plum);color:#fff;border-color:var(--plum)}
+.field{margin-bottom:.85rem}.field label{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;display:block;margin-bottom:.35rem}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:.78rem .9rem;font-family:Jost;font-size:.95rem;color:var(--ink);outline:none;transition:.25s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blush2);box-shadow:0 0 0 4px #f3e0da}
+.summary{background:#f6e7df;border:1px dashed var(--blush2);border-radius:14px;padding:.9rem 1rem;font-size:.88rem;line-height:1.6;margin-bottom:1rem;color:#5f4354}
+.confirm{width:100%;justify-content:center}
+.appt{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:1rem;margin-bottom:.7rem}
+.appt b{font-family:"Cormorant Garamond",serif;font-size:1.2rem;color:var(--plum)}
+.appt p{font-size:.84rem;color:var(--mut);line-height:1.55}
+.appt button{margin-top:.55rem;background:none;border:none;color:#a14a4a;font-family:Jost;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:0}
+.empty{text-align:center;color:var(--mut);padding:2.2rem 1rem;font-weight:300;line-height:1.7}
+.tabbar{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);background:rgba(255,250,243,.96);padding:.55rem .6rem .9rem}
+.tab{background:none;border:none;font-family:Jost;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);cursor:pointer;padding:.45rem .2rem;border-radius:12px;transition:.3s}
+.tab .ic{display:block;font-size:1.05rem;margin-bottom:.15rem}
+.tab.active{color:var(--plum);background:#f3e0da;font-weight:600}
+/* booking form */
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start}
+.book-img{border-radius:200px 200px 18px 18px;height:560px;width:100%;object-fit:cover;filter:grayscale(.55) sepia(.15);transition:.8s}
+.book-img:hover{filter:none}
+form.main{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:2rem;box-shadow:0 30px 60px rgba(60,29,50,.08)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+footer{background:var(--plum);color:#e8d3dc;padding:3.5rem 0 2rem;margin-top:2rem}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer .logo{color:#fff}footer p{font-weight:300;line-height:1.7;max-width:26rem;color:#d8bcc9}
+.legal{border-top:1px solid rgba(233,200,194,.25);margin-top:2.4rem;padding-top:1.2rem;font-size:.78rem;color:#c9a7b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);background:var(--plum);color:#fff;padding:1rem 1.4rem;border-radius:14px;box-shadow:0 24px 50px rgba(0,0,0,.3);z-index:99;transition:.5s cubic-bezier(.2,.9,.3,1.2);max-width:92vw;text-align:center;font-size:.94rem}
+#toast.show{transform:translate(-50%,0)}#toast b{color:var(--blush);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.15rem}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){nav.links{display:none}.hero-grid,.app-grid,.book-grid{grid-template-columns:1fr}.collage{min-height:460px}.collage .main{height:430px}.cards{grid-template-columns:1fr 1fr}.sec-head{grid-template-columns:1fr}.trow{grid-template-columns:38px 1fr auto}.trow .dur{display:none}.book-img{height:380px}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.issue span:nth-child(2){display:none}.badge{left:0}.trow{gap:.7rem}.trow h3{font-size:1.4rem}.app-sec{border-radius:24px}section{padding:3.8rem 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo-bar"><b>Demo concept</b> · Sample treatments &amp; prices · Not the spa's live website</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">Classy <em>Luxuriant</em><small>Spa · Cebu City</small></a>
+<nav class="links"><a href="#treatments">Treatments</a><a href="#therapists">Therapists</a><a href="#app">Booking App</a><a href="#book">Book</a></nav>
+<a class="btn solid" href="#book">Reserve</a></div></header>
+
+<main>
+<div class="wrap hero">
+<div class="issue"><span>Cebu City, Philippines</span><span>The Pearl &amp; Champagne Edit</span><span>Listed open 24 hours</span></div>
+<div class="hero-grid">
+<div class="reveal">
+<p class="eyebrow">Spa · Salon · Slow rituals</p>
+<h1><span class="thin">welcome to</span>Classy<br><em>Luxuriant</em><br>Spa</h1>
+<p class="lede">A calm, editorial home for Cebu's round-the-clock spa — a treatment menu you can actually read, prices up front, and a booking app in your pocket. This concept shows how it could feel.</p>
+<div class="hero-cta"><a class="btn solid" href="#app">Try the booking app</a><a class="btn" href="#treatments">View treatments</a></div>
+<p class="open-note" style="margin-top:1.3rem"><span class="dot"></span> Listed as a 24/7 spa — hours to confirm with the spa.</p>
+</div>
+<div class="collage reveal">
+<span class="vert">Pearl — Champagne — Plum</span>
+<img class="main" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1100&auto=format&fit=crop" alt="Spa treatment with orchids and warm towels">
+<img class="small" src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=800&auto=format&fit=crop" alt="Relaxing massage treatment">
+<div class="badge"><b>Book in a minute</b><span>Pick a treatment, choose a time, done — try the phone below.</span></div>
+</div></div></div>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="treatments"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">01 — The index</p><h2>Treatments, <em>priced plainly</em></h2></div>
+<p>No more guessing from a bare page. A proper menu with durations and sample prices — tap any treatment to load it into the booking app.</p></div>
+<div class="index reveal" id="index"></div>
+<p class="note">* Sample demo prices in Philippine pesos — final menu and rates to be supplied by the spa.</p>
+</div></section>
+
+<section id="therapists" style="padding-top:1rem"><div class="wrap">
+<div class="sec-head reveal"><div><p class="eyebrow">02 — The hands</p><h2>Therapists &amp; <em>rituals</em></h2></div>
+<p>Placeholder profiles showing how the team could be introduced. Hover to bring each portrait into colour.</p></div>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section id="app" style="padding-top:1rem"><div class="app-sec"><div class="wrap app-grid">
+<div class="reveal">
+<p class="eyebrow">03 — The booking app</p>
+<h2>Your spa,<br><em>in your pocket</em></h2>
+<p class="lede">A working mini-app, right here in the phone. Browse services, book a slot, and see it land under My appointments — exactly the flow guests would use.</p>
+<div class="feat">
+<div><b>i.</b><p><strong>Services</strong> — the full menu with sample prices, one tap to select.</p></div>
+<div><b>ii.</b><p><strong>Book</strong> — date, time chips and a clear summary before confirming.</p></div>
+<div><b>iii.</b><p><strong>My appointments</strong> — upcoming visits, with easy cancellation.</p></div>
+</div>
+<p style="color:#c9a7b8;font-size:.85rem">Demo only — nothing is sent or saved. Use the tabs inside the phone.</p>
+</div>
+
+<div class="phone reveal" aria-label="Phone mockup showing booking app demo">
+<div class="screen">
+<div class="notch"></div>
+<div class="status"><span>9:41</span><span>Classy Luxuriant</span><span>▂▄▆</span></div>
+<div class="app-head"><div><p class="hi">Good evening</p><h3>Relax, <em class="serif">beautifully.</em></h3></div>
+<img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop" alt="Guest profile placeholder"></div>
+<div class="viewport"><div class="track" id="track">
+
+<div class="pane" id="pane-services"><h4>Choose a treatment</h4><div id="svcList"></div>
+<p class="note">Sample prices · tap to continue to booking</p></div>
+
+<div class="pane" id="pane-book"><h4>Book your visit</h4>
+<div class="field"><label>Treatment</label><select id="bkService"></select></div>
+<div class="field"><label>Preferred date</label><input type="date" id="bkDate"></div>
+<div class="field"><label>Time</label><div class="chips" id="timeChips"></div></div>
+<div class="field"><label>Your name</label><input id="bkName" placeholder="e.g. Maria Santos" autocomplete="name"></div>
+<div class="summary" id="bkSummary"></div>
+<button class="btn solid confirm" id="confirmBtn" type="button">Confirm demo booking</button></div>
+
+<div class="pane" id="pane-appts"><h4>My appointments</h4><div id="apptList"></div></div>
+
+</div></div>
+<div class="tabbar" role="tablist" aria-label="App screens">
+<button class="tab active" data-screen="0" role="tab"><span class="ic">✿</span>Services</button>
+<button class="tab" data-screen="1" role="tab"><span class="ic">◷</span>Book</button>
+<button class="tab" data-screen="2" role="tab"><span class="ic">♡</span>My appointments</button>
+</div>
+</div></div>
+</div></div></section>
+
+<section id="book"><div class="wrap book-grid">
+<div class="reveal"><p class="eyebrow">04 — Reserve</p><h2>Prefer the<br><em>classic way?</em></h2>
+<p class="lede">The same booking, as a simple form for guests on desktop — or for anyone who likes things written down.</p>
+<img class="book-img" src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=900&auto=format&fit=crop" alt="Spa bath with petals and candles">
+<p class="note" style="margin-top:1rem">Listed contact: <a href="mailto:classyluxuriantspa888@gmail.com" style="text-decoration:underline">classyluxuriantspa888@gmail.com</a></p></div>
+<form class="main reveal" id="mainForm">
+<div class="frow">
+<div class="field"><label>Full name</label><input required name="name" placeholder="Your name" autocomplete="name"></div>
+<div class="field"><label>Mobile number</label><input required name="phone" type="tel" placeholder="+63 …" autocomplete="tel"></div>
+</div>
+<div class="frow">
+<div class="field"><label>Treatment</label><select name="service" id="mainService"></select></div>
+<div class="field"><label>Guests</label><select name="guests"><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4+ guests</option></select></div>
+</div>
+<div class="frow">
+<div class="field"><label>Date</label><input required type="date" name="date" id="mainDate"></div>
+<div class="field"><label>Time</label><input required type="time" name="time" value="19:00"></div>
+</div>
+<div class="field"><label>Notes for the spa</label><textarea name="notes" rows="3" placeholder="Pressure preference, occasion, anything we should prepare…"></textarea></div>
+<button class="btn solid confirm" type="submit">Request appointment — demo</button>
+<p class="note">Demo form: submitting shows a confirmation here only. Nothing is emailed or stored.</p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="foot"><div><a class="logo" href="#">Classy <em style="color:var(--blush)">Luxuriant</em><small>Spa · Cebu City</small></a>
+<p style="margin-top:1rem">A pearl-and-champagne concept for a 24-hour Cebu spa: readable menu, honest sample pricing, and booking that takes a minute.</p></div>
+<div><p class="eyebrow" style="margin-bottom:.8rem">Visit</p><p>Cebu City, Philippines<br>Listed open 24 hours<br><a href="mailto:classyluxuriantspa888@gmail.com">classyluxuriantspa888@gmail.com</a></p></div>
+<div><p class="eyebrow" style="margin-bottom:.8rem">Explore</p><p><a href="#treatments">Treatments</a><br><a href="#therapists">Therapists</a><br><a href="#app">Booking app</a><br><a href="#book">Reserve</a></p></div></div>
+<div class="legal"><span>Demo concept prepared for presentation — not the spa's official website.</span><span>Sample prices · Placeholder profiles · No reviews shown</span></div>
+</div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const TREATMENTS=[
+{n:"Signature Luxuriant Massage",d:"Slow, flowing full-body strokes with warm oil — the house ritual for deep unwinding.",dur:"90 min",p:1299,img:"photo-1600334129128-685c5582fd35"},
+{n:"Hilot-Inspired Deep Relief",d:"Firm, targeted pressure inspired by traditional Filipino hilot, for tired backs and shoulders.",dur:"60 min",p:899,img:"photo-1544161515-4ab6ce6db874"},
+{n:"Swedish Serenity",d:"Gentle-to-medium pressure, long strokes, quiet room. The classic reset.",dur:"60 min",p:799,img:"photo-1515377905703-c4788e51af15"},
+{n:"Hot Stone Ritual",d:"Warm basalt stones melt tension while hands work the deeper layers beneath.",dur:"90 min",p:1499,img:"photo-1540555700478-4be289fbecef"},
+{n:"Pearl Glow Facial",d:"Cleanse, gentle exfoliation, hydrating mask and a lifting facial massage.",dur:"75 min",p:1199,img:"photo-1570172619644-dfd03ed5d881"},
+{n:"Champagne Body Scrub",d:"Full-body polish followed by a moisturising wrap — skin left soft and bright.",dur:"60 min",p:999,img:"photo-1512290923902-8a9f81dc236c"},
+{n:"Couples' Retreat",d:"Two beds, two therapists, one shared quiet hour — with tea to finish.",dur:"90 min",p:2499,img:"photo-1540555700478-4be289fbecef"},
+{n:"Mani–Pedi Luxe",d:"Soak, shape, cuticle care and polish, finished with a hand and foot massage.",dur:"75 min",p:649,img:"photo-1604654894610-df63bc536371"}];
+const peso=v=>"₱"+v.toLocaleString("en-PH");
+const img=(id,w)=>`https://images.unsplash.com/${id}?q=80&w=${w}&auto=format&fit=crop`;
+
+/* marquee */
+const words=["Massage","Facials","Body rituals","Couples' retreat","Open 24 hours","Cebu City"];
+const seq=words.map(w=>`<span>${w}</span><i>✿</i>`).join("");
+document.getElementById("mq").innerHTML=seq+seq;
+
+/* treatments index */
+document.getElementById("index").innerHTML=TREATMENTS.map((t,i)=>`
+<article class="trow" data-i="${i}" tabindex="0" role="button" aria-label="Book ${t.n}">
+<span class="no">No. ${String(i+1).padStart(2,"0")}</span>
+<div><h3>${t.n}</h3><p>${t.d}</p></div>
+<span class="dur">${t.dur}</span>
+<span class="price">${peso(t.p)}<small>sample price</small></span></article>`).join("");
+
+/* therapist / ritual cards */
+const CARDS=[
+{n:"Senior Therapist",r:"Signature massage · Sample profile",d:"Placeholder for the spa's lead therapist — years of practice, specialities and languages would sit here.",img:"photo-1494790108377-be9c29b29330"},
+{n:"Facial Specialist",r:"Pearl Glow facial · Sample profile",d:"Placeholder profile for skin treatments, from deep-cleansing facials to pre-event glow rituals.",img:"photo-1438761681033-6461ffad8d80"},
+{n:"Body Ritual Therapist",r:"Scrubs & wraps · Sample profile",d:"Placeholder profile for body polishes, wraps and the champagne scrub ritual.",img:"photo-1544005313-94ddf0286df2"},
+{n:"Nail Artist",r:"Mani–Pedi Luxe · Sample profile",d:"Placeholder profile for nail care and polish artistry, finished with massage.",img:"photo-1531123897727-8f129e1688ce"}];
+document.getElementById("cards").innerHTML=CARDS.map(c=>`
+<article class="card reveal"><div class="ph"><img loading="lazy" src="${img(c.img,700)}" alt="${c.n} placeholder portrait"></div>
+<div class="bd"><h3>${c.n}</h3><p class="role">${c.r}</p><p>${c.d}</p><span class="tag">Placeholder — real team to add</span></div></article>`).join("");
+
+/* phone app */
+const track=document.getElementById("track"),tabs=[...document.querySelectorAll(".tab")];
+let selected=0,selTime="7:00 PM",appts=[];
+function goScreen(i){track.style.transform=`translateX(-${i*100}%)`;tabs.forEach((t,j)=>t.classList.toggle("active",j===i))}
+tabs.forEach(t=>t.addEventListener("click",()=>goScreen(+t.dataset.screen)));
+
+const svcList=document.getElementById("svcList"),bkService=document.getElementById("bkService"),mainService=document.getElementById("mainService");
+svcList.innerHTML=TREATMENTS.map((t,i)=>`<button type="button" class="svc${i===0?" sel":""}" data-i="${i}">
+<img src="${img(t.img,200)}" alt=""><span><b>${t.n}</b><span>${t.dur} · sample price</span></span><span class="p">${peso(t.p)}</span></button>`).join("");
+const opts=TREATMENTS.map((t,i)=>`<option value="${i}">${t.n} — ${peso(t.p)} (${t.dur})</option>`).join("");
+bkService.innerHTML=opts;mainService.innerHTML=opts;
+
+const today=new Date(),iso=d=>d.toISOString().slice(0,10);
+const bkDate=document.getElementById("bkDate"),mainDate=document.getElementById("mainDate");
+bkDate.min=mainDate.min=iso(today);bkDate.value=mainDate.value=iso(today);
+const times=["10:00 AM","1:00 PM","4:00 PM","7:00 PM","9:00 PM","11:00 PM"];
+const chipBox=document.getElementById("timeChips");
+chipBox.innerHTML=times.map(t=>`<button type="button" class="chip${t===selTime?" sel":""}" data-t="${t}">${t}</button>`).join("");
+chipBox.addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;selTime=c.dataset.t;
+chipBox.querySelectorAll(".chip").forEach(x=>x.classList.toggle("sel",x===c));summary()});
+
+function fmtDate(v){return v?new Date(v+"T12:00").toLocaleDateString("en-PH",{weekday:"short",month:"short",day:"numeric"}):"—"}
+function summary(){const t=TREATMENTS[selected];
+document.getElementById("bkSummary").innerHTML=`<b>${t.n}</b> · ${t.dur}<br>${fmtDate(bkDate.value)} at ${selTime} · <b>${peso(t.p)}</b> sample price<br><span style="color:var(--mut)">Pay at the spa. Free to reschedule in this demo.</span>`}
+function selectService(i,go){selected=i;bkService.value=i;mainService.value=i;
+svcList.querySelectorAll(".svc").forEach((s,j)=>s.classList.toggle("sel",j===i));summary();if(go)goScreen(1)}
+svcList.addEventListener("click",e=>{const s=e.target.closest(".svc");if(s)selectService(+s.dataset.i,true)});
+bkService.addEventListener("change",()=>selectService(+bkService.value,false));
+mainService.addEventListener("change",()=>selectService(+mainService.value,false));
+bkDate.addEventListener("change",summary);
+document.querySelectorAll(".trow").forEach(r=>{const act=()=>{selectService(+r.dataset.i,true);
+document.getElementById("app").scrollIntoView({behavior:"smooth"})};
+r.addEventListener("click",act);r.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();act()}})});
+
+let toastTimer;
+function toast(html){const el=document.getElementById("toast");el.innerHTML=html;el.classList.add("show");
+clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),4200)}
+
+function renderAppts(){const box=document.getElementById("apptList");
+box.innerHTML=appts.length?appts.map((a,i)=>`<div class="appt"><b>${a.n}</b>
+<p>${a.date} at ${a.time} · ${a.dur}<br>${peso(a.p)} sample price · pay at spa${a.name?`<br>Booked for ${a.name}`:""}</p>
+<button type="button" data-cancel="${i}">Cancel appointment</button></div>`).join("")
+:`<div class="empty">✿<br>No appointments yet.<br>Choose a treatment and your visit will appear here.</div>`}
+document.getElementById("apptList").addEventListener("click",e=>{const b=e.target.closest("[data-cancel]");if(!b)return;
+const [gone]=appts.splice(+b.dataset.cancel,1);renderAppts();toast(`<b>Cancelled.</b> ${gone.n} removed from your list.`)});
+
+document.getElementById("confirmBtn").addEventListener("click",()=>{
+const t=TREATMENTS[selected],name=document.getElementById("bkName").value.trim();
+appts.unshift({n:t.n,dur:t.dur,p:t.p,date:fmtDate(bkDate.value),time:selTime,name});
+renderAppts();goScreen(2);
+toast(`<b>Booked, beautifully.</b> ${t.n} · ${fmtDate(bkDate.value)} at ${selTime} (demo)`)});
+
+document.getElementById("mainForm").addEventListener("submit",e=>{e.preventDefault();
+const f=new FormData(e.target),t=TREATMENTS[+f.get("service")];
+appts.unshift({n:t.n,dur:t.dur,p:t.p,date:fmtDate(f.get("date")),time:f.get("time"),name:f.get("name")});
+renderAppts();
+toast(`<b>Request received (demo).</b> ${t.n} for ${f.get("name")} — see it in the app under My appointments.`);
+document.getElementById("app").scrollIntoView({behavior:"smooth"});setTimeout(()=>goScreen(2),650)});
+
+summary();renderAppts();
+
+/* scroll reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>

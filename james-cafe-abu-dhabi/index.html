@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>James Cafe — Rabdan, Abu Dhabi | Demo Concept</title>
+<meta name="description" content="Demo concept website for James Cafe, Rabdan, Abu Dhabi. Sample menu and prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:"DM Sans",sans-serif;background:#f6efe3;color:#2b1a12;overflow-x:hidden}
+:root{--ink:#2b1a12;--cream:#f6efe3;--terra:#c75b39;--olive:#6b7c4f;--gold:#d9a441}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.demo-bar{background:var(--ink);color:#f6efe3;text-align:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(246,239,227,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e2d4bd}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:26px}.logo em{color:var(--terra);font-style:italic}
+.links{display:flex;gap:28px;font-size:14px;font-weight:700}.links a{position:relative}.links a:after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:var(--terra);transition:.3s}.links a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff;padding:14px 24px;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(199,91,57,.35)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+/* HERO — editorial arch layout */
+.hero{padding:56px 5vw 30px;display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center;max-width:1400px;margin:auto}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--terra)}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,7.2vw,104px);line-height:.92;font-weight:900;margin:18px 0}
+h1 i{color:var(--terra);font-weight:500}
+.lede{font-size:18px;line-height:1.65;color:#5b4636;max-width:520px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.meta{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}.meta b{font-family:Fraunces,serif;font-size:22px;display:block}.meta span{font-size:13px;color:#7a6350}
+.hero-art{position:relative}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(43,26,18,.25)}
+.arch img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.stamp{position:absolute;left:-34px;bottom:44px;background:var(--olive);color:#fff;width:128px;height:128px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:Fraunces,serif;font-style:italic;padding:16px;transform:rotate(-10deg);animation:spinPulse 7s ease-in-out infinite}
+@keyframes spinPulse{50%{transform:rotate(4deg) scale(1.06)}}
+.chip{position:absolute;right:-8px;top:36px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 36px rgba(0,0,0,.16);font-weight:700}.chip small{display:block;color:#8a715c;font-weight:500}
+/* marquee */
+.marquee{background:var(--ink);color:var(--cream);overflow:hidden;padding:16px 0;transform:rotate(-1.2deg) scale(1.02);margin:44px 0}
+.track{display:flex;gap:44px;width:max-content;animation:scroll 24s linear infinite;font-family:Fraunces,serif;font-size:22px;font-style:italic;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:70px 5vw;max-width:1400px;margin:auto}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-family:Fraunces,serif;font-size:clamp(38px,5vw,64px);line-height:1}h2 i{color:var(--terra)}
+.note{font-size:13px;background:#fff3d9;border:1px dashed var(--gold);padding:10px 14px;border-radius:10px}
+/* menu tabs */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tab{padding:11px 20px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:700;cursor:pointer;transition:.25s;font-family:inherit}
+.tab.active,.tab:hover{background:var(--ink);color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 56px}
+.item{display:flex;justify-content:space-between;gap:16px;padding:18px 6px;border-bottom:1px dotted #c9b394;transition:.25s;border-radius:10px}
+.item:hover{background:#fff;transform:translateX(6px);padding-left:14px}
+.item h3{font-family:Fraunces,serif;font-size:20px}.item p{color:#7a6350;font-size:14px;margin-top:4px;line-height:1.5}
+.price{font-family:Fraunces,serif;font-weight:900;color:var(--terra);white-space:nowrap}
+.tag{font-size:11px;background:var(--olive);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:middle;margin-left:8px;font-family:"DM Sans"}
+.hidden{display:none!important}
+/* gallery strip */
+.gallery{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 20px;scroll-snap-type:x mandatory}
+.gallery figure{flex:0 0 320px;scroll-snap-align:start;cursor:pointer}
+.gallery img{height:380px;width:100%;object-fit:cover;border-radius:20px;transition:.45s}
+.gallery figure:hover img{transform:scale(1.03) rotate(-1deg)}
+.gallery figcaption{font-family:Fraunces,serif;font-style:italic;margin-top:12px;font-size:18px}
+/* booking + visit split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:#fff;border-radius:26px;padding:36px;box-shadow:0 20px 44px rgba(43,26,18,.10)}
+.card.dark{background:var(--ink);color:var(--cream)}
+.card h3{font-family:Fraunces,serif;font-size:32px;margin-bottom:10px}
+label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;display:block;margin:18px 0 7px}
+input,select{width:100%;padding:14px 16px;border:1.5px solid #e2d4bd;border-radius:12px;font:inherit;background:#fffdf8}
+input:focus,select:focus{outline:2px solid var(--terra);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wa{background:#25d366;color:#07351a;width:100%;justify-content:center;margin-top:24px;font-size:16px}
+.confirm{display:none;margin-top:20px;background:#e9f7ee;border:1px solid #9ed8ae;padding:18px;border-radius:14px;line-height:1.6}
+.confirm.show{display:block;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.94);opacity:0}}
+.hours div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid rgba(246,239,227,.18)}
+.map{height:210px;border-radius:18px;margin-top:22px;background:linear-gradient(135deg,#3a2a1e,#6b7c4f);display:grid;place-items:center;text-align:center;padding:20px;font-family:Fraunces,serif;font-style:italic;font-size:20px}
+footer{background:var(--ink);color:var(--cream);padding:54px 5vw;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .logo{font-size:34px}
+.reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+.lightbox{position:fixed;inset:0;background:rgba(20,12,8,.92);z-index:99;display:none;place-items:center;padding:24px}.lightbox.open{display:grid}
+.lightbox img{max-height:84vh;border-radius:18px}.lightbox button{position:absolute;top:20px;right:24px;background:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+@media(max-width:820px){.links{display:none}.hero,.split,.menu-grid{grid-template-columns:1fr}.hero{padding-top:34px}.stamp{left:6px;width:104px;height:104px}.chip{right:6px}.gallery figure{flex-basis:78vw}.card{padding:26px 22px}section{padding:52px 5vw}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo-bar">Demo concept — sample menu, prices &amp; details for illustration only</div>
+<nav><a class="logo" href="#">James <em>Cafe</em></a><div class="links"><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div><a class="btn" href="#book">Book a table</a></nav>
+
+<header class="hero">
+ <div class="reveal in">
+  <p class="eyebrow">Rabdan · Abu Dhabi · UAE</p>
+  <h1>Slow mornings,<br><i>bold coffee,</i><br>warm corners.</h1>
+  <p class="lede">A neighbourhood cafe concept for Rabdan — specialty coffee, all-day brunch and quiet corners to work, meet and unwind. This is a demo design with sample content.</p>
+  <div class="hero-cta"><a class="btn" href="#book">Reserve via WhatsApp →</a><a class="btn ghost" href="#menu">See the menu</a></div>
+  <div class="meta"><div><b>7 AM – 11 PM</b><span>Sample opening hours</span></div><div><b>Rabdan</b><span>Abu Dhabi, UAE</span></div><div><b>All day</b><span>Brunch &amp; coffee</span></div></div>
+ </div>
+ <div class="hero-art reveal in">
+  <div class="arch"><img id="heroImg" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" alt="Warm cafe interior with wooden tables"></div>
+  <div class="stamp">freshly<br>brewed<br>daily ✳</div>
+  <div class="chip">☕ Flat White<small>Sample price · AED 22</small></div>
+ </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="menu" class="reveal">
+ <div class="sec-head"><div><p class="eyebrow">Eat &amp; drink</p><h2>The <i>menu</i></h2></div><p class="note">Demo concept — sample menu &amp; prices in AED. Final menu to be confirmed by the cafe.</p></div>
+ <div class="tabs" role="tablist">
+  <button class="tab active" data-cat="coffee">Coffee</button><button class="tab" data-cat="brunch">Brunch</button><button class="tab" data-cat="sweet">Sweet &amp; Bakery</button>
+ </div>
+ <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<section id="gallery" class="reveal" style="padding-top:10px">
+ <div class="sec-head"><div><p class="eyebrow">Inside James</p><h2>Gallery <i>→</i></h2></div><p class="note">Tap any photo to enlarge. Stock photography for demo.</p></div>
+ <div class="gallery" id="galleryRow"></div>
+</section>
+
+<section class="reveal" style="padding-top:10px"><div class="split">
+ <div class="card" id="book">
+  <p class="eyebrow">Table booking demo</p><h3>Reserve on WhatsApp</h3>
+  <p style="color:#7a6350;line-height:1.6">Fill this in and we’ll draft your WhatsApp message. Demo only — nothing is sent or booked.</p>
+  <form id="bookForm">
+   <label for="name">Your name</label><input id="name" required placeholder="e.g. Sara">
+   <div class="row"><div><label for="date">Date</label><input id="date" type="date" required></div>
+   <div><label for="time">Time</label><select id="time"><option>9:00 AM</option><option>11:00 AM</option><option selected>1:00 PM</option><option>4:00 PM</option><option>7:00 PM</option><option>9:00 PM</option></select></div></div>
+   <div class="row"><div><label for="guests">Guests</label><select id="guests"><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></div>
+   <div><label for="area">Seating</label><select id="area"><option>Indoor</option><option>Window</option><option>Outdoor</option><option>Quiet corner</option></select></div></div>
+   <button class="btn wa" type="submit">💬 Prepare WhatsApp booking</button>
+  </form>
+  <div class="confirm" id="confirm" role="status"></div>
+ </div>
+ <div class="card dark" id="visit">
+  <p class="eyebrow" style="color:var(--gold)">Find us</p><h3>Rabdan, Abu Dhabi</h3>
+  <p style="opacity:.8;line-height:1.6">Sample location details for this demo concept. Exact address and phone to be added on launch.</p>
+  <div class="hours" style="margin-top:18px">
+   <div><span>Monday – Thursday</span><b>7:00 AM – 11:00 PM</b></div>
+   <div><span>Friday</span><b>7:00 AM – 12:00 AM</b></div>
+   <div><span>Saturday – Sunday</span><b>8:00 AM – 12:00 AM</b></div>
+  </div>
+  <div class="map">📍 Rabdan, Abu Dhabi<br><small style="font-family:'DM Sans';font-style:normal;opacity:.85">Map embed placeholder — demo</small></div>
+ </div>
+</div></section>
+
+<footer><div><div class="logo">James <em style="color:var(--gold)">Cafe</em></div><p style="opacity:.75;margin-top:8px">Rabdan · Abu Dhabi · UAE</p></div>
+<p style="opacity:.75;max-width:380px;line-height:1.6">Demo concept website. Sample menu, prices, hours and details — not the cafe’s official site.</p></footer>
+
+<div class="lightbox" id="lightbox"><button id="lbClose" aria-label="Close">✕</button><img id="lbImg" alt="Enlarged gallery photo"></div>
+<script>
+const MENU={
+ coffee:[["Espresso","Double shot, single-origin beans","AED 16",""],["Flat White","Velvety steamed milk, double ristretto","AED 22","Popular"],["Spanish Latte","Condensed milk, espresso, steamed milk","AED 26",""],["Cold Brew","18-hour steep, served over ice","AED 24",""],["Matcha Latte","Ceremonial-grade matcha, oat milk option","AED 28","New"],["Arabic Coffee","Cardamom-spiced, served with dates","AED 20",""]],
+ brunch:[["Shakshuka","Spiced tomato, baked eggs, sourdough","AED 42","Popular"],["Avocado Toast","Sourdough, smashed avocado, poached egg","AED 38",""],["Halloumi Sandwich","Grilled halloumi, pesto, rocket","AED 36",""],["James Breakfast","Eggs your way, beans, mushrooms, toast","AED 48",""],["Granola Bowl","Greek yoghurt, honey, seasonal fruit","AED 34",""],["Chicken Wrap","Grilled chicken, garlic sauce, fries","AED 40",""]],
+ sweet:[["Basque Cheesecake","Caramelised top, creamy centre","AED 28","Popular"],["Croissant","Butter or almond, baked daily","AED 18",""],["Date Pudding","Warm date cake, salted caramel","AED 30",""],["Brownie","Dark chocolate, sea salt flakes","AED 20",""],["Pistachio Cake","Pistachio sponge, rose cream","AED 32","New"],["Affogato","Vanilla gelato, double espresso","AED 24",""]]};
+const grid=document.getElementById('menuGrid');
+function render(cat){grid.innerHTML=MENU[cat].map(([n,d,p,t])=>`<article class="item"><div><h3>${n}${t?`<span class="tag">${t}</span>`:''}</h3><p>${d}</p></div><span class="price">${p}</span></article>`).join('')}
+render('coffee');
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(b.dataset.cat)});
+const words=['Specialty Coffee','All-Day Brunch','Fresh Bakery','Rabdan · Abu Dhabi','Quiet Work Corners','Spanish Latte'];
+document.getElementById('track').innerHTML=(words.concat(words)).map(w=>`<span>${w} ✳</span>`).join('');
+const GAL=[["photo-1509042239860-f550ce710b93","Latte art, poured slow"],["photo-1521017432531-fbd92d768814","The window seats"],["photo-1495474472287-4d71bcdd2085","First cup of the day"],["photo-1445116572660-236099ec97a0","Corners to linger in"],["photo-1559496417-e7f25cb247f3","Beans, roasted fresh"],["photo-1511920170033-f8396924c348","Espresso, up close"]];
+document.getElementById('galleryRow').innerHTML=GAL.map(([id,c])=>`<figure data-full="https://images.unsplash.com/${id}?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" src="https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=80" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('');
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');
+document.querySelectorAll('.gallery figure').forEach(f=>f.onclick=()=>{lbImg.src=f.dataset.full;lb.classList.add('open')});
+document.getElementById('lbClose').onclick=()=>lb.classList.remove('open');lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced){addEventListener('scroll',()=>{document.getElementById('heroImg').style.transform=`translateY(${scrollY*-0.06}px)`},{passive:true})}
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('date').value=new Date().toISOString().slice(0,10);
+document.getElementById('bookForm').onsubmit=e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value;
+ const msg=`Hello James Cafe! I'd like to book a table for ${v('guests')} on ${v('date')} at ${v('time')} (${v('area')} seating). Name: ${v('name')}.`;
+ const c=document.getElementById('confirm');
+ c.innerHTML=`<b>✓ Demo booking ready, ${v('name')}!</b><br>Your WhatsApp message would read:<br><i>“${msg}”</i><br><small>Demo only — nothing was sent. On the live site this opens WhatsApp to the cafe’s number.</small>`;
+ c.classList.add('show');c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});};
+</script></body></html>

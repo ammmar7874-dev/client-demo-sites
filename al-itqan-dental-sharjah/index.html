@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al Itqan Dental Clinic — Al Majaz 3, Sharjah | Demo Concept</title>
+<meta name="description" content="Demo concept for Al Itqan Dental Clinic, Al Majaz 3, Sharjah. Sample treatments and appointment form.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Sora:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",sans-serif;background:#f4faf9;color:#073b4c;overflow-x:hidden}
+:root{--teal:#0e7c7b;--deep:#073b4c;--mint:#dff3ef;--coral:#ff8a65}
+.demo{background:var(--deep);color:#fff;text-align:center;padding:9px 16px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;position:sticky;top:0;background:#f4faf9ee;backdrop-filter:blur(10px);z-index:20}
+.logo{display:flex;align-items:center;gap:12px;font-family:Sora,sans-serif;font-weight:800;font-size:20px}
+.logo .mark{width:42px;height:42px;border-radius:14px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:22px}
+.logo small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+nav .links{display:flex;gap:26px;font-weight:800;font-size:14px}
+a{color:inherit;text-decoration:none}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:15px 28px;border-radius:999px;font-weight:800;border:0;cursor:pointer;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px #0e7c7b44;background:#0a6665}
+.btn.wa{background:#25a35a}.btn.wa:hover{background:#1d8a4c;box-shadow:0 16px 32px #25a35a44}
+.btn.ghost{background:#fff;color:var(--deep);border:2px solid var(--mint)}
+.hero{padding:4vw 5vw 80px;display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#0e7c7b22 1.6px,transparent 1.6px);background-size:26px 26px;mask-image:linear-gradient(90deg,#0006,transparent 65%);z-index:-1}
+.eyebrow{letter-spacing:.26em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--teal)}
+h1,h2{font-family:Sora,sans-serif;line-height:1.02;letter-spacing:-.02em}
+h1{font-size:clamp(48px,6.8vw,88px);margin:18px 0}h1 em,h2 em{color:var(--teal);font-style:normal;position:relative}
+.lede{font-size:18px;line-height:1.7;color:#3c5a66;max-width:540px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pills span{background:#fff;border:1px solid var(--mint);padding:9px 16px;border-radius:999px;font-weight:800;font-size:13px}
+.hero-visual{position:relative}
+.hero-visual .main{width:100%;height:580px;object-fit:cover;border-radius:48px 48px 48px 140px;display:block;box-shadow:0 36px 70px #073b4c33}
+.float{position:absolute;background:#fff;border-radius:22px;padding:16px 20px;box-shadow:0 22px 44px #073b4c2b;animation:floaty 5s ease-in-out infinite}
+.float.a{left:-34px;bottom:64px}.float.b{right:-14px;top:38px;animation-delay:1.4s}
+.float strong{font-family:Sora,sans-serif;display:block}.float span{font-size:13px;color:#5a7681}
+.float .dot{width:12px;height:12px;border-radius:50%;background:#25a35a;display:inline-block;margin-right:8px}
+@keyframes floaty{50%{transform:translateY(-12px)}}
+.marquee{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;padding:15px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite;font-family:Sora,sans-serif;font-weight:700}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 5vw}h2{font-size:clamp(38px,5.4vw,64px);margin:14px 0 16px}
+.sub{line-height:1.7;color:#3c5a66;max-width:620px}
+.treat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.tcard{background:#fff;border:2px solid var(--mint);border-radius:30px;padding:30px;cursor:pointer;transition:.35s;position:relative}
+.tcard:hover{transform:translateY(-8px);border-color:var(--teal);box-shadow:0 26px 50px #073b4c1f}
+.tcard.sel{border-color:var(--teal);background:var(--mint)}
+.tcard .icon{width:58px;height:58px;border-radius:19px;background:var(--mint);display:grid;place-items:center;font-size:27px;margin-bottom:20px;transition:.35s}
+.tcard:hover .icon{background:var(--teal);color:#fff;transform:rotate(-8deg) scale(1.06)}
+.tcard h3{font-family:Sora,sans-serif;font-size:22px;margin-bottom:10px}
+.tcard p{line-height:1.65;color:#3c5a66;font-size:15px}
+.tcard .from{margin-top:18px;font-weight:800;color:var(--teal)}
+.tcard .pick{position:absolute;top:22px;right:22px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#8aa5ae}
+.tcard.sel .pick{color:var(--teal)}
+.note{font-size:13px;color:#6d8a94;margin-top:22px}
+.doctor{display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center;background:#fff;border-radius:48px;margin:0 2vw}
+.doctor img{width:100%;height:540px;object-fit:cover;border-radius:36px;display:block}
+.sample-tag{display:inline-block;background:#fff3ec;color:#c85a32;padding:8px 16px;border-radius:999px;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.checks{list-style:none;padding:0;margin-top:26px;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;line-height:1.6;color:#3c5a66}
+.checks li:before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-weight:800}
+.app{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.phones{display:flex;justify-content:center}
+.phone{width:272px;max-width:76vw;background:#0b2e3a;border-radius:46px;padding:12px;box-shadow:0 38px 74px #073b4c4d;transform:rotate(-3deg);transition:.5s}
+.phone:hover{transform:rotate(0) translateY(-8px)}
+.screen{background:#f7fcfb;border-radius:36px;overflow:hidden;min-height:540px;padding:24px 20px}
+.screen h4{font-family:Sora,sans-serif;font-size:23px;margin:8px 0 6px}
+.screen p{font-size:13px;color:#5a7681;line-height:1.55}
+.appt{background:#fff;border:1px solid var(--mint);border-radius:18px;padding:15px;margin-top:12px;cursor:pointer;transition:.25s}
+.appt:hover,.appt.sel{border-color:var(--teal);background:var(--mint);transform:translateX(4px)}
+.appt strong{display:block;font-size:14px}.appt span{font-size:12px;color:#5a7681}
+.screen .btn{width:100%;margin-top:18px;text-align:center}
+#appMsg{margin-top:14px;font-weight:800;color:var(--teal);font-size:13px;text-align:center}
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:start}
+form{background:#fff;border:1px solid var(--mint);border-radius:36px;padding:36px;box-shadow:0 28px 60px #073b4c1a}
+label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;margin:18px 0 8px}
+input,select,textarea{width:100%;padding:15px;border:2px solid var(--mint);border-radius:15px;background:#fbfefd;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.times{display:flex;gap:9px;flex-wrap:wrap}.times button{padding:10px 16px;border-radius:999px;border:2px solid var(--mint);background:#fff;cursor:pointer;font-weight:800;transition:.2s}
+.times button:hover{transform:translateY(-2px)}.times button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+form .btn{width:100%;margin-top:24px}
+.confirm{display:none;text-align:center;padding:26px 8px}.confirm.show{display:block;animation:pop .5s}
+@keyframes pop{from{opacity:0;transform:scale(.95)}}
+.tick{width:76px;height:76px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:35px;margin:0 auto 18px}
+.side{display:grid;gap:20px}
+.map{min-height:320px;border-radius:36px;position:relative;overflow:hidden;background:linear-gradient(90deg,#dff3ef 1px,transparent 1px),linear-gradient(#dff3ef 1px,transparent 1px),#eef8f5;background-size:44px 44px;border:2px dashed #9fc9c4;display:grid;place-items:center;text-align:center;padding:30px}
+.map:before{content:"";position:absolute;width:130%;height:56px;background:#cfe9e4;transform:rotate(-18deg);border-radius:999px}
+.map .pin{position:relative;font-size:46px;animation:floaty 3.4s ease-in-out infinite}
+.map strong{position:relative;font-family:Sora,sans-serif;font-size:21px;display:block;margin-top:8px}
+.map span{position:relative;color:#5a7681;line-height:1.6}
+.wa-card{background:var(--deep);color:#fff;border-radius:36px;padding:32px}
+.wa-card h3{font-family:Sora,sans-serif;font-size:26px;margin-bottom:12px}
+.wa-card p{line-height:1.7;color:#bcd6dc;margin-bottom:22px}
+footer{padding:50px 5vw;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--mint);color:#5a7681}
+.reveal{opacity:0;transform:translateY(34px);transition:.85s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:840px){nav .links{display:none}nav{padding:14px 4vw}nav .btn{padding:11px 16px;font-size:13px;white-space:nowrap}.logo{font-size:16px}.logo .mark{width:36px;height:36px}.hero,.doctor,.app,.book{grid-template-columns:1fr}.hero-visual .main{height:430px;border-radius:36px 36px 36px 90px}
+.float.a{left:10px}.float.b{right:10px}.treat{grid-template-columns:1fr}.doctor{margin:0;padding:64px 5vw}.doctor img{height:400px}.grid2{grid-template-columns:1fr}section{padding:64px 5vw}form{padding:25px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="demo">Demo concept — sample treatments &amp; prices · Not the live clinic website</div>
+<nav><a class="logo" href="#"><span class="mark">✚</span><span>Al Itqan<small>Dental Clinic · Sharjah</small></span></a>
+<div class="links"><a href="#treatments">Treatments</a><a href="#doctor">Doctor</a><a href="#app">App</a><a href="#visit">Visit</a></div>
+<a class="btn" href="#book">Book appointment</a></nav>
+
+<header class="hero">
+<div class="reveal"><p class="eyebrow">Al Majaz 3 · Sharjah, UAE</p>
+<h1>A calmer way to care for your <em>smile.</em></h1>
+<p class="lede">General, cosmetic and family dentistry in Al Majaz 3 — clear explanations before treatment, gentle appointments, and booking that takes a minute.</p>
+<div class="hero-cta"><a class="btn" href="#book">Book an appointment</a><button class="btn wa" data-wa type="button">WhatsApp the clinic</button></div>
+<div class="pills"><span>Check-ups &amp; cleaning</span><span>Orthodontics</span><span>Implants</span><span>Kids' dentistry</span></div></div>
+<div class="hero-visual reveal"><img class="main" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1300&q=80" alt="Modern dental treatment room">
+<div class="float a"><strong>Next available</strong><span>Sample slot · Today 5:30 PM</span></div>
+<div class="float b"><strong><span class="dot"></span>Booking open</strong><span>Demo availability</span></div></div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>Check-up ✦ Cleaning ✦ Whitening ✦ Braces ✦ Implants ✦ Root canal ✦ Kids' dentistry ✦ Check-up ✦ Cleaning ✦ Whitening ✦ Braces ✦ Implants ✦ Root canal ✦ Kids' dentistry ✦&nbsp;</div></div>
+
+<section id="treatments"><p class="eyebrow reveal">Treatments · sample prices</p><h2 class="reveal">Choose a treatment,<br><em>we'll take it from there.</em></h2>
+<p class="sub reveal">Tap a card to select it — it fills into the appointment form below. Prices are sample demo prices in AED.</p>
+<div class="treat reveal" id="treatGrid">
+<article class="tcard sel" data-treatment="Check-up &amp; cleaning"><span class="pick">Selected</span><div class="icon">🦷</div><h3>Check-up &amp; cleaning</h3><p>Examination, scale and polish, and a clear plan for anything that needs attention.</p><p class="from">from AED 199*</p></article>
+<article class="tcard" data-treatment="Teeth whitening"><span class="pick">Tap to select</span><div class="icon">✨</div><h3>Teeth whitening</h3><p>In-clinic whitening with shade assessment before and after treatment.</p><p class="from">from AED 699*</p></article>
+<article class="tcard" data-treatment="Orthodontics / braces"><span class="pick">Tap to select</span><div class="icon">◡</div><h3>Orthodontics</h3><p>Braces and aligner consultations with a staged treatment plan and review visits.</p><p class="from">consultation AED 150*</p></article>
+<article class="tcard" data-treatment="Dental implants"><span class="pick">Tap to select</span><div class="icon">⬢</div><h3>Dental implants</h3><p>Assessment, planning and implant restoration explained step by step.</p><p class="from">assessment AED 250*</p></article>
+<article class="tcard" data-treatment="Root canal treatment"><span class="pick">Tap to select</span><div class="icon">◎</div><h3>Root canal</h3><p>Pain-focused assessment and endodontic treatment to save the natural tooth where possible.</p><p class="from">from AED 899*</p></article>
+<article class="tcard" data-treatment="Kids' dentistry"><span class="pick">Tap to select</span><div class="icon">☺</div><h3>Kids' dentistry</h3><p>Gentle first visits, fluoride, sealants and habit guidance for parents.</p><p class="from">from AED 149*</p></article>
+</div><p class="note">* Demo concept — sample prices for layout only; confirm current fees with the clinic.</p></section>
+
+<section class="doctor" id="doctor">
+<img class="reveal" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=80" alt="Doctor portrait (sample photo)">
+<div class="reveal"><span class="sample-tag">Sample profile — replace with real doctor</span>
+<h2 style="margin-top:20px">Meet your<br><em>dentist.</em></h2>
+<p class="sub">This is a placeholder introduction for the demo. The live site would carry the treating doctor's real name, photo, qualifications, licence details and languages spoken — none are invented here.</p>
+<ul class="checks">
+<li>Every treatment explained in plain language before it begins</li>
+<li>Options and costs discussed up front, in writing where helpful</li>
+<li>Comfort-first appointments, with breaks whenever you need one</li>
+</ul>
+<div class="hero-cta"><a class="btn" href="#book">Request a consultation</a></div></div>
+</section>
+
+<section class="app" id="app"><div class="reveal"><p class="eyebrow">Concept appointment app</p><h2>Appointments,<br><em>without the phone tag.</em></h2>
+<p class="sub">A demo of how patients could book, reschedule and get reminders. Try tapping a slot on the phone — it responds.</p>
+<div class="hero-cta"><a class="btn" href="#book">Try the appointment form</a></div></div>
+<div class="phones reveal"><div class="phone"><div class="screen">
+<p class="eyebrow" style="font-size:10px">Al Itqan Dental</p><h4>Book a visit</h4><p>Al Majaz 3, Sharjah · Sample availability</p><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=700&q=80" alt="Dental appointment" style="width:100%;height:120px;object-fit:cover;border-radius:18px;margin-top:14px">
+<div class="appt slot sel"><strong>Today · 5:30 PM</strong><span>Check-up &amp; cleaning</span></div>
+<div class="appt slot"><strong>Tomorrow · 11:00 AM</strong><span>Check-up &amp; cleaning</span></div>
+<div class="appt slot"><strong>Tomorrow · 6:15 PM</strong><span>Consultation</span></div>
+<div class="appt slot"><strong>Saturday · 10:30 AM</strong><span>Kids' dentistry</span></div>
+<button class="btn" id="appConfirm" type="button">Confirm slot</button>
+<p id="appMsg"></p></div></div></div>
+</section>
+
+<section class="book" id="book">
+<form id="bookForm" class="reveal"><p class="eyebrow">Appointment request</p><h2 style="font-size:38px">Book your visit</h2>
+<div id="formFields">
+<div class="grid2"><div><label for="name">Full name</label><input id="name" required placeholder="e.g. Sara Ahmed"></div>
+<div><label for="phone">Mobile / WhatsApp</label><input id="phone" required type="tel" placeholder="+971 50 000 0000"></div></div>
+<label for="treatment">Treatment</label><select id="treatment"><option>Check-up &amp; cleaning</option><option>Teeth whitening</option><option>Orthodontics / braces</option><option>Dental implants</option><option>Root canal treatment</option><option>Kids' dentistry</option><option>Tooth pain — urgent</option></select>
+<div class="grid2"><div><label for="date">Preferred date</label><input id="date" type="date" required></div>
+<div><label>Preferred time</label><div class="times" id="times"><button type="button">11:00 AM</button><button type="button" class="on">5:30 PM</button><button type="button">6:15 PM</button><button type="button">7:30 PM</button></div></div></div>
+<label for="notes">Anything we should know?</label><textarea id="notes" rows="3" placeholder="Symptoms, medical notes, insurance questions…"></textarea>
+<button class="btn" type="submit">Request appointment →</button>
+<p class="note">Demo form — nothing is sent or stored.</p></div>
+<div class="confirm" id="confirm"><div class="tick">✓</div><h2 style="font-size:36px">Request received</h2>
+<p class="sub" id="confirmText" style="margin:0 auto"></p>
+<button class="btn ghost" type="button" id="again" style="margin-top:24px">Book another visit</button></div>
+</form>
+
+<div class="side reveal" id="visit">
+<div class="map"><div><div class="pin">📍</div><strong>Al Majaz 3, Sharjah</strong>
+<span>Map placeholder — live Google Map<br>would be embedded here</span></div></div>
+<div class="wa-card"><h3>Prefer WhatsApp?</h3>
+<p>Message the clinic to ask about appointments, fees or directions. In the live site this opens the clinic's real WhatsApp number.</p>
+<button class="btn wa" data-wa type="button">Chat on WhatsApp →</button>
+<p id="waMsg" style="margin:16px 0 0;font-weight:800;color:#8fe3b0"></p></div>
+</div>
+</section>
+
+<footer><span><strong>Al Itqan Dental Clinic</strong> · Al Majaz 3, Sharjah, UAE</span><span>Demo concept — sample treatments &amp; prices</span><a href="#book">Book ↑</a></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const treatSel=document.getElementById('treatment');
+document.querySelectorAll('.tcard').forEach(c=>c.onclick=()=>{
+document.querySelectorAll('.tcard').forEach(x=>{x.classList.remove('sel');x.querySelector('.pick').textContent='Tap to select'});
+c.classList.add('sel');c.querySelector('.pick').textContent='Selected';
+treatSel.value=c.dataset.treatment.replace('&amp;','&');
+document.getElementById('book').scrollIntoView({behavior:'smooth'})});
+let appSlot='Today · 5:30 PM';
+document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');
+appSlot=s.querySelector('strong').textContent;document.getElementById('appMsg').textContent=''});
+document.getElementById('appConfirm').onclick=()=>{document.getElementById('appMsg').textContent='✓ Demo slot held: '+appSlot};
+document.querySelectorAll('[data-wa]').forEach(b=>b.onclick=()=>{
+const m=document.getElementById('waMsg');if(m)m.textContent='Demo link — add the clinic WhatsApp number to go live.';
+document.getElementById('visit').scrollIntoView({behavior:'smooth'})});
+let chosenTime='5:30 PM';
+document.querySelectorAll('#times button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#times button').forEach(x=>x.classList.remove('on'));b.classList.add('on');chosenTime=b.textContent});
+document.getElementById('bookForm').onsubmit=e=>{e.preventDefault();
+const n=document.getElementById('name').value.trim(),t=treatSel.value,d=document.getElementById('date').value;
+document.getElementById('confirmText').textContent=`Thank you ${n} — demo request noted for ${t} on ${d} at ${chosenTime} at Al Majaz 3, Sharjah. In a live site the clinic would confirm on WhatsApp.`;
+document.getElementById('formFields').style.display='none';document.getElementById('confirm').classList.add('show')};
+document.getElementById('again').onclick=()=>{document.getElementById('confirm').classList.remove('show');document.getElementById('formFields').style.display='block'};
+</script></body></html>
