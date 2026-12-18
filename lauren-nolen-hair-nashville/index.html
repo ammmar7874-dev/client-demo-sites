@@ -78,6 +78,176 @@ footer{padding:54px 5vw;display:flex;justify-content:space-between;gap:20px;flex
 .reveal{opacity:0;transform:translateY(36px);transition:.9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(max-width:760px){nav .links{display:none}nav .btn{padding:11px 16px;font-size:13px;white-space:nowrap}.hero,.app,.book{grid-template-columns:1fr}.arch img{height:460px}.badge{left:12px;width:104px;height:104px}.gallery{grid-template-columns:1fr 1fr}.gcard img{height:240px}.gcard:nth-child(n){margin-top:0}section{padding:64px 5vw}.grid2{grid-template-columns:1fr}form{padding:24px}.screen{min-height:440px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+/* ===== iPhone app demo (2026-12-18) ===== */
+.iph{--ia:#b56545;--ia2:#7d8471;--ibg:#fffaf2;--iink:#2b2118;--imut:#7a6753;--isoft:#f1e5d3;--iline:#e4d4bd;
+ position:relative;width:min(382px,calc(100vw - 56px));margin-inline:auto;justify-self:center;
+ font-family:Manrope,sans-serif;color:var(--iink);-webkit-tap-highlight-color:transparent}
+.iph *{box-sizing:border-box}
+.iph-frame{position:relative;border-radius:54px;padding:11px;aspect-ratio:382/786;
+ background:linear-gradient(145deg,#4a4a52,#17171b 28%,#33333a 55%,#101014 82%,#3d3d45);
+ box-shadow:0 55px 110px rgba(0,0,0,.42),0 18px 36px rgba(0,0,0,.30),inset 0 0 0 1.5px #5c5c66,inset 0 0 0 4px #0b0b0e}
+.iph-side{position:absolute;width:3.5px;border-radius:3px;background:linear-gradient(90deg,#55555f,#232329);z-index:0}
+.iph-silent{left:-3px;top:118px;height:30px}.iph-vol1{left:-3px;top:162px;height:56px}
+.iph-vol2{left:-3px;top:226px;height:56px}.iph-power{right:-3px;top:178px;height:92px}
+.iph-screen{position:relative;height:100%;border-radius:44px;overflow:hidden;background:var(--ibg);
+ display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px rgba(0,0,0,.35)}
+.iph-screen:after{content:"";position:absolute;inset:0;z-index:40;pointer-events:none;border-radius:44px;
+ background:linear-gradient(115deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,0) 26%)}
+.iph-island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:112px;height:30px;
+ background:#050506;border-radius:999px;z-index:30;display:flex;align-items:center;justify-content:flex-end;padding-right:11px}
+.iph-island span{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3d5a80,#0a0f1c 70%)}
+.iph-status{height:50px;flex:0 0 50px;display:flex;align-items:center;justify-content:space-between;
+ padding:6px 30px 0 34px;font-size:14.5px;font-weight:700;z-index:20}
+.iph-sicons{display:flex;align-items:center;gap:6px}.iph-sicons svg{display:block}
+.iph-views{flex:1;position:relative;overflow:hidden}
+.iph-view{position:absolute;inset:0;opacity:0;transform:translateX(26px);pointer-events:none;
+ transition:opacity .38s ease,transform .45s cubic-bezier(.32,.72,.24,1)}
+.iph-view.is-active{opacity:1;transform:none;pointer-events:auto}
+.iph-view[data-view="booking"]{transform:translateX(102%);transition:transform .5s cubic-bezier(.32,.72,.24,1),opacity .3s}
+.iph-view[data-view="booking"].is-active{transform:none;opacity:1}
+.iph-scroll{height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:4px 20px 22px}
+.iph-scroll::-webkit-scrollbar,.iph-pane::-webkit-scrollbar,.iph-chips::-webkit-scrollbar,.iph-people::-webkit-scrollbar,.iph-dates::-webkit-scrollbar{display:none}
+.iph button{font-family:inherit;cursor:pointer;color:inherit}
+.iph button:active{transform:scale(.965)}
+.iph-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:4px 0 14px}
+.iph-greet{font-size:12.5px;color:var(--imut);font-weight:600}
+.iph-top h3{font-family:Fraunces,serif;font-size:27px;line-height:1.05;font-weight:600;margin-top:2px}
+.iph-ava{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2.5px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.18);flex:0 0 auto}
+.iph-search{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--iline);
+ border-radius:16px;padding:0 14px;height:48px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.iph-search svg{flex:0 0 auto;opacity:.5}
+.iph-search input{border:0;outline:0;background:none;font:inherit;font-size:14.5px;width:100%;color:var(--iink)}
+.iph-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 2px 4px;margin:0 -2px}
+.iph-chip{flex:0 0 auto;border:1px solid var(--iline);background:#fff;border-radius:999px;
+ padding:8px 15px;font-size:13px;font-weight:700;transition:.25s}
+.iph-chip.on{background:var(--ia);border-color:var(--ia);color:#fff;box-shadow:0 8px 18px rgba(0,0,0,.16)}
+.iph-hero{position:relative;display:block;width:100%;border:0;padding:0;margin-top:14px;border-radius:24px;
+ overflow:hidden;text-align:left;box-shadow:0 18px 36px rgba(0,0,0,.20);transition:transform .2s}
+.iph-hero img{width:100%;height:188px;object-fit:cover;display:block}
+.iph-hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(10,6,10,.72));
+ display:flex;flex-direction:column;justify-content:flex-end;padding:16px 18px;color:#fff}
+.iph-hero .ov small{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.iph-hero .ov b{font-family:Fraunces,serif;font-size:24px;line-height:1.1;margin:3px 0}
+.iph-hero .ov span{font-size:13px;opacity:.92}
+.iph-hero .go{position:absolute;right:14px;bottom:14px;background:#fff;color:#181818;font-weight:800;
+ font-size:12.5px;padding:9px 15px;border-radius:999px}
+.iph-sec{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 11px}
+.iph-sec h4{font-family:Fraunces,serif;font-size:20px;font-weight:600}
+.iph-sec span{font-size:12px;color:var(--imut);font-weight:700}
+.iph-card{display:flex;gap:13px;align-items:center;width:100%;text-align:left;background:#fff;
+ border:1.5px solid var(--iline);border-radius:20px;padding:11px;margin-bottom:11px;transition:.25s}
+.iph-card:hover{border-color:var(--ia2);box-shadow:0 12px 26px rgba(0,0,0,.10);transform:translateY(-2px)}
+.iph-card.sel{border-color:var(--ia);background:var(--isoft);box-shadow:0 10px 24px rgba(0,0,0,.10)}
+.iph-card img{width:66px;height:66px;border-radius:15px;object-fit:cover;flex:0 0 auto}
+.iph-card .tx{flex:1;min-width:0}
+.iph-card b{display:block;font-size:15px;line-height:1.25}
+.iph-card small{display:block;color:var(--imut);font-size:12.5px;margin-top:3px;line-height:1.4}
+.iph-card .pr{font-weight:800;color:var(--ia);font-size:14.5px;white-space:nowrap;text-align:right}
+.iph-card .pr small{color:var(--imut);font-weight:600;font-size:11px}
+.iph-radio{width:22px;height:22px;border-radius:50%;border:2px solid var(--iline);flex:0 0 auto;display:grid;place-items:center;transition:.2s}
+.iph-card.sel .iph-radio{border-color:var(--ia);background:var(--ia)}
+.iph-card.sel .iph-radio:after{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+.iph-people{display:flex;gap:13px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 8px;margin:0 -2px;scroll-snap-type:x mandatory}
+.iph-person{flex:0 0 118px;scroll-snap-align:start;border:1.5px solid var(--iline);background:#fff;
+ border-radius:20px;padding:12px 10px;text-align:center;transition:.25s}
+.iph-person:hover{border-color:var(--ia2);transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.10)}
+.iph-person.sel{border-color:var(--ia);background:var(--isoft)}
+.iph-person img{width:58px;height:58px;border-radius:50%;object-fit:cover;margin:0 auto 8px;display:block}
+.iph-person b{display:block;font-size:13.5px;line-height:1.25}
+.iph-person small{display:block;color:var(--imut);font-size:11.5px;margin-top:3px;line-height:1.35}
+.iph-note{font-size:11.5px;color:var(--imut);text-align:center;line-height:1.55;margin:16px 8px 4px}
+.iph-title{font-family:Fraunces,serif;font-size:29px;font-weight:600;line-height:1.08;margin:6px 0 4px}
+.iph-sub{color:var(--imut);font-size:13.5px;line-height:1.55}
+.iph-appt{background:#fff;border:1.5px solid var(--iline);border-left:5px solid var(--ia);
+ border-radius:18px;padding:15px 16px;margin-bottom:12px;animation:iphIn .45s cubic-bezier(.2,.8,.3,1)}
+@keyframes iphIn{from{opacity:0;transform:translateY(14px)}}
+.iph-appt b{font-size:15.5px;display:block}
+.iph-appt p{color:var(--imut);font-size:13px;line-height:1.6;margin-top:4px}
+.iph-appt .ref{display:inline-block;background:var(--isoft);color:var(--ia);font-weight:800;font-size:11.5px;
+ letter-spacing:.08em;padding:4px 10px;border-radius:999px;margin-top:8px}
+.iph-appt button{margin-top:10px;background:none;border:0;color:#b03a3a;font-weight:800;font-size:12.5px;padding:0;display:block}
+.iph-empty{text-align:center;color:var(--imut);padding:44px 22px;line-height:1.7;font-size:14px}
+.iph-cta{display:block;width:100%;border:0;background:var(--ia);color:#fff;font-weight:800;font-size:15.5px;
+ padding:16px;border-radius:17px;box-shadow:0 14px 28px rgba(0,0,0,.20);transition:.25s}
+.iph-cta:hover{filter:brightness(1.09)}
+.iph-cta.ghost{background:#fff;color:var(--ia);border:1.5px solid var(--iline);box-shadow:none}
+.iph-prof-head{text-align:center;padding:14px 0 6px}
+.iph-prof-head img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 12px 26px rgba(0,0,0,.18)}
+.iph-prof-head h4{font-family:Fraunces,serif;font-size:24px;margin-top:10px}
+.iph-prof-head p{color:var(--imut);font-size:13px;margin-top:2px}
+.iph-points{background:linear-gradient(135deg,var(--ia),var(--ia2));color:#fff;border-radius:22px;
+ padding:18px;margin:18px 0 6px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 16px 32px rgba(0,0,0,.20)}
+.iph-points b{font-size:26px;display:block}.iph-points small{opacity:.88;font-size:12px}
+.iph-row{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:#fff;
+ border:1.5px solid var(--iline);border-radius:17px;padding:15px 16px;margin-top:11px;font-size:14.5px;font-weight:700;transition:.2s}
+.iph-row:hover{border-color:var(--ia2)}
+.iph-row .ic{width:36px;height:36px;border-radius:12px;background:var(--isoft);display:grid;place-items:center;flex:0 0 auto}
+.iph-row .end{margin-left:auto;color:var(--imut);font-weight:600;font-size:13px}
+.iph-switch{margin-left:auto;width:50px;height:30px;border-radius:999px;background:#d8d8de;position:relative;transition:.3s;flex:0 0 auto}
+.iph-switch:after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 7px rgba(0,0,0,.28);transition:.3s}
+.iph-switch.on{background:var(--ia)}.iph-switch.on:after{left:23px}
+.iph-bk-head{display:flex;align-items:center;gap:12px;padding:6px 20px 0}
+.iph-back{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--iline);background:#fff;
+ display:grid;place-items:center;font-size:17px;flex:0 0 auto;transition:.2s}
+.iph-bk-head h4{font-family:Fraunces,serif;font-size:22px;font-weight:600}
+.iph-dots{display:flex;gap:6px;padding:14px 20px 4px}
+.iph-dots span{flex:1;height:5px;border-radius:99px;background:var(--iline);transition:.4s}
+.iph-dots span.on{background:var(--ia)}
+.iph-steplabel{padding:7px 20px 0;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ia)}
+.iph-steps{position:absolute;inset:118px 0 0;overflow:hidden}
+.iph-track{display:flex;height:100%;transition:transform .52s cubic-bezier(.32,.72,.24,1)}
+.iph-pane{min-width:100%;height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:14px 20px 24px}
+.iph-pane h5{font-family:Fraunces,serif;font-size:20px;font-weight:600;margin:8px 0 12px}
+.iph-dates{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;padding:2px;margin:0 -2px}
+.iph-date{flex:0 0 58px;border:1.5px solid var(--iline);background:#fff;border-radius:17px;padding:11px 0;text-align:center;transition:.25s}
+.iph-date small{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--imut)}
+.iph-date b{display:block;font-size:19px;margin-top:2px}
+.iph-date.on{background:var(--ia);border-color:var(--ia);color:#fff;box-shadow:0 10px 22px rgba(0,0,0,.20)}
+.iph-date.on small{color:rgba(255,255,255,.85)}
+.iph-times{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.iph-time{border:1.5px solid var(--iline);background:#fff;border-radius:14px;padding:12px 2px;font-weight:800;font-size:13.5px;transition:.22s}
+.iph-time.on{background:var(--ia);border-color:var(--ia);color:#fff;box-shadow:0 9px 20px rgba(0,0,0,.18)}
+.iph-time:disabled{opacity:.38;text-decoration:line-through;cursor:not-allowed}
+.iph-sum{background:var(--isoft);border:1.5px dashed var(--ia2);border-radius:19px;padding:16px;margin:4px 0 16px}
+.iph-sum .r{display:flex;justify-content:space-between;gap:14px;font-size:14px;padding:5px 0}
+.iph-sum .r span{color:var(--imut)}.iph-sum .r b{text-align:right}
+.iph-sum .tot{border-top:1px solid var(--iline);margin-top:7px;padding-top:11px;font-size:16px}
+.iph-field{margin-bottom:14px}
+.iph-field label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ia);margin-bottom:7px}
+.iph-field input,.iph-field textarea{width:100%;border:1.5px solid var(--iline);background:#fff;border-radius:15px;
+ padding:14px 15px;font:inherit;font-size:15px;color:var(--iink);outline:0;transition:.25s;resize:none}
+.iph-field input:focus,.iph-field textarea:focus{border-color:var(--ia);box-shadow:0 0 0 4px var(--isoft)}
+.iph-success{text-align:center;padding-top:30px}
+.iph-check{width:92px;height:92px;border-radius:50%;background:var(--ia);color:#fff;display:grid;place-items:center;
+ margin:0 auto 20px;box-shadow:0 20px 40px rgba(0,0,0,.24);animation:iphPop .55s cubic-bezier(.2,1.4,.4,1)}
+@keyframes iphPop{from{transform:scale(.4);opacity:0}}
+.iph-success h5{font-size:27px!important}
+.iph-success .refbig{display:inline-block;background:var(--isoft);color:var(--ia);font-weight:800;letter-spacing:.1em;
+ padding:8px 18px;border-radius:999px;margin:12px 0 18px;font-size:14px}
+.iph-success p{color:var(--imut);line-height:1.65;font-size:14px}
+.iph-success .iph-cta{margin-top:12px}
+.iph-tabbar{flex:0 0 auto;position:relative;display:grid;grid-template-columns:repeat(4,1fr);
+ background:rgba(255,255,255,.88);backdrop-filter:blur(18px);border-top:1px solid var(--iline);
+ padding:9px 10px 24px;z-index:25}
+.iph-tab-ind{position:absolute;top:7px;left:10px;width:calc((100% - 20px)/4);height:52px;border-radius:17px;
+ background:var(--isoft);transition:transform .45s cubic-bezier(.32,.72,.24,1)}
+.iph-tab{position:relative;z-index:1;background:none;border:0;padding:6px 0 2px;font-size:10.5px;font-weight:700;
+ color:var(--imut);display:flex;flex-direction:column;align-items:center;gap:3px;transition:color .3s,transform .15s}
+.iph-tab.on{color:var(--ia)}
+.iph-tab .bdg{position:absolute;top:0;right:calc(50% - 21px);min-width:17px;height:17px;border-radius:99px;
+ background:#d64545;color:#fff;font-size:10px;font-weight:800;display:none;place-items:center;padding:0 4px}
+.iph-tab .bdg.show{display:grid}
+.iph-homebar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:134px;height:5px;
+ border-radius:99px;background:rgba(20,20,25,.82);z-index:35;pointer-events:none}
+.iph-toast{position:absolute;left:50%;bottom:104px;transform:translate(-50%,18px);background:#191920;color:#fff;
+ font-size:13px;font-weight:700;padding:11px 18px;border-radius:999px;opacity:0;pointer-events:none;
+ transition:.4s cubic-bezier(.2,.9,.3,1.25);z-index:38;white-space:nowrap;max-width:92%;overflow:hidden;text-overflow:ellipsis}
+.iph-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:420px){.iph{width:min(382px,calc(100vw - 40px))}.iph-status{padding-inline:26px 24px}}
+@media(prefers-reduced-motion:reduce){.iph *{transition:none!important;animation:none!important}}
+
+
+@media(max-width:1020px){section.app{grid-template-columns:1fr}}
 </style></head><body>
 <div class="demo">Demo concept — sample services &amp; prices · Not the live business website</div>
 <nav><a class="logo" href="#">Lauren Nolen <em>Hair</em></a><div class="links"><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#app">Booking app</a><a href="#book">Book</a></div><a class="btn" href="#book">Book a chair</a></nav>
@@ -114,18 +284,90 @@ footer{padding:54px 5vw;display:flex;justify-content:space-between;gap:20px;flex
 </div><p class="note">* Demo concept — sample prices shown for layout only; confirm current pricing with the salon.</p></section>
 
 <section class="app" id="app"><div class="reveal"><p class="eyebrow">Concept booking app</p><h2>Your next visit,<br><em>in your pocket.</em></h2>
-<p class="sub">A demo of how booking could feel: choose a service, see open times, and get a reminder before your appointment. Try the tabs and time slots on the phone — they work.</p>
+<p class="sub">A demo of how booking could feel: browse services and stylists, pick a date and time, and confirm with a booking reference. Try the whole flow on the phone — every tab and button works.</p>
 <div class="hero-cta"><a class="btn" href="#book">Try the booking form</a></div></div>
-<div class="phones reveal">
-<div class="phone a"><div class="screen"><p class="eyebrow" style="font-size:10px">Lauren Nolen Hair</p><h4>Book a visit</h4>
-<img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=80" alt="Hair and beauty styling">
-<div class="tabs"><button class="on" data-tab="colour">Colour</button><button data-tab="cut">Cut</button></div>
-<div id="appList"></div></div></div>
-<div class="phone b"><div class="screen"><p class="eyebrow" style="font-size:10px">Pick a time</p><h4 id="appTitle">Full blonding</h4><p>Sample availability for this demo. Tap a time to select it.</p>
-<div class="mini slot"><span>Thu · 10:00 AM</span><span>→</span></div><div class="mini slot"><span>Thu · 1:30 PM</span><span>→</span></div>
-<div class="mini slot"><span>Fri · 9:00 AM</span><span>→</span></div><div class="mini slot"><span>Sat · 11:00 AM</span><span>→</span></div>
-<p id="slotMsg" style="margin-top:16px;font-weight:800;color:var(--terra)"></p></div></div>
+<div class="iph reveal" aria-label="iPhone showing Lauren Nolen Hair booking app demo">
+<span class="iph-side iph-silent"></span><span class="iph-side iph-vol1"></span><span class="iph-side iph-vol2"></span><span class="iph-side iph-power"></span>
+<div class="iph-frame"><div class="iph-screen">
+<div class="iph-island"><span></span></div>
+<div class="iph-status"><span id="iphClock">9:41</span><span class="iph-sicons" aria-hidden="true">
+<svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1" opacity=".35"/></svg>
+<svg width="16" height="11" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4.2a10 10 0 0 1 13 0M4 7a6.4 6.4 0 0 1 8 0"/><circle cx="8" cy="10" r="1.15" fill="currentColor" stroke="none"/></svg>
+<svg width="25" height="12" viewBox="0 0 27 12"><rect x=".7" y=".7" width="21" height="10.6" rx="3.2" fill="none" stroke="currentColor" opacity=".4"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.8" fill="currentColor"/><path d="M24.5 4v4a2.2 2.2 0 0 0 0-4Z" fill="currentColor" opacity=".5"/></svg>
+</span></div>
+<div class="iph-views">
+<section class="iph-view is-active" data-view="home"><div class="iph-scroll">
+<div class="iph-top"><div><p class="iph-greet" id="iphGreet">Good evening</p><h3>Great hair days, booked.</h3></div>
+<img class="iph-ava" src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=200&auto=format&fit=crop" alt="Guest profile (sample photo)"></div>
+<label class="iph-search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+<input id="iphSearch" type="search" placeholder="Search colour, cuts, gloss…" aria-label="Search services"></label>
+<div class="iph-chips" id="iphCats"></div>
+<button type="button" class="iph-hero" id="iphHero"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=900&auto=format&fit=crop" alt="Stylist finishing a client's hair">
+<span class="ov"><small>Most booked</small><b>Full Lived-In Blonding</b><span>3–4 hrs · from $240 sample price</span></span><span class="go">Book →</span></button>
+<div class="iph-sec"><h4>Popular services</h4><span>Sample prices</span></div>
+<div id="iphHomeList"></div>
+<div class="iph-sec"><h4>Your stylist</h4><span>Tap to choose</span></div>
+<div class="iph-people" id="iphPeople"></div>
+<p class="iph-note">Demo app — sample services, prices &amp; availability.<br>Nothing is sent or saved.</p>
 </div></section>
+<section class="iph-view" data-view="services"><div class="iph-scroll">
+<h3 class="iph-title">Services</h3><p class="iph-sub">Colour, cuts and finishing — tap any service to book a chair.</p>
+<div class="iph-chips" id="iphCats2"></div>
+<div id="iphSvcList" style="margin-top:10px"></div>
+<p class="iph-note">Sample demo prices — confirm current pricing with the salon.</p>
+</div></section>
+<section class="iph-view" data-view="appts"><div class="iph-scroll">
+<h3 class="iph-title">Appointments</h3><p class="iph-sub">Your upcoming visits, in one place.</p>
+<div id="iphApptList" style="margin-top:18px"></div>
+<button type="button" class="iph-cta ghost" id="iphBookNew">+ Book a new visit</button>
+<p class="iph-note">Demo only — bookings live in this phone preview.</p>
+</div></section>
+<section class="iph-view" data-view="profile"><div class="iph-scroll">
+<div class="iph-prof-head"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=200&auto=format&fit=crop" alt="Guest profile (sample photo)">
+<h4 id="iphProfName">Guest</h4><p>Lauren Nolen Hair · Nashville</p></div>
+<div class="iph-points"><div><small>Chair points</small><b>860</b></div><small>Sample<br>balance</small></div>
+<button type="button" class="iph-row" data-prof="My details"><span class="ic">◉</span>My details<span class="end">›</span></button>
+<button type="button" class="iph-row" id="iphNotif"><span class="ic">♪</span>Appointment reminders<span class="iph-switch on" id="iphNotifSw"></span></button>
+<button type="button" class="iph-row" data-prof="Payment methods"><span class="ic">▭</span>Payment methods<span class="end">Pay at visit ›</span></button>
+<button type="button" class="iph-row" data-prof="Help &amp; contact"><span class="ic">?</span>Help &amp; contact<span class="end">›</span></button>
+<p class="iph-note">Demo profile — no account, nothing stored.</p>
+</div></section>
+<section class="iph-view" data-view="booking">
+<div class="iph-bk-head"><button type="button" class="iph-back" id="iphBack" aria-label="Back">‹</button><h4>Book a visit</h4></div>
+<div class="iph-dots" id="iphDots"><span class="on"></span><span></span><span></span></div>
+<p class="iph-steplabel" id="iphStepLabel">Step 1 · Choose a service</p>
+<div class="iph-steps"><div class="iph-track" id="iphTrack">
+<div class="iph-pane"><h5>Choose a service</h5><div id="iphBookSvc"></div>
+<h5>Your stylist</h5><div class="iph-people" id="iphBookPeople"></div>
+<button type="button" class="iph-cta" data-next="1" style="margin-top:8px">Continue →</button></div>
+<div class="iph-pane"><h5>Pick a date</h5><div class="iph-dates" id="iphDates"></div>
+<h5>Available times</h5><div class="iph-times" id="iphTimes"></div>
+<p class="iph-note" style="text-align:left;margin-inline:0">Sample availability for this demo.</p>
+<button type="button" class="iph-cta" data-next="2">Review booking →</button></div>
+<div class="iph-pane"><h5>Almost done</h5><div class="iph-sum" id="iphConfirmBox"></div>
+<div class="iph-field"><label for="iphName">Your name</label><input id="iphName" placeholder="e.g. Jordan Lee" autocomplete="name"></div>
+<div class="iph-field"><label for="iphNotes">Notes (optional)</label><textarea id="iphNotes" rows="2" placeholder="Hair history, inspiration, sensitivities…"></textarea></div>
+<button type="button" class="iph-cta" id="iphConfirm">Confirm booking</button>
+<p class="iph-note">Demo confirmation — nothing is sent.</p></div>
+<div class="iph-pane"><div class="iph-success">
+<div class="iph-check"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></div>
+<h5>You're booked!</h5><span class="refbig" id="iphRef">REF</span>
+<p id="iphSuccessText"></p>
+<button type="button" class="iph-cta" id="iphGoAppts">View my appointments</button>
+<button type="button" class="iph-cta ghost" id="iphGoHome">Back to home</button>
+</div></div>
+</div></div>
+</section>
+</div>
+<nav class="iph-tabbar" aria-label="App tabs"><span class="iph-tab-ind" id="iphTabInd"></span>
+<button type="button" class="iph-tab on" data-tab="home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19Z"/></svg>Home</button>
+<button type="button" class="iph-tab" data-tab="services"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Services</button>
+<button type="button" class="iph-tab" data-tab="appts"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="4" y="5.5" width="16" height="15" rx="3"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>Appointments<span class="bdg" id="iphBadge"></span></button>
+<button type="button" class="iph-tab" data-tab="profile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg>Profile</button>
+</nav>
+<div class="iph-homebar"></div><div class="iph-toast" id="iphToast" role="status"></div>
+</div></div></div>
+</section>
 
 <section class="book" id="book"><div class="reveal"><p class="eyebrow">Booking &amp; consultation</p><h2>Tell me about<br><em>your hair.</em></h2>
 <p class="sub">New to colour, or correcting a previous result? Start with the consultation notes — hair history helps plan the right appointment length. This demo form confirms on screen only and sends nothing.</p></div>
@@ -151,13 +393,126 @@ addEventListener('scroll',()=>{const y=scrollY;const img=document.getElementById
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');
 document.querySelectorAll('.gcard').forEach(g=>g.classList.toggle('hide',c.dataset.f!=='all'&&g.dataset.cat!==c.dataset.f))});
 document.querySelectorAll('.svc').forEach(s=>s.onclick=()=>{const was=s.classList.contains('open');document.querySelectorAll('.svc').forEach(x=>x.classList.remove('open'));if(!was)s.classList.add('open')});
-const appData={colour:[['Full blonding','$240*'],['Partial refresh','$185*'],['Gloss & tone','$95*']],cut:[['Cut & finish','$85*'],['Blowout','$65*'],['Consultation','Free*']]};
-function renderApp(k){document.getElementById('appList').innerHTML=appData[k].map(x=>`<div class="mini appitem"><span>${x[0]}</span><span>${x[1]}</span></div>`).join('');
-document.querySelectorAll('.appitem').forEach((el,i)=>el.onclick=()=>{document.querySelectorAll('.appitem').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');document.getElementById('appTitle').textContent=appData[k][i][0]})}
-renderApp('colour');
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderApp(b.dataset.tab)});
-document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');
-document.getElementById('slotMsg').textContent='Selected: '+s.textContent.replace('→','').trim()+' (demo)'});
+/* ===== iPhone booking app demo ===== */
+const IPH={"biz": "Lauren Nolen Hair", "refPrefix": "LNH", "currency": "$", "featured": 0, "personLabel": "Stylist", "times": ["9:00 AM", "10:30 AM", "12:00 PM", "1:30 PM", "3:00 PM", "4:30 PM"], "sampleAppt": {"n": "Gloss, tone & blowout", "dur": "60\u201375 min", "price": "$95", "person": "Lauren Nolen", "date": "Sample upcoming visit", "time": "11:00 AM", "ref": "LNH-SAMPLE"}, "services": [{"n": "Full lived-in blonding", "cat": "Colour", "dur": "3\u20134 hrs", "price": "$240", "desc": "foils, melt & gloss", "img": "photo-1595476108010-b4d1f102b1b1"}, {"n": "Partial blonding refresh", "cat": "Colour", "dur": "2\u20132.5 hrs", "price": "$185", "desc": "face & crown", "img": "photo-1522337660859-02fbefca4702"}, {"n": "Dimensional brunette", "cat": "Colour", "dur": "2.5\u20133 hrs", "price": "$195", "desc": "ribbons of light", "img": "photo-1492106087820-71f1a00d2b11"}, {"n": "Gloss, tone & blowout", "cat": "Finish", "dur": "60\u201375 min", "price": "$95", "desc": "shine refresh", "img": "photo-1605497788044-5a32c7078486"}, {"n": "Cut & finish", "cat": "Cut", "dur": "60 min", "price": "$85", "desc": "wash & blowout", "img": "photo-1562322140-8baeececf3df"}, {"n": "Blowout & style", "cat": "Finish", "dur": "45 min", "price": "$65", "desc": "event-ready", "img": "photo-1560066984-138dadb4c035"}, {"n": "Colour consultation", "cat": "Colour", "dur": "20 min", "price": "Free", "desc": "plan your colour", "img": "photo-1521590832167-7bcbfaa6381f"}], "people": [{"n": "Lauren Nolen", "role": "Owner \u00b7 lived-in colour & blonding", "img": "photo-1560066984-138dadb4c035"}, {"n": "Sample Stylist", "role": "Cut & finish \u00b7 sample profile", "img": "photo-1531746020798-e6953c6e8e04"}, {"n": "Sample Colourist", "role": "Gloss & tone \u00b7 sample profile", "img": "photo-1508214751196-bcfd4ca60f91"}]};
+const iph$=id=>document.getElementById(id);
+const iphImg=(id,w)=>`https://images.unsplash.com/${id}?q=80&w=${w}&auto=format&fit=crop`;
+let iphView="home",iphPrev="home",iphStep=0,iphSvc=IPH.featured||0,iphPerson=0,
+    iphCat="All",iphQuery="",iphDateIdx=1,iphTime=null;
+const iphDates=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d});
+const iphFmtD=d=>d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+let iphAppointments=IPH.sampleAppt?[Object.assign({},IPH.sampleAppt)]:[];
+let iphToastT;
+function iphToast(m){const t=iph$("iphToast");t.textContent=m;t.classList.add("show");
+  clearTimeout(iphToastT);iphToastT=setTimeout(()=>t.classList.remove("show"),2600)}
+function iphClock(){const d=new Date();let h=d.getHours()%12;if(!h)h=12;
+  iph$("iphClock").textContent=h+":"+String(d.getMinutes()).padStart(2,"0");
+  const hr=d.getHours();
+  iph$("iphGreet").textContent=(hr<12?"Good morning":hr<18?"Good afternoon":"Good evening")+" · "+IPH.biz}
+iphClock();setInterval(iphClock,30000);
+const IPH_TABS=["home","services","appts","profile"];
+function iphGo(view){
+  if(view!=="booking"){iphPrev=iphView==="booking"?iphPrev:view;
+    iph$("iphTabInd").style.transform=`translateX(${IPH_TABS.indexOf(view)*100}%)`;
+    document.querySelectorAll(".iph-tab").forEach(t=>t.classList.toggle("on",t.dataset.tab===view));}
+  iphView=view;
+  document.querySelectorAll(".iph-view").forEach(v=>v.classList.toggle("is-active",v.dataset.view===view));
+}
+document.querySelectorAll(".iph-tab").forEach(t=>t.addEventListener("click",()=>iphGo(t.dataset.tab)));
+function iphCatsHTML(){const cats=["All",...new Set(IPH.services.map(s=>s.cat))];
+  return cats.map(c=>`<button type="button" class="iph-chip${c===iphCat?" on":""}" data-cat="${c}">${c}</button>`).join("")}
+function iphRenderCats(){iph$("iphCats").innerHTML=iphCatsHTML();iph$("iphCats2").innerHTML=iphCatsHTML();
+  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{iphCat=b.dataset.cat;iphRenderCats();iphRenderLists()})}
+function iphFiltered(){return IPH.services.map((s,i)=>({s,i})).filter(({s})=>
+  (iphCat==="All"||s.cat===iphCat)&&
+  (s.n+" "+s.cat+" "+(s.desc||"")).toLowerCase().includes(iphQuery.toLowerCase()))}
+function iphCardHTML({s,i},radio){return `<button type="button" class="iph-card${i===iphSvc?" sel":""}" data-svc="${i}">
+  <img src="${iphImg(s.img,240)}" alt="" loading="lazy">
+  <span class="tx"><b>${s.n}</b><small>${s.dur}${s.desc?" · "+s.desc:""}</small></span>
+  ${radio?'<span class="iph-radio"></span>':`<span class="pr">${s.price}<small>sample</small></span>`}</button>`}
+function iphRenderLists(){const list=iphFiltered();
+  const empty=`<div class="iph-empty">No matches for “${iphQuery}”.<br>Try another search or category.</div>`;
+  iph$("iphHomeList").innerHTML=list.length?list.slice(0,4).map(x=>iphCardHTML(x)).join(""):empty;
+  iph$("iphSvcList").innerHTML=list.length?list.map(x=>iphCardHTML(x)).join(""):empty;
+  iph$("iphBookSvc").innerHTML=IPH.services.map((s,i)=>iphCardHTML({s,i},true)).join("");
+  document.querySelectorAll("[data-svc]").forEach(b=>b.onclick=()=>{
+    iphSvc=+b.dataset.svc;iphRenderLists();
+    if(iphView!=="booking")iphOpenBooking(0); else iphSummary();});
+}
+iph$("iphSearch").addEventListener("input",e=>{iphQuery=e.target.value.trim();iphRenderLists()});
+function iphPeopleHTML(){return IPH.people.map((p,i)=>`<button type="button" class="iph-person${i===iphPerson?" sel":""}" data-person="${i}">
+  <img src="${iphImg(p.img,220)}" alt="" loading="lazy"><b>${p.n}</b><small>${p.role}</small></button>`).join("")}
+function iphRenderPeople(){iph$("iphPeople").innerHTML=iphPeopleHTML();iph$("iphBookPeople").innerHTML=iphPeopleHTML();
+  document.querySelectorAll("[data-person]").forEach(b=>b.onclick=()=>{
+    iphPerson=+b.dataset.person;iphRenderPeople();iphSummary();
+    if(iphView!=="booking"){iphOpenBooking(0);iphToast(IPH.people[iphPerson].n+" selected")};});}
+const IPH_STEP_LABELS=["Step 1 · Choose a service","Step 2 · Date & time","Step 3 · Confirm","Booked"];
+function iphSetStep(n){iphStep=n;
+  iph$("iphTrack").style.transform=`translateX(-${n*100}%)`;
+  iph$("iphStepLabel").textContent=IPH_STEP_LABELS[n];
+  iph$("iphDots").querySelectorAll("span").forEach((d,i)=>d.classList.toggle("on",i<=Math.min(n,2)));
+  if(n===2)iphSummary();}
+function iphOpenBooking(step){iphPrev=iphView==="booking"?iphPrev:iphView;iphGo("booking");iphSetStep(step||0)}
+iph$("iphHero").onclick=()=>{iphSvc=IPH.featured||0;iphRenderLists();iphOpenBooking(0)};
+iph$("iphBookNew").onclick=()=>iphOpenBooking(0);
+document.querySelectorAll("[data-next]").forEach(b=>b.onclick=()=>iphSetStep(+b.dataset.next));
+iph$("iphBack").onclick=()=>{if(iphStep>0&&iphStep<3)iphSetStep(iphStep-1);else iphGo(iphPrev||"home")};
+function iphRenderDates(){iph$("iphDates").innerHTML=iphDates.map((d,i)=>`<button type="button"
+  class="iph-date${i===iphDateIdx?" on":""}" data-date="${i}"><small>${i===0?"Today":d.toLocaleDateString("en-GB",{weekday:"short"})}</small><b>${d.getDate()}</b></button>`).join("");
+  document.querySelectorAll("[data-date]").forEach(b=>b.onclick=()=>{iphDateIdx=+b.dataset.date;iphRenderDates();iphRenderTimes()});}
+function iphRenderTimes(){const taken=IPH.times.map((_,i)=>(i+iphDateIdx*2)%5===0);
+  if(!iphTime||IPH.times.every((t,i)=>taken[i]||t!==iphTime))iphTime=IPH.times.find((t,i)=>!taken[i]);
+  iph$("iphTimes").innerHTML=IPH.times.map((t,i)=>`<button type="button" class="iph-time${t===iphTime?" on":""}"
+    data-time="${t}" ${taken[i]?"disabled":""}>${t}</button>`).join("");
+  document.querySelectorAll("[data-time]").forEach(b=>b.onclick=()=>{iphTime=b.dataset.time;iphRenderTimes()});}
+function iphSummary(){const s=IPH.services[iphSvc],p=IPH.people[iphPerson];
+  iph$("iphConfirmBox").innerHTML=`
+   <div class="r"><span>Service</span><b>${s.n}</b></div>
+   <div class="r"><span>${IPH.personLabel}</span><b>${p.n}</b></div>
+   <div class="r"><span>When</span><b>${iphFmtD(iphDates[iphDateIdx])} · ${iphTime}</b></div>
+   <div class="r"><span>Duration</span><b>${s.dur}</b></div>
+   <div class="r tot"><span>Sample price</span><b>${s.price}</b></div>`;}
+function iphPriceLabel(a){if(a.price)return a.price;
+  if(typeof a.p==="number")return IPH.currency+a.p.toLocaleString("en-US");
+  return "";}
+function iphRenderAppts(){const box=iph$("iphApptList");
+  box.innerHTML=iphAppointments.length?iphAppointments.map((a,i)=>`<div class="iph-appt">
+    <b>${a.n}</b><p>${a.date} at ${a.time}${a.dur?" · "+a.dur:""}${a.person?"<br>with "+a.person:""}
+    ${iphPriceLabel(a)?"<br>"+iphPriceLabel(a)+" sample price · pay at visit":""}${a.name?"<br>Booked for "+a.name:""}</p>
+    ${a.ref?`<span class="ref">${a.ref}</span>`:""}
+    <button type="button" data-cancel="${i}">Cancel appointment</button></div>`).join("")
+   :`<div class="iph-empty">No appointments yet.<br>Book a visit and it will appear here.</div>`;
+  const badge=iph$("iphBadge");badge.textContent=iphAppointments.length;
+  badge.classList.toggle("show",iphAppointments.length>0);
+  box.querySelectorAll("[data-cancel]").forEach(b=>b.onclick=()=>{
+    const gone=iphAppointments.splice(+b.dataset.cancel,1)[0];iphRenderAppts();
+    iphToast("Cancelled · "+gone.n)});}
+iph$("iphConfirm").onclick=()=>{
+  const s=IPH.services[iphSvc],p=IPH.people[iphPerson];
+  const name=iph$("iphName").value.trim()||"Guest";
+  const ref=IPH.refPrefix+"-"+Math.random().toString(36).slice(2,6).toUpperCase();
+  iphAppointments.unshift({n:s.n,dur:s.dur,price:s.price,person:p.n,
+    date:iphFmtD(iphDates[iphDateIdx]),time:iphTime,name,ref});
+  iphRenderAppts();iph$("iphProfName").textContent=name;
+  iph$("iphRef").textContent="Booking ref · "+ref;
+  iph$("iphSuccessText").innerHTML=`<b style="color:var(--iink)">${s.n}</b> with ${p.n}<br>
+    ${iphFmtD(iphDates[iphDateIdx])} at ${iphTime} · ${s.dur}<br>
+    ${s.price} sample price — pay at your visit.<br>A reminder would be sent before your appointment.`;
+  iphSetStep(3);};
+iph$("iphGoAppts").onclick=()=>iphGo("appts");
+iph$("iphGoHome").onclick=()=>iphGo("home");
+document.querySelectorAll("[data-prof]").forEach(b=>b.onclick=()=>iphToast(b.dataset.prof+" · demo"));
+iph$("iphNotif").onclick=()=>{const sw=iph$("iphNotifSw");sw.classList.toggle("on");
+  iphToast("Reminders "+(sw.classList.contains("on")?"on":"off")+" · demo")};
+function iphSelectService(i){if(IPH.services[i]){iphSvc=i;iphRenderLists();iphSummary()}}
+function iphSelectByName(name,open){const i=IPH.services.findIndex(s=>
+  s.n.toLowerCase()===String(name).toLowerCase()||
+  s.n.toLowerCase().startsWith(String(name).toLowerCase().split("/")[0].trim()));
+  if(i>=0){iphSelectService(i);if(open)iphOpenBooking(0)}}
+iphRenderCats();iphRenderLists();iphRenderPeople();iphRenderDates();iphRenderTimes();iphSummary();iphRenderAppts();
+
+document.querySelectorAll(".services .svc").forEach((el,i)=>el.addEventListener("click",()=>iphSelectService(i)));
+
 let chosenTime='11:00 AM';
 document.querySelectorAll('#times button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#times button').forEach(x=>x.classList.remove('on'));b.classList.add('on');chosenTime=b.textContent});
 document.getElementById('bookForm').onsubmit=e=>{e.preventDefault();

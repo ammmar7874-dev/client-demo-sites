@@ -45,6 +45,138 @@ footer{padding:3rem clamp(1rem,4vw,3rem);border-top:2px solid #07332f;display:fl
 @media(max-width:560px){table{min-width:0}th,td{padding:.65rem .5rem;font-size:.86rem}th:nth-child(3),td:nth-child(3){display:none}.book{padding:.4rem .7rem}}
 @media(max-width:860px){nav{display:none}.hero-grid,.signup,.app-split{grid-template-columns:1fr}.hero-img{min-height:340px}.steps,.gallery,.pricing{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}h1{font-size:4.1rem}.gallery img{height:240px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ===== iPhone app demo (2026-12-18 standard) ===== */
+.iphone{position:relative;width:min(378px,calc(100vw - 44px));margin:auto;z-index:2;filter:drop-shadow(0 44px 55px rgba(0,0,0,.38))}
+.ip-frame{position:relative;background:linear-gradient(145deg,#5a5a5e,#17171a 38%,#3d3d41 58%,#0c0c0e);border:1px solid #000;border-radius:54px;padding:11px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.14),inset 0 0 0 5px #000,0 30px 70px rgba(0,0,0,.45)}
+.ip-frame:after{content:"";position:absolute;inset:0;border-radius:54px;background:linear-gradient(115deg,rgba(255,255,255,.20),rgba(255,255,255,0) 30%);pointer-events:none;z-index:70}
+.ip-side{position:absolute;background:linear-gradient(90deg,#2c2c2f,#55555a,#232326);border-radius:3px;z-index:0}
+.ip-silent{left:-2.5px;top:148px;width:3.5px;height:30px}
+.ip-vol1{left:-2.5px;top:196px;width:3.5px;height:56px}
+.ip-vol2{left:-2.5px;top:262px;width:3.5px;height:56px}
+.ip-power{right:-2.5px;top:214px;width:3.5px;height:88px}
+.ip-screen{position:relative;background:var(--ip-bg);color:var(--ip-ink);border-radius:44px;overflow:hidden;aspect-ratio:356/772;max-height:820px;font-size:15px;line-height:1.45}
+.ip-island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:112px;height:30px;background:#000;border-radius:999px;z-index:65}
+.ip-island i{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2e4a6b,#05070a 70%)}
+.ip-status{position:absolute;top:0;left:0;right:0;height:50px;display:flex;justify-content:space-between;align-items:center;padding:8px 30px 0 34px;z-index:64;font-weight:700;font-size:14.5px;pointer-events:none}
+.ip-status-icons{display:flex;align-items:center;gap:6px}
+.ip-views{position:absolute;inset:0}
+.ip-view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:58px 18px 104px;opacity:0;pointer-events:none;transform:translateX(14px);transition:opacity .38s ease,transform .38s cubic-bezier(.2,.8,.2,1)}
+.ip-view::-webkit-scrollbar,.ip-flow-scroll::-webkit-scrollbar,.ip-cats::-webkit-scrollbar{display:none}
+.ip-view.active{opacity:1;pointer-events:auto;transform:none}
+.ip-greet{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ip-greet small{color:var(--ip-muted);font-weight:600;letter-spacing:.04em}
+.ip-greet h3{font-family:var(--ip-head);font-size:27px;line-height:1.08;margin-top:2px}
+.ip-avatar{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;font-weight:800;font-size:18px;border:2px solid var(--ip-card);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.ip-demo-pill{display:inline-flex;margin-top:12px;background:var(--ip-soft);color:var(--ip-muted);border:1px dashed var(--ip-line);padding:4px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.ip-search{display:flex;align-items:center;gap:9px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:16px;padding:0 14px;margin-top:16px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.ip-search svg{flex:0 0 auto;color:var(--ip-muted)}
+.ip-search input{flex:1;border:0;background:transparent;color:var(--ip-ink);font:inherit;font-size:16px;padding:13px 0;outline:none;min-width:0}
+.ip-search input::placeholder{color:var(--ip-muted)}
+.ip-hero{position:relative;border-radius:24px;overflow:hidden;margin-top:16px;min-height:168px;display:flex;align-items:flex-end;cursor:pointer;border:0;padding:0;width:100%;text-align:left;font:inherit;color:#fff}
+.ip-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ip-hero .ip-hero-cap{position:relative;width:100%;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.ip-hero .ip-hero-cap small{letter-spacing:.18em;text-transform:uppercase;font-size:10.5px;font-weight:800;color:#ffd9a8}
+.ip-hero .ip-hero-cap b{display:block;font-family:var(--ip-head);font-size:24px;line-height:1.1;margin-top:3px}
+.ip-hero:active,.ip-card:active,.ip-chip:active,.ip-tab:active,.ip-cta:active,.ip-stepper button:active{transform:scale(.97)}
+.ip-sec{display:flex;justify-content:space-between;align-items:baseline;margin:22px 2px 12px}
+.ip-sec h4{font-family:var(--ip-head);font-size:20px}
+.ip-sec span{font-size:12px;color:var(--ip-muted);font-weight:600}
+.ip-cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -18px;padding-left:18px;padding-right:18px}
+.ip-chip{flex:0 0 auto;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);padding:9px 15px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;transition:.25s}
+.ip-chip.sel{background:var(--ip-accent);border-color:var(--ip-accent);color:var(--ip-onaccent);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.ip-card{display:flex;gap:14px;width:100%;text-align:left;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:12px;margin-bottom:12px;cursor:pointer;font:inherit;color:var(--ip-ink);transition:transform .18s,box-shadow .25s;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+.ip-card:hover{box-shadow:0 12px 26px rgba(0,0,0,.12)}
+.ip-card img{width:86px;height:86px;flex:0 0 86px;object-fit:cover;border-radius:16px}
+.ip-card .ip-card-body{flex:1;min-width:0;display:flex;flex-direction:column}
+.ip-card .ip-tag{align-self:flex-start;background:var(--ip-soft);color:var(--ip-accent2);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+.ip-card b{font-size:16.5px;line-height:1.2;margin-top:5px}
+.ip-card p{color:var(--ip-muted);font-size:12.5px;line-height:1.45;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ip-card .ip-card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px}
+.ip-price{font-weight:800;color:var(--ip-accent2);font-size:15.5px}
+.ip-meta{color:var(--ip-muted);font-size:12px;font-weight:600}
+.ip-plus{width:30px;height:30px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;font-size:19px;font-weight:700;line-height:1}
+.ip-empty{text-align:center;color:var(--ip-muted);padding:34px 16px;background:var(--ip-card);border:1px dashed var(--ip-line);border-radius:22px}
+.ip-empty b{color:var(--ip-ink);display:block;font-family:var(--ip-head);font-size:19px;margin-bottom:5px}
+.ip-progress{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:16px;margin-top:16px}
+.ip-progress .row{display:flex;justify-content:space-between;font-weight:700}
+.ip-bar{height:10px;background:var(--ip-soft);border-radius:999px;overflow:hidden;margin-top:10px}
+.ip-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ip-accent),var(--ip-accent2));border-radius:999px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.ip-progress p{color:var(--ip-muted);font-size:12.5px;margin-top:8px}
+/* tab bar */
+.ip-tabs{position:absolute;left:0;right:0;bottom:0;height:86px;z-index:60;display:grid;grid-template-columns:repeat(4,1fr);padding:10px 14px 26px;background:color-mix(in srgb,var(--ip-bg) 86%,transparent);backdrop-filter:blur(18px);border-top:1px solid var(--ip-line)}
+.ip-tab-ind{position:absolute;top:8px;left:14px;width:calc((100% - 28px)/4);height:46px;border-radius:999px;background:var(--ip-soft);transition:transform .42s cubic-bezier(.2,.9,.25,1.15)}
+.ip-tab{position:relative;z-index:1;background:none;border:0;font:inherit;color:var(--ip-muted);display:flex;flex-direction:column;align-items:center;gap:2px;padding-top:5px;cursor:pointer;transition:color .25s,transform .15s}
+.ip-tab span{font-size:10px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.ip-tab.active{color:var(--ip-accent2)}
+.ip-homebar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:999px;background:var(--ip-ink);opacity:.55;z-index:66;pointer-events:none}
+/* booking flow sheet */
+.ip-flow{position:absolute;inset:0;z-index:55;background:var(--ip-bg);transform:translateY(103%);transition:transform .48s cubic-bezier(.25,.9,.25,1);display:flex;flex-direction:column}
+.ip-flow.open{transform:none}
+.ip-flow-scroll{flex:1;overflow-y:auto;scrollbar-width:none;padding:58px 18px 26px}
+.ip-flow-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.ip-back{width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);font-size:18px;cursor:pointer;display:grid;place-items:center}
+.ip-flow-head h4{font-family:var(--ip-head);font-size:22px;line-height:1.1}
+.ip-flow-head small{color:var(--ip-muted);font-weight:600}
+.ip-steps-dots{display:flex;gap:6px;margin:4px 0 16px}
+.ip-steps-dots i{height:5px;flex:1;border-radius:999px;background:var(--ip-soft);transition:.35s}
+.ip-steps-dots i.on{background:var(--ip-accent)}
+.ip-flow-img{width:100%;height:190px;object-fit:cover;border-radius:24px}
+.ip-flow h5{font-family:var(--ip-head);font-size:26px;line-height:1.12;margin-top:16px}
+.ip-flow .ip-desc{color:var(--ip-muted);line-height:1.6;margin-top:7px;font-size:14px}
+.ip-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--ip-muted);margin:20px 0 10px}
+.ip-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ip-datechip{flex:0 0 auto;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);border-radius:16px;padding:9px 12px;font:inherit;cursor:pointer;text-align:center;min-width:56px;transition:.22s}
+.ip-datechip small{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ip-muted);font-weight:700}
+.ip-datechip b{font-size:16px}
+.ip-datechip.sel,.ip-chip.sel{background:var(--ip-accent);border-color:var(--ip-accent);color:var(--ip-onaccent)}
+.ip-datechip.sel small{color:var(--ip-onaccent);opacity:.85}
+.ip-stepper{display:flex;align-items:center;justify-content:space-between;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:8px}
+.ip-stepper button{width:42px;height:42px;border-radius:50%;border:0;background:var(--ip-soft);color:var(--ip-ink);font-size:21px;cursor:pointer;transition:transform .15s}
+.ip-stepper b{font-size:17px}
+.ip-input{width:100%;padding:14px 16px;border-radius:16px;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);font:inherit;font-size:16px;outline:none}
+.ip-input:focus{border-color:var(--ip-accent)}
+.ip-summary{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:18px}
+.ip-summary .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--ip-line);font-size:14px}
+.ip-summary .row:last-child{border:0}
+.ip-summary .row span{color:var(--ip-muted)}
+.ip-summary .row.total{font-size:17px;font-weight:800}
+.ip-summary .row.total b{color:var(--ip-accent2)}
+.ip-err{color:#c0392b;font-size:13px;font-weight:700;min-height:18px;margin-top:10px;text-align:center}
+.ip-flow-foot{padding:12px 18px 30px;background:color-mix(in srgb,var(--ip-bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--ip-line)}
+.ip-cta{width:100%;border:0;background:var(--ip-accent);color:var(--ip-onaccent);padding:17px;border-radius:18px;font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:transform .15s,opacity .2s;box-shadow:0 14px 28px rgba(0,0,0,.20)}
+.ip-cta.ghost{background:transparent;color:var(--ip-ink);border:1.5px solid var(--ip-line);box-shadow:none;margin-top:10px}
+.ip-success{text-align:center;padding:26px 6px 6px;animation:ipPop .55s cubic-bezier(.2,1.4,.4,1)}
+@keyframes ipPop{from{opacity:0;transform:scale(.88) translateY(18px)}}
+.ip-tick{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;box-shadow:0 18px 36px rgba(0,0,0,.22)}
+.ip-success h5{margin-top:0}
+.ip-ref{display:inline-block;margin-top:14px;background:var(--ip-soft);border:1px dashed var(--ip-accent);color:var(--ip-accent2);font-weight:800;letter-spacing:.12em;padding:9px 18px;border-radius:999px}
+/* bookings + profile */
+.ip-booking{display:flex;gap:14px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:14px;margin-bottom:12px;align-items:center}
+.ip-booking img{width:62px;height:62px;flex:0 0 62px;border-radius:16px;object-fit:cover}
+.ip-booking .b-body{flex:1;min-width:0}
+.ip-booking b{display:block;line-height:1.25}
+.ip-booking p{color:var(--ip-muted);font-size:12.5px;margin-top:3px;line-height:1.5}
+.ip-cancel{border:1px solid var(--ip-line);background:transparent;color:#c0392b;border-radius:999px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;flex:0 0 auto}
+.ip-profile-head{text-align:center;padding:10px 0 4px}
+.ip-profile-head .ip-avatar{width:78px;height:78px;flex:none;margin:0 auto;font-size:30px}
+.ip-profile-head h3{font-family:var(--ip-head);font-size:28px;margin-top:12px}
+.ip-profile-head p{color:var(--ip-muted);font-size:13px}
+.ip-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.ip-stats div{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:14px 6px;text-align:center}
+.ip-stats b{display:block;font-family:var(--ip-head);font-size:21px;color:var(--ip-accent2)}
+.ip-stats span{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ip-muted);font-weight:700}
+.ip-row{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:16px;margin-bottom:10px;width:100%;font:inherit;color:var(--ip-ink);text-align:left}
+.ip-row small{display:block;color:var(--ip-muted);margin-top:2px;font-size:12.5px}
+.ip-toggle{width:52px;height:31px;flex:0 0 52px;border-radius:999px;border:0;background:var(--ip-soft);position:relative;cursor:pointer;transition:.3s}
+.ip-toggle:after{content:"";position:absolute;top:3px;left:3px;width:25px;height:25px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:.3s}
+.ip-toggle.on{background:var(--ip-accent)}
+.ip-toggle.on:after{left:24px}
+.ip-toast{position:absolute;top:58px;left:50%;transform:translate(-50%,-16px);z-index:68;background:#17171a;color:#fff;padding:11px 18px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.35s;box-shadow:0 14px 30px rgba(0,0,0,.35);white-space:nowrap;max-width:92%}
+.ip-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:420px){.ip-screen{aspect-ratio:356/760}.ip-card img{width:76px;height:76px;flex-basis:76px}}
+@media(prefers-reduced-motion:reduce){.ip-view,.ip-flow,.ip-tab-ind{transition:none}}
+
 </style></head><body>
 <div class="demo">Demo concept — sample timetable / prices · Not the live business website</div>
 <header><a class="logo" href="#">ULUWATU<br><span>FITNESS CENTER</span></a><nav><a href="#timetable">Timetable</a><a href="#program">Surf-Fitness</a><a href="#app">Member App</a><a href="#join">Join</a></nav><a class="btn" href="#join">Free trial demo</a></header>
@@ -79,14 +211,25 @@ footer{padding:3rem clamp(1rem,4vw,3rem);border-top:2px solid #07332f;display:fl
 <figure class="reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000&q=80&auto=format&fit=crop" alt="Tropical beach shoreline"><figcaption>Then, the ocean</figcaption></figure></div></section>
 
 <section id="app" class="app-split"><div class="reveal"><p style="letter-spacing:.25em;text-transform:uppercase;font-weight:800;color:#ff6b35">Member app concept</p>
-<h2 style="margin:1rem 0">Your week,<br><span>in your pocket.</span></h2><p style="line-height:1.8;color:#33524d;max-width:30rem">A phone-mockup concept showing how members could book classes, track a surf-fitness week and manage a trial. Try the buttons on the phone — they work in this demo.</p>
-<ul style="line-height:2;margin-top:1.2rem;padding-left:1.2rem"><li>One-tap class booking</li><li>Weekly training progress</li><li>Trial &amp; membership status</li></ul></div>
-<div class="phone reveal" aria-label="Phone mockup of member app concept"><div class="screen"><div class="notch"></div><small>Uluwatu Fitness · Demo app</small><h3>Morning,<br>surfer.</h3>
-<div class="app-card"><div class="row"><b>Surf Strength</b><button class="toggle" data-app>Book</button></div><p>Today · 07:00 · Sample class</p></div>
-<div class="app-card"><div class="row"><b>Mobility Flow</b><button class="toggle" data-app>Book</button></div><p>Today · 17:30 · Sample class</p></div>
-<div class="app-card"><div class="row"><b>This week</b><span id="weekLabel">2 / 5 sessions</span></div><div class="progress"><i id="weekBar"></i></div><p>Booking a class above updates your demo week.</p></div>
-<div class="app-card"><div class="row"><b>Trial pass</b><span class="tag">Demo</span></div><p>Sample status — real passes would sync with the gym system.</p></div>
-</div></div></section>
+<h2 style="margin:1rem 0">Your week,<br><span>in your pocket.</span></h2><p style="line-height:1.8;color:#33524d;max-width:30rem">A full member-app concept inside an iPhone — browse classes and trainers, search, book a spot, and track your surf-fitness week. Every tab and button works in this demo (sample data).</p>
+<ul style="line-height:2;margin-top:1.2rem;padding-left:1.2rem"><li>Classes &amp; trainers with search and categories</li><li>Booking flow with day, time and add-ons</li><li>My Bookings, weekly progress &amp; profile</li></ul></div>
+<div class="iphone reveal" id="iphoneApp" style="--ip-bg:#07332f;--ip-card:#0a443e;--ip-ink:#f4ead8;--ip-muted:#a9cabe;--ip-accent:#ff6b35;--ip-accent2:#ffd166;--ip-onaccent:#ffffff;--ip-soft:#0e554c;--ip-line:#ffffff2b;--ip-head:Archivo,sans-serif" aria-label="Interactive demo app inside an iPhone frame">
+ <span class="ip-side ip-silent"></span><span class="ip-side ip-vol1"></span><span class="ip-side ip-vol2"></span><span class="ip-side ip-power"></span>
+ <div class="ip-frame"><div class="ip-screen">
+  <div class="ip-island" aria-hidden="true"><i></i></div>
+  <div class="ip-status" aria-hidden="true"><span id="ipClock">9:41</span>
+   <span class="ip-status-icons">
+    <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/></svg>
+    <svg width="17" height="12" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 5.5C6.5 1.8 13.5 1.8 18 5.5"/><path d="M5 9c3-2.4 7-2.4 10 0"/><circle cx="10" cy="12.2" r="1.3" fill="currentColor" stroke="none"/></svg>
+    <svg width="27" height="13" viewBox="0 0 27 13"><rect x="0.7" y="0.7" width="21" height="11.6" rx="3.5" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.4" y="2.4" width="15.5" height="8.2" rx="2" fill="currentColor"/><path d="M24.5 4.5v4c1.2-.3 2-1.1 2-2s-.8-1.7-2-2z" fill="currentColor" opacity=".5"/></svg>
+   </span></div>
+  <div class="ip-views" id="ipViews"></div>
+  <div class="ip-flow" id="ipFlow" aria-hidden="true"></div>
+  <div class="ip-toast" id="ipToast" role="status"></div>
+  <nav class="ip-tabs" id="ipTabs" aria-label="App tabs"></nav>
+  <div class="ip-homebar" aria-hidden="true"></div>
+ </div></div>
+</div></section>
 
 <section><div class="sec-head reveal"><h2>Sample<br><span>memberships</span></h2><p>Demo concept — sample prices in Indonesian rupiah, shown only to demonstrate layout. Real plans to be confirmed by the business.</p></div>
 <div class="pricing">
@@ -112,10 +255,179 @@ const ALT=[["07:00","Weekend Strength Club","Heavy basics","All levels"],["09:30
 const daysEl=document.getElementById('days'),rows=document.getElementById('rows');
 DAYS.forEach((d,i)=>{const b=document.createElement('button');b.className='day'+(i===0?' active':'');b.textContent=d;b.onclick=()=>{document.querySelectorAll('.day').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(d)};daysEl.appendChild(b)});
 function render(day){const data=(day==="Sat"||day==="Sun")?ALT:BASE;rows.innerHTML=data.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[1]} <span class="tag">sample</span></td><td>${c[2]}</td><td>${c[3]}</td><td><button class="book" data-name="${c[1]}" data-time="${c[0]}">Book</button></td></tr>`).join('');
-rows.querySelectorAll('.book').forEach(b=>b.onclick=()=>{b.textContent='Booked ✓';b.classList.add('done');const c=document.getElementById('bookConfirm');c.innerHTML=`<b>Demo booking confirmed ✓</b> ${b.dataset.name} on ${day} at ${b.dataset.time}. <small>Sample timetable — nothing was sent to the gym.</small>`;c.classList.add('show')});}
+rows.querySelectorAll('.book').forEach(b=>b.onclick=()=>{b.textContent='Booked ✓';b.classList.add('done');const c=document.getElementById('bookConfirm');c.innerHTML=`<b>Demo booking confirmed ✓</b> ${b.dataset.name} on ${day} at ${b.dataset.time}. <small>Sample timetable — nothing was sent to the gym.</small>`;c.classList.add('show');if(window.__ipSync)window.__ipSync(b.dataset.name,day,b.dataset.time)});}
 render("Mon");
-let booked=2;document.querySelectorAll('[data-app]').forEach(b=>b.onclick=()=>{const on=b.classList.toggle('on');b.textContent=on?'Booked ✓':'Book';booked+=on?1:-1;booked=Math.max(0,Math.min(5,booked));document.getElementById('weekLabel').textContent=booked+' / 5 sessions';document.getElementById('weekBar').style.width=(booked/5*100)+'%'});
-document.getElementById('joinForm').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const c=document.getElementById('joinConfirm');c.innerHTML=`<b>Demo signup received ✓</b><br>Thanks ${f.get('name')} — interest: ${f.get('plan')}, starting ${f.get('date')} (${f.get('level')}).<br><small>Demo only: no details were sent to the business.</small>`;c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'center'})};
+
+/* ===== iPhone app demo engine ===== */
+(function(){
+const C={"appName": "Uluwatu Fitness", "place": "Uluwatu \u00b7 Bali", "user": "Alex", "memberLine": "Trial pass \u00b7 demo member", "hours": "Open daily \u00b7 sample hours", "curPre": "Rp ", "curSuf": "k", "freeLabel": "Free*", "refPrefix": "UFC", "browseTab": "Book", "browseTitle": "Book a class", "browseCta": "Browse classes", "homeSec": "Train for the swell", "searchHint": "Search strength, yoga, coach\u2026", "footNote": "Sample timetable & prices for this demo concept.", "verb": "Book class", "verbByCat": {"Trainers": "Book PT session"}, "qtyWord": "spot", "qtyByCat": {}, "confirmNoun": "booking", "successTitle": "You're in, surfer!", "againLabel": "Book another class", "times": ["6:30 AM", "9:00 AM", "12:15 PM", "5:30 PM", "7:00 PM"], "cats": ["Strength", "Mobility", "Recovery", "Trainers"], "hero": {"id": "surf-strength", "img": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=800&auto=format&fit=crop", "kicker": "Surf-fitness \u00b7 Uluwatu", "title": "Ocean outside. Engine inside."}, "extra": {"label": "Add-on", "options": [{"label": "No add-on", "add": 0}, {"label": "Board rental after class", "add": 50}, {"label": "Protein smoothie", "add": 35}]}, "stats": [["6", "Day streak"], ["14", "Sessions"], ["Trial", "Pass"]], "progress": {"label": "This week", "goal": 5, "base": 1, "note": "Booking a class updates your demo week."}, "seed": {"id": "surf-strength", "inDays": 1, "time": "6:30 AM", "qty": 1}, "items": [{"id": "surf-strength", "name": "Sunrise Surf Strength", "cat": "Strength", "price": 150, "dur": "60 min", "img": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800&auto=format&fit=crop", "desc": "Paddle power and pulling strength for longer sessions in the water.", "tag": "All levels", "rating": "4.9", "per": "per spot"}, {"id": "popup", "name": "Pop-Up Power", "cat": "Strength", "price": 150, "dur": "45 min", "img": "https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=800&auto=format&fit=crop", "desc": "Explosive pop-up drills, single-leg strength and board control.", "tag": "All levels", "rating": "4.8", "per": "per spot"}, {"id": "weekend", "name": "Weekend Strength Club", "cat": "Strength", "price": 150, "dur": "75 min", "img": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop", "desc": "Heavy basics, coached well \u2014 squat, hinge, press, pull.", "tag": "All levels", "rating": "4.9", "per": "per spot"}, {"id": "circuit", "name": "Lunch Express Circuit", "cat": "Strength", "price": 120, "dur": "40 min", "img": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop", "desc": "Full-body conditioning that fits a lunch break.", "tag": "Intermediate", "rating": "4.7", "per": "per spot"}, {"id": "mobility", "name": "Mobility Flow", "cat": "Mobility", "price": 120, "dur": "50 min", "img": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop", "desc": "Hips, shoulders and thoracic spine \u2014 surf-ready range.", "tag": "Beginner friendly", "rating": "4.9", "per": "per spot"}, {"id": "yoga", "name": "Yoga for Surfers", "cat": "Mobility", "price": 120, "dur": "60 min", "img": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800&auto=format&fit=crop", "desc": "Balance, breath and mobility tuned for board sports.", "tag": "Beginner friendly", "rating": "4.8", "per": "per spot"}, {"id": "balance", "name": "Balance Lab", "cat": "Mobility", "price": 130, "dur": "45 min", "img": "https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=800&auto=format&fit=crop", "desc": "Board-control balance work and ankle strength.", "tag": "All levels", "rating": "4.7", "per": "per spot"}, {"id": "breath", "name": "Breath & Recover", "cat": "Recovery", "price": 100, "dur": "45 min", "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop", "desc": "Breathwork and composure practice for hold-down confidence.", "tag": "All levels", "rating": "4.9", "per": "per spot"}, {"id": "stretch", "name": "Sunset Stretch", "cat": "Recovery", "price": 100, "dur": "45 min", "img": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?q=80&w=800&auto=format&fit=crop", "desc": "Slow stretching to back up tomorrow's surf.", "tag": "All levels", "rating": "4.8", "per": "per spot"}, {"id": "coach-made", "name": "Coach Made \u2014 PT Session", "cat": "Trainers", "price": 350, "dur": "60 min", "img": "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=800&auto=format&fit=crop", "desc": "One-to-one strength coaching built around your surf goals.", "tag": "1-to-1", "rating": "5.0", "per": "per session"}, {"id": "coach-ayu", "name": "Coach Ayu \u2014 Mobility PT", "cat": "Trainers", "price": 300, "dur": "60 min", "img": "https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?q=80&w=800&auto=format&fit=crop", "desc": "Personal mobility and injury-prevention coaching.", "tag": "1-to-1", "rating": "5.0", "per": "per session"}, {"id": "coach-josh", "name": "Coach Josh \u2014 Surf Strength PT", "cat": "Trainers", "price": 350, "dur": "60 min", "img": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=800&auto=format&fit=crop", "desc": "Paddle endurance and pop-up power, programmed for you.", "tag": "1-to-1", "rating": "4.9", "per": "per session"}]};
+const R=document.getElementById('iphoneApp'); if(!R) return;
+const $=s=>R.querySelector(s), $$=s=>[...R.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=> n===0&&C.freeLabel ? C.freeLabel : C.curPre+(Math.round(n*10)/10)+C.curSuf;
+const ICONS={
+ home:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>',
+ book:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ menu:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>',
+ ticket:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2.5 2.5 0 0 0 0 5v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2.5 2.5 0 0 0 0-5z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg>',
+ user:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>',
+ search:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>',
+ tick:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>'};
+let userName=C.user, activeTab=0, cat='All', query='';
+let bookings=[];
+const dayFmt=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+function refCode(){return C.refPrefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase()}
+if(C.seed){const it=C.items.find(i=>i.id===C.seed.id);const d=new Date(Date.now()+C.seed.inDays*864e5);
+ bookings.push({item:it,dateLabel:dayFmt(d),time:C.seed.time,qty:C.seed.qty||1,extra:C.seed.extra||'',total:it.price*(C.seed.qty||1),ref:refCode(),name:userName});}
+function toast(msg){const t=$('#ipToast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2600)}
+/* status clock */
+function clock(){const d=new Date();let h=d.getHours()%12;if(h===0)h=12;$('#ipClock').textContent=h+':'+String(d.getMinutes()).padStart(2,'0')}
+clock();setInterval(clock,30000);
+function greeting(){const h=new Date().getHours();return h<12?'Good morning':h<18?'Good afternoon':'Good evening'}
+function cardHTML(it){return '<button type="button" class="ip-card" data-open="'+it.id+'"><img loading="lazy" src="'+it.img+'" alt="">'
+ +'<span class="ip-card-body"><span class="ip-tag">'+esc(it.tag||it.cat)+'</span><b>'+esc(it.name)+'</b><p>'+esc(it.desc)+'</p>'
+ +'<span class="ip-card-foot"><span class="ip-price">'+money(it.price)+'</span><span class="ip-meta">★ '+it.rating+' · '+esc(it.dur)+'</span><span class="ip-plus">+</span></span></span></button>'}
+function filtered(){return C.items.filter(it=>(cat==='All'||it.cat===cat)&&(!query||(it.name+' '+it.cat+' '+it.desc).toLowerCase().includes(query)))}
+function listHTML(){const f=filtered();return f.length?f.map(cardHTML).join(''):'<div class="ip-empty"><b>Nothing found</b>Try a different search or category.</div>'}
+function catsHTML(){return ['All',...C.cats].map(c=>'<button type="button" class="ip-chip'+(c===cat?' sel':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>').join('')}
+function progressHTML(){if(!C.progress)return '';const done=Math.min(C.progress.goal,C.progress.base+bookings.length);
+ return '<div class="ip-progress"><div class="row"><span>'+esc(C.progress.label)+'</span><span>'+done+' / '+C.progress.goal+' sessions</span></div>'
+ +'<div class="ip-bar"><i style="width:'+(done/C.progress.goal*100)+'%"></i></div><p>'+esc(C.progress.note)+'</p></div>'}
+function homeHTML(){
+ return '<div class="ip-greet"><div><small>'+esc(C.place)+'</small><h3>'+greeting()+',<br>'+esc(userName)+' 👋</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo app · sample data</span>'
+ +'<div class="ip-search">'+ICONS.search+'<input id="ipSearch" type="search" placeholder="'+esc(C.searchHint)+'" value="'+esc(query)+'" aria-label="Search"></div>'
+ +'<button type="button" class="ip-hero" data-open="'+C.hero.id+'"><img src="'+C.hero.img+'" alt=""><span class="ip-hero-cap"><small>'+esc(C.hero.kicker)+'</small><b>'+esc(C.hero.title)+'</b></span></button>'
+ +progressHTML()
+ +'<div class="ip-sec"><h4>'+esc(C.homeSec)+'</h4><span>'+filtered().length+' options</span></div>'
+ +'<div class="ip-cats">'+catsHTML()+'</div><div id="ipHomeList" style="margin-top:8px">'+listHTML()+'</div>'
+ +'<p style="text-align:center;color:var(--ip-muted);font-size:12px;margin-top:14px">'+esc(C.footNote)+'</p>'}
+function browseHTML(){
+ return '<div class="ip-greet"><div><small>'+esc(C.appName)+'</small><h3>'+esc(C.browseTitle)+'</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo · sample prices</span>'
+ +'<div class="ip-search">'+ICONS.search+'<input id="ipSearch2" type="search" placeholder="'+esc(C.searchHint)+'" value="'+esc(query)+'" aria-label="Search"></div>'
+ +'<div class="ip-sec"><h4>Categories</h4></div><div class="ip-cats">'+catsHTML()+'</div>'
+ +'<div id="ipBrowseList" style="margin-top:10px">'+listHTML()+'</div>'}
+function bookingsHTML(){
+ const list=bookings.length?bookings.map((b,i)=>'<div class="ip-booking"><img src="'+b.item.img+'" alt=""><div class="b-body"><b>'+esc(b.item.name)+'</b>'
+  +'<p>'+esc(b.dateLabel)+' · '+esc(b.time)+(b.qty>1?' · '+b.qty+' '+esc(qtyWord(b.item)):'')+(b.extra?' · '+esc(b.extra):'')+'<br>Ref '+esc(b.ref)+' · '+money(b.total)+'</p></div>'
+  +'<button type="button" class="ip-cancel" data-cancel="'+i+'">Cancel</button></div>').join('')
+  :'<div class="ip-empty"><b>No bookings yet</b>Your confirmed demo bookings will appear here.</div>';
+ return '<div class="ip-greet"><div><small>'+esc(C.appName)+'</small><h3>My bookings</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo bookings · nothing is sent</span>'
+ +'<div class="ip-sec"><h4>Upcoming</h4><span>'+bookings.length+' booking'+(bookings.length===1?'':'s')+'</span></div>'+list
+ +'<button type="button" class="ip-cta ghost" data-goto="1" style="margin-top:6px">'+esc(C.browseCta)+'</button>'}
+function profileHTML(){
+ return '<div class="ip-profile-head"><div class="ip-avatar">'+esc(userName[0]||'G')+'</div><h3>'+esc(userName)+'</h3><p>'+esc(C.memberLine)+'</p>'
+ +'<span class="ip-demo-pill">Demo profile · sample data</span></div>'
+ +'<div class="ip-stats">'+C.stats.map(s=>'<div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('')+'</div>'
+ +'<div class="ip-sec"><h4>Your details</h4></div>'
+ +'<p class="ip-label" style="margin-top:0">Display name</p><input class="ip-input" id="ipName" value="'+esc(userName)+'" maxlength="24">'
+ +'<div class="ip-sec"><h4>Preferences</h4></div>'
+ +[['Notifications','Booking confirmations & offers'],['Reminders','A nudge before your visit'],['Offers','Member-only demo deals']].map((r,i)=>
+   '<div class="ip-row"><div><b>'+r[0]+'</b><small>'+r[1]+'</small></div><button type="button" class="ip-toggle'+(i<2?' on':'')+'" data-toggle aria-label="Toggle '+r[0]+'"></button></div>').join('')
+ +'<div class="ip-row"><div><b>'+esc(C.place)+'</b><small>'+esc(C.hours)+'</small></div><span>›</span></div>'
+ +'<p style="text-align:center;color:var(--ip-muted);font-size:12px;margin-top:16px">Demo concept app — sample data throughout.<br>Nothing you tap here is sent anywhere.</p>'}
+const VIEWS=[homeHTML,browseHTML,bookingsHTML,profileHTML];
+const TABS=[['Home',ICONS.home],[C.browseTab,C.browseTab==='Menu'?ICONS.menu:ICONS.book],['My Bookings',ICONS.ticket],['Profile',ICONS.user]];
+function renderTabs(){$('#ipTabs').innerHTML='<div class="ip-tab-ind" id="ipTabInd"></div>'+TABS.map((t,i)=>
+ '<button type="button" class="ip-tab'+(i===activeTab?' active':'')+'" data-tab="'+i+'" aria-label="'+t[0]+'">'+t[1]+'<span>'+t[0]+'</span></button>').join('');
+ moveInd();$$('#ipTabs .ip-tab').forEach(b=>b.onclick=()=>goTab(+b.dataset.tab))}
+function moveInd(){const ind=$('#ipTabInd');if(ind)ind.style.transform='translateX('+(activeTab*100)+'%)'}
+function renderViews(keepScroll){const old=$$('.ip-view').map(v=>v.scrollTop);
+ $('#ipViews').innerHTML=VIEWS.map((fn,i)=>'<section class="ip-view'+(i===activeTab?' active':'')+'" data-view="'+i+'">'+fn()+'</section>').join('');
+ if(keepScroll)$$('.ip-view').forEach((v,i)=>v.scrollTop=old[i]||0);
+ bindView()}
+function goTab(i){activeTab=i;$$('.ip-view').forEach(v=>v.classList.toggle('active',+v.dataset.view===i));
+ $$('#ipTabs .ip-tab').forEach((b,j)=>b.classList.toggle('active',j===i));moveInd()}
+function qtyWord(it){return (C.qtyByCat&&C.qtyByCat[it.cat])||C.qtyWord}
+function verb(it){return (C.verbByCat&&C.verbByCat[it.cat])||C.verb}
+function bindView(){
+ $$('[data-open]').forEach(el=>el.onclick=()=>openFlow(el.dataset.open));
+ $$('[data-cat]').forEach(el=>el.onclick=()=>{cat=el.dataset.cat;renderViews(true)});
+ $$('[data-cancel]').forEach(el=>el.onclick=()=>{const b=bookings.splice(+el.dataset.cancel,1)[0];renderViews(true);toast('Cancelled: '+b.item.name)});
+ $$('[data-goto]').forEach(el=>el.onclick=()=>goTab(+el.dataset.goto));
+ $$('[data-toggle]').forEach(el=>el.onclick=()=>{el.classList.toggle('on');toast(el.classList.contains('on')?'Turned on (demo)':'Turned off (demo)')});
+ ['ipSearch','ipSearch2'].forEach(id=>{const inp=document.getElementById(id);if(!inp)return;
+  inp.oninput=()=>{query=inp.value.trim().toLowerCase();const pos=inp.selectionStart;
+   const hl=$('#ipHomeList'),bl=$('#ipBrowseList');if(hl)hl.innerHTML=listHTML();if(bl)bl.innerHTML=listHTML();
+   $$('[data-open]').forEach(el=>el.onclick=()=>openFlow(el.dataset.open));
+   const other=document.getElementById(id==='ipSearch'?'ipSearch2':'ipSearch');if(other)other.value=inp.value;}});
+ const nm=document.getElementById('ipName');
+ if(nm)nm.onchange=()=>{userName=nm.value.trim()||C.user;renderViews(true);toast('Name updated (demo)')};}
+/* ---- booking flow ---- */
+let F=null;
+function openFlow(id){const it=C.items.find(i=>i.id===id);if(!it)return;
+ const dates=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()+(i+1)*864e5);return{label:dayFmt(d),dow:d.toLocaleDateString('en-GB',{weekday:'short'}),num:d.getDate()}});
+ F={item:it,step:1,dates,date:dates[0].label,time:C.times[1]||C.times[0],qty:2,extra:C.extra.options[0],name:userName};
+ if(it.cat==='Parties')F.qty=8;
+ else if(qtyWord(it)==='item'||qtyWord(it)==='spot'||qtyWord(it)==='guest')F.qty=1;
+ renderFlow();const fl=$('#ipFlow');fl.classList.add('open');fl.setAttribute('aria-hidden','false')}
+function closeFlow(){const fl=$('#ipFlow');fl.classList.remove('open');fl.setAttribute('aria-hidden','true')}
+function total(){return F.item.price*F.qty+(F.extra.add||0)}
+function dots(){return '<div class="ip-steps-dots">'+[1,2,3].map(i=>'<i class="'+(F.step>=i?'on':'')+'"></i>').join('')+'</div>'}
+function renderFlow(){const it=F.item,fl=$('#ipFlow');let body='',foot='';
+ const head='<div class="ip-flow-head"><button type="button" class="ip-back" id="ipBack" aria-label="Back">‹</button><div><h4>'+esc(verb(it))+'</h4><small>Step '+F.step+' of 3 · Demo</small></div></div>'+dots();
+ if(F.step===1){
+  body=head+'<img class="ip-flow-img" src="'+it.img+'" alt=""><h5>'+esc(it.name)+'</h5>'
+  +'<p class="ip-desc">'+esc(it.desc)+'</p><p class="ip-meta" style="margin-top:8px">★ '+it.rating+' · '+esc(it.dur)+' · <span class="ip-price">'+money(it.price)+'</span>'+(it.per?' '+esc(it.per):'')+'</p>'
+  +'<p class="ip-label">Choose a day</p><div class="ip-chips">'+F.dates.map(d=>'<button type="button" class="ip-datechip'+(d.label===F.date?' sel':'')+'" data-date="'+esc(d.label)+'"><small>'+d.dow+'</small><b>'+d.num+'</b></button>').join('')+'</div>'
+  +'<p class="ip-label">Choose a time</p><div class="ip-chips">'+C.times.map(t=>'<button type="button" class="ip-chip'+(t===F.time?' sel':'')+'" data-time="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div>'
+  +'<p class="ip-label">'+esc(C.extra.label)+'</p><div class="ip-chips">'+C.extra.options.map((o,i)=>'<button type="button" class="ip-chip'+(o===F.extra?' sel':'')+'" data-extra="'+i+'">'+esc(o.label)+(o.add?' · +'+money(o.add):'')+'</button>').join('')+'</div>'
+  +'<p class="ip-label">How many '+esc(qtyWord(it))+'s?</p><div class="ip-stepper"><button type="button" id="ipMinus" aria-label="Less">−</button><b id="ipQty">'+F.qty+' '+esc(qtyWord(it))+(F.qty>1?'s':'')+'</b><button type="button" id="ipPlus" aria-label="More">+</button></div>'
+  +'<p class="ip-label">Your name</p><input class="ip-input" id="ipFlowName" value="'+esc(F.name)+'" placeholder="Your name" autocomplete="name">'
+  +'<p class="ip-err" id="ipErr"></p>';
+  foot='<button type="button" class="ip-cta" id="ipNext">Continue · '+money(total())+'</button>';
+ }else if(F.step===2){
+  const rows=[[verb(it),it.name],['Day',F.date],['Time',F.time],[qtyWord(it)[0].toUpperCase()+qtyWord(it).slice(1)+'s',F.qty],
+   [C.extra.label,F.extra.label+(F.extra.add?' (+'+money(F.extra.add)+')':'')],['Name',F.name]];
+  body=head+'<h5 style="margin-top:2px">Check &amp; confirm</h5><p class="ip-desc">Sample summary — in the live app this is where real availability and payment would appear.</p>'
+  +'<div class="ip-summary" style="margin-top:18px">'+rows.map(r=>'<div class="row"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b></div>').join('')
+  +'<div class="row total"><span>Sample total</span><b>'+money(total())+'</b></div></div>'
+  +'<p class="ip-desc" style="font-size:12.5px;text-align:center;margin-top:14px">Demo only — confirming sends nothing and charges nothing.</p>';
+  foot='<button type="button" class="ip-cta" id="ipConfirm">Confirm demo '+esc(C.confirmNoun)+' →</button>';
+ }else{
+  body=head+'<div class="ip-success"><div class="ip-tick">'+ICONS.tick+'</div><h5>'+esc(C.successTitle)+'</h5>'
+  +'<p class="ip-desc">Thanks, <b>'+esc(F.name)+'</b> — <b>'+esc(it.name)+'</b><br>'+esc(F.date)+' · '+esc(F.time)+' · '+F.qty+' '+esc(qtyWord(it))+(F.qty>1?'s':'')
+  +'<br>Sample total <b>'+money(total())+'</b></p><span class="ip-ref">REF '+esc(F.ref)+'</span>'
+  +'<p class="ip-desc" style="font-size:12.5px;margin-top:14px">Demo only — no real '+esc(C.confirmNoun)+' was made.<br>It now appears under My Bookings.</p></div>';
+  foot='<button type="button" class="ip-cta" id="ipDone">View my bookings</button><button type="button" class="ip-cta ghost" id="ipAgain">'+esc(C.againLabel)+'</button>';
+ }
+ fl.innerHTML='<div class="ip-flow-scroll">'+body+'</div><div class="ip-flow-foot">'+foot+'</div>';
+ fl.querySelector('.ip-flow-scroll').scrollTop=0;
+ $('#ipBack').onclick=()=>{if(F.step>1&&F.step<3){F.step--;renderFlow()}else closeFlow()};
+ const keepName=()=>{const n=document.getElementById('ipFlowName');if(n)F.name=n.value};
+ $$('[data-date]').forEach(b=>b.onclick=()=>{keepName();F.date=b.dataset.date;renderFlow()});
+ $$('[data-time]').forEach(b=>b.onclick=()=>{keepName();F.time=b.dataset.time;renderFlow()});
+ $$('[data-extra]').forEach(b=>b.onclick=()=>{keepName();F.extra=C.extra.options[+b.dataset.extra];renderFlow()});
+ const q=id=>document.getElementById(id);
+ if(q('ipPlus'))q('ipPlus').onclick=()=>{F.qty=Math.min(20,F.qty+1);syncQty()};
+ if(q('ipMinus'))q('ipMinus').onclick=()=>{F.qty=Math.max(1,F.qty-1);syncQty()};
+ function syncQty(){q('ipQty').textContent=F.qty+' '+qtyWord(it)+(F.qty>1?'s':'');
+  const n=q('ipNext');if(n)n.textContent='Continue · '+money(total())}
+ if(q('ipNext'))q('ipNext').onclick=()=>{F.name=q('ipFlowName').value.trim();
+  if(!F.name){q('ipErr').textContent='Please add your name to continue.';return}
+  if(!F.date||!F.time){q('ipErr').textContent='Please pick a day and time.';return}
+  F.step=2;renderFlow()};
+ if(q('ipConfirm'))q('ipConfirm').onclick=()=>{F.ref=refCode();
+  bookings.unshift({item:it,dateLabel:F.date,time:F.time,qty:F.qty,extra:F.extra.add?F.extra.label:'',total:total(),ref:F.ref,name:F.name});
+  userName=F.name;F.step=3;renderFlow();renderViews(true);toast('Demo '+C.confirmNoun+' confirmed ✓')};
+ if(q('ipDone'))q('ipDone').onclick=()=>{closeFlow();goTab(2)};
+ if(q('ipAgain'))q('ipAgain').onclick=()=>{closeFlow();goTab(1)};
+}
+/* bridges for page-level cards */
+window.__ipOpenByName=name=>{const it=C.items.find(i=>i.name.toLowerCase()===String(name).toLowerCase())
+ ||C.items.find(i=>String(name).toLowerCase().includes(i.name.toLowerCase())||i.name.toLowerCase().includes(String(name).toLowerCase()));
+ if(it)openFlow(it.id);return !!it};
+window.__ipSync=(name,day,time)=>{const it=C.items.find(i=>i.name.toLowerCase()===String(name).toLowerCase())
+ ||{id:'x',name:String(name),cat:C.cats[0],price:0,img:C.hero.img,desc:'',dur:'',rating:'—'};
+ const label=day+' (this week)';
+ if(bookings.some(b=>b.item.name===it.name&&b.dateLabel===label&&b.time===time))return;
+ bookings.unshift({item:it,dateLabel:label,time:time,qty:1,extra:'',total:it.price,ref:refCode(),name:userName});
+ renderViews(true)};
+renderViews();renderTabs();
+})();
+
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 addEventListener('scroll',()=>{document.getElementById('heroImg').style.setProperty('--py',(-Math.min(scrollY*.1,70))+'px')},{passive:true});
 </script></body></html>

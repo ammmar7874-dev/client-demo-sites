@@ -40,7 +40,7 @@ h2{font-family:Fraunces,serif;font-size:clamp(38px,5vw,68px);line-height:1;font-
 .meta{display:flex;justify-content:space-between;margin-top:20px;padding-top:16px;border-top:1px dashed #c65a2e66;font-weight:700}.meta span{color:var(--kiln)}
 .pick{margin-top:18px;width:100%;padding:13px;border-radius:14px;border:1.5px solid var(--ink);background:transparent;font:inherit;font-weight:700;cursor:pointer;transition:.3s}.pick:hover,.pick.sel{background:var(--ink);color:#ffd9a8}
 /* phone mockup booking */
-.book{background:var(--ink);color:#f7ead9;border-radius:44px;margin:0 2.5vw;padding:80px 5vw;display:grid;grid-template-columns:1fr 380px;gap:6vw;align-items:center;position:relative;overflow:hidden}
+.book{background:var(--ink);color:#f7ead9;border-radius:44px;margin:0 2.5vw;padding:80px 5vw;display:grid;grid-template-columns:1fr 420px;gap:6vw;align-items:center;position:relative;overflow:hidden}
 .book:before{content:"MAKE";position:absolute;font-family:Fraunces,serif;font-weight:900;font-size:24vw;color:#ffffff08;right:-2vw;top:-4vw;line-height:1}
 .book h2 em{color:#e9a05b}.book p{line-height:1.7;color:#e8d5bd;max-width:520px;margin-top:18px}
 .steps{display:grid;gap:14px;margin-top:34px}.steps div{display:flex;gap:16px;align-items:center}.steps b{width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:1.5px solid #e9a05b;color:#e9a05b;display:grid;place-items:center}
@@ -75,6 +75,138 @@ footer .big{font-family:Fraunces,serif;font-size:clamp(34px,4.5vw,58px);font-wei
 .reveal{opacity:0;transform:translateY(38px);transition:.9s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(max-width:900px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:38px}.arch .main{height:460px}.arch .small{left:8px;width:150px;height:190px}.workshops,.events,.menu-grid{grid-template-columns:1fr}.card:nth-child(2){transform:none}.book{grid-template-columns:1fr;padding:56px 6vw}.badge{width:96px;height:96px;top:26px}section{padding:64px 5vw}.stats{gap:22px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ===== iPhone app demo (2026-12-18 standard) ===== */
+.iphone{position:relative;width:min(378px,calc(100vw - 44px));margin:auto;z-index:2;filter:drop-shadow(0 44px 55px rgba(0,0,0,.38))}
+.ip-frame{position:relative;background:linear-gradient(145deg,#5a5a5e,#17171a 38%,#3d3d41 58%,#0c0c0e);border:1px solid #000;border-radius:54px;padding:11px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.14),inset 0 0 0 5px #000,0 30px 70px rgba(0,0,0,.45)}
+.ip-frame:after{content:"";position:absolute;inset:0;border-radius:54px;background:linear-gradient(115deg,rgba(255,255,255,.20),rgba(255,255,255,0) 30%);pointer-events:none;z-index:70}
+.ip-side{position:absolute;background:linear-gradient(90deg,#2c2c2f,#55555a,#232326);border-radius:3px;z-index:0}
+.ip-silent{left:-2.5px;top:148px;width:3.5px;height:30px}
+.ip-vol1{left:-2.5px;top:196px;width:3.5px;height:56px}
+.ip-vol2{left:-2.5px;top:262px;width:3.5px;height:56px}
+.ip-power{right:-2.5px;top:214px;width:3.5px;height:88px}
+.ip-screen{position:relative;background:var(--ip-bg);color:var(--ip-ink);border-radius:44px;overflow:hidden;aspect-ratio:356/772;max-height:820px;font-size:15px;line-height:1.45}
+.ip-island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:112px;height:30px;background:#000;border-radius:999px;z-index:65}
+.ip-island i{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2e4a6b,#05070a 70%)}
+.ip-status{position:absolute;top:0;left:0;right:0;height:50px;display:flex;justify-content:space-between;align-items:center;padding:8px 30px 0 34px;z-index:64;font-weight:700;font-size:14.5px;pointer-events:none}
+.ip-status-icons{display:flex;align-items:center;gap:6px}
+.ip-views{position:absolute;inset:0}
+.ip-view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;padding:58px 18px 104px;opacity:0;pointer-events:none;transform:translateX(14px);transition:opacity .38s ease,transform .38s cubic-bezier(.2,.8,.2,1)}
+.ip-view::-webkit-scrollbar,.ip-flow-scroll::-webkit-scrollbar,.ip-cats::-webkit-scrollbar{display:none}
+.ip-view.active{opacity:1;pointer-events:auto;transform:none}
+.ip-greet{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.ip-greet small{color:var(--ip-muted);font-weight:600;letter-spacing:.04em}
+.ip-greet h3{font-family:var(--ip-head);font-size:27px;line-height:1.08;margin-top:2px}
+.ip-avatar{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;font-weight:800;font-size:18px;border:2px solid var(--ip-card);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.ip-demo-pill{display:inline-flex;margin-top:12px;background:var(--ip-soft);color:var(--ip-muted);border:1px dashed var(--ip-line);padding:4px 11px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.ip-search{display:flex;align-items:center;gap:9px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:16px;padding:0 14px;margin-top:16px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.ip-search svg{flex:0 0 auto;color:var(--ip-muted)}
+.ip-search input{flex:1;border:0;background:transparent;color:var(--ip-ink);font:inherit;font-size:16px;padding:13px 0;outline:none;min-width:0}
+.ip-search input::placeholder{color:var(--ip-muted)}
+.ip-hero{position:relative;border-radius:24px;overflow:hidden;margin-top:16px;min-height:168px;display:flex;align-items:flex-end;cursor:pointer;border:0;padding:0;width:100%;text-align:left;font:inherit;color:#fff}
+.ip-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ip-hero .ip-hero-cap{position:relative;width:100%;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.ip-hero .ip-hero-cap small{letter-spacing:.18em;text-transform:uppercase;font-size:10.5px;font-weight:800;color:#ffd9a8}
+.ip-hero .ip-hero-cap b{display:block;font-family:var(--ip-head);font-size:24px;line-height:1.1;margin-top:3px}
+.ip-hero:active,.ip-card:active,.ip-chip:active,.ip-tab:active,.ip-cta:active,.ip-stepper button:active{transform:scale(.97)}
+.ip-sec{display:flex;justify-content:space-between;align-items:baseline;margin:22px 2px 12px}
+.ip-sec h4{font-family:var(--ip-head);font-size:20px}
+.ip-sec span{font-size:12px;color:var(--ip-muted);font-weight:600}
+.ip-cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -18px;padding-left:18px;padding-right:18px}
+.ip-chip{flex:0 0 auto;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);padding:9px 15px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;transition:.25s}
+.ip-chip.sel{background:var(--ip-accent);border-color:var(--ip-accent);color:var(--ip-onaccent);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.ip-card{display:flex;gap:14px;width:100%;text-align:left;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:12px;margin-bottom:12px;cursor:pointer;font:inherit;color:var(--ip-ink);transition:transform .18s,box-shadow .25s;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+.ip-card:hover{box-shadow:0 12px 26px rgba(0,0,0,.12)}
+.ip-card img{width:86px;height:86px;flex:0 0 86px;object-fit:cover;border-radius:16px}
+.ip-card .ip-card-body{flex:1;min-width:0;display:flex;flex-direction:column}
+.ip-card .ip-tag{align-self:flex-start;background:var(--ip-soft);color:var(--ip-accent2);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+.ip-card b{font-size:16.5px;line-height:1.2;margin-top:5px}
+.ip-card p{color:var(--ip-muted);font-size:12.5px;line-height:1.45;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ip-card .ip-card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px}
+.ip-price{font-weight:800;color:var(--ip-accent2);font-size:15.5px}
+.ip-meta{color:var(--ip-muted);font-size:12px;font-weight:600}
+.ip-plus{width:30px;height:30px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;font-size:19px;font-weight:700;line-height:1}
+.ip-empty{text-align:center;color:var(--ip-muted);padding:34px 16px;background:var(--ip-card);border:1px dashed var(--ip-line);border-radius:22px}
+.ip-empty b{color:var(--ip-ink);display:block;font-family:var(--ip-head);font-size:19px;margin-bottom:5px}
+.ip-progress{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:16px;margin-top:16px}
+.ip-progress .row{display:flex;justify-content:space-between;font-weight:700}
+.ip-bar{height:10px;background:var(--ip-soft);border-radius:999px;overflow:hidden;margin-top:10px}
+.ip-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ip-accent),var(--ip-accent2));border-radius:999px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.ip-progress p{color:var(--ip-muted);font-size:12.5px;margin-top:8px}
+/* tab bar */
+.ip-tabs{position:absolute;left:0;right:0;bottom:0;height:86px;z-index:60;display:grid;grid-template-columns:repeat(4,1fr);padding:10px 14px 26px;background:color-mix(in srgb,var(--ip-bg) 86%,transparent);backdrop-filter:blur(18px);border-top:1px solid var(--ip-line)}
+.ip-tab-ind{position:absolute;top:8px;left:14px;width:calc((100% - 28px)/4);height:46px;border-radius:999px;background:var(--ip-soft);transition:transform .42s cubic-bezier(.2,.9,.25,1.15)}
+.ip-tab{position:relative;z-index:1;background:none;border:0;font:inherit;color:var(--ip-muted);display:flex;flex-direction:column;align-items:center;gap:2px;padding-top:5px;cursor:pointer;transition:color .25s,transform .15s}
+.ip-tab span{font-size:10px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.ip-tab.active{color:var(--ip-accent2)}
+.ip-homebar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:999px;background:var(--ip-ink);opacity:.55;z-index:66;pointer-events:none}
+/* booking flow sheet */
+.ip-flow{position:absolute;inset:0;z-index:55;background:var(--ip-bg);transform:translateY(103%);transition:transform .48s cubic-bezier(.25,.9,.25,1);display:flex;flex-direction:column}
+.ip-flow.open{transform:none}
+.ip-flow-scroll{flex:1;overflow-y:auto;scrollbar-width:none;padding:58px 18px 26px}
+.ip-flow-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.ip-back{width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);font-size:18px;cursor:pointer;display:grid;place-items:center}
+.ip-flow-head h4{font-family:var(--ip-head);font-size:22px;line-height:1.1}
+.ip-flow-head small{color:var(--ip-muted);font-weight:600}
+.ip-steps-dots{display:flex;gap:6px;margin:4px 0 16px}
+.ip-steps-dots i{height:5px;flex:1;border-radius:999px;background:var(--ip-soft);transition:.35s}
+.ip-steps-dots i.on{background:var(--ip-accent)}
+.ip-flow-img{width:100%;height:190px;object-fit:cover;border-radius:24px}
+.ip-flow h5{font-family:var(--ip-head);font-size:26px;line-height:1.12;margin-top:16px}
+.ip-flow .ip-desc{color:var(--ip-muted);line-height:1.6;margin-top:7px;font-size:14px}
+.ip-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--ip-muted);margin:20px 0 10px}
+.ip-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ip-datechip{flex:0 0 auto;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);border-radius:16px;padding:9px 12px;font:inherit;cursor:pointer;text-align:center;min-width:56px;transition:.22s}
+.ip-datechip small{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ip-muted);font-weight:700}
+.ip-datechip b{font-size:16px}
+.ip-datechip.sel,.ip-chip.sel{background:var(--ip-accent);border-color:var(--ip-accent);color:var(--ip-onaccent)}
+.ip-datechip.sel small{color:var(--ip-onaccent);opacity:.85}
+.ip-stepper{display:flex;align-items:center;justify-content:space-between;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:8px}
+.ip-stepper button{width:42px;height:42px;border-radius:50%;border:0;background:var(--ip-soft);color:var(--ip-ink);font-size:21px;cursor:pointer;transition:transform .15s}
+.ip-stepper b{font-size:17px}
+.ip-input{width:100%;padding:14px 16px;border-radius:16px;border:1px solid var(--ip-line);background:var(--ip-card);color:var(--ip-ink);font:inherit;font-size:16px;outline:none}
+.ip-input:focus{border-color:var(--ip-accent)}
+.ip-summary{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:18px}
+.ip-summary .row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--ip-line);font-size:14px}
+.ip-summary .row:last-child{border:0}
+.ip-summary .row span{color:var(--ip-muted)}
+.ip-summary .row.total{font-size:17px;font-weight:800}
+.ip-summary .row.total b{color:var(--ip-accent2)}
+.ip-err{color:#c0392b;font-size:13px;font-weight:700;min-height:18px;margin-top:10px;text-align:center}
+.ip-flow-foot{padding:12px 18px 30px;background:color-mix(in srgb,var(--ip-bg) 90%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--ip-line)}
+.ip-cta{width:100%;border:0;background:var(--ip-accent);color:var(--ip-onaccent);padding:17px;border-radius:18px;font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:transform .15s,opacity .2s;box-shadow:0 14px 28px rgba(0,0,0,.20)}
+.ip-cta.ghost{background:transparent;color:var(--ip-ink);border:1.5px solid var(--ip-line);box-shadow:none;margin-top:10px}
+.ip-success{text-align:center;padding:26px 6px 6px;animation:ipPop .55s cubic-bezier(.2,1.4,.4,1)}
+@keyframes ipPop{from{opacity:0;transform:scale(.88) translateY(18px)}}
+.ip-tick{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--ip-accent);color:var(--ip-onaccent);display:grid;place-items:center;box-shadow:0 18px 36px rgba(0,0,0,.22)}
+.ip-success h5{margin-top:0}
+.ip-ref{display:inline-block;margin-top:14px;background:var(--ip-soft);border:1px dashed var(--ip-accent);color:var(--ip-accent2);font-weight:800;letter-spacing:.12em;padding:9px 18px;border-radius:999px}
+/* bookings + profile */
+.ip-booking{display:flex;gap:14px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:22px;padding:14px;margin-bottom:12px;align-items:center}
+.ip-booking img{width:62px;height:62px;flex:0 0 62px;border-radius:16px;object-fit:cover}
+.ip-booking .b-body{flex:1;min-width:0}
+.ip-booking b{display:block;line-height:1.25}
+.ip-booking p{color:var(--ip-muted);font-size:12.5px;margin-top:3px;line-height:1.5}
+.ip-cancel{border:1px solid var(--ip-line);background:transparent;color:#c0392b;border-radius:999px;padding:8px 13px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;flex:0 0 auto}
+.ip-profile-head{text-align:center;padding:10px 0 4px}
+.ip-profile-head .ip-avatar{width:78px;height:78px;flex:none;margin:0 auto;font-size:30px}
+.ip-profile-head h3{font-family:var(--ip-head);font-size:28px;margin-top:12px}
+.ip-profile-head p{color:var(--ip-muted);font-size:13px}
+.ip-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.ip-stats div{background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:14px 6px;text-align:center}
+.ip-stats b{display:block;font-family:var(--ip-head);font-size:21px;color:var(--ip-accent2)}
+.ip-stats span{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ip-muted);font-weight:700}
+.ip-row{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--ip-card);border:1px solid var(--ip-line);border-radius:18px;padding:16px;margin-bottom:10px;width:100%;font:inherit;color:var(--ip-ink);text-align:left}
+.ip-row small{display:block;color:var(--ip-muted);margin-top:2px;font-size:12.5px}
+.ip-toggle{width:52px;height:31px;flex:0 0 52px;border-radius:999px;border:0;background:var(--ip-soft);position:relative;cursor:pointer;transition:.3s}
+.ip-toggle:after{content:"";position:absolute;top:3px;left:3px;width:25px;height:25px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:.3s}
+.ip-toggle.on{background:var(--ip-accent)}
+.ip-toggle.on:after{left:24px}
+.ip-toast{position:absolute;top:58px;left:50%;transform:translate(-50%,-16px);z-index:68;background:#17171a;color:#fff;padding:11px 18px;border-radius:999px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.35s;box-shadow:0 14px 30px rgba(0,0,0,.35);white-space:nowrap;max-width:92%}
+.ip-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:420px){.ip-screen{aspect-ratio:356/760}.ip-card img{width:76px;height:76px;flex-basis:76px}}
+@media(prefers-reduced-motion:reduce){.ip-view,.ip-flow,.ip-tab-ind{transition:none}}
+
 </style></head><body>
 <div class="demo">Demo concept — sample workshops, menu &amp; prices · Not the live business website</div>
 <header><a class="logo" href="#">Passion <em>Art</em><br><small style="font-family:'Space Grotesk';font-size:10px;letter-spacing:.3em">CAFE &amp; STUDIO · BUDAIYA</small></a>
@@ -110,24 +242,26 @@ footer .big{font-family:Fraunces,serif;font-size:clamp(34px,4.5vw,58px);font-wei
 
 <section class="book" id="book">
  <div class="reveal"><p class="eyebrow" style="color:#e9a05b">Booking, reimagined</p><h2>Your seat at<br>the wheel, <em>in<br>30 seconds.</em></h2>
- <p>This is the demo booking app your customers would use — try it. Choose a workshop, a day and a time, set your seats, and confirm. In the live version this connects to real availability and payment.</p>
- <div class="steps"><div><b>1</b> Pick a workshop &amp; time</div><div><b>2</b> Add seats for friends or family</div><div><b>3</b> Get an instant confirmation</div></div></div>
+ <p>This is the demo app your customers would use — try it inside the iPhone. Browse workshops and the cafe menu, search, pick a day and time, and confirm. In the live version this connects to real availability and payment.</p>
+ <div class="steps"><div><b>1</b> Browse workshops &amp; the cafe menu in the app</div><div><b>2</b> Pick a day, time and seats</div><div><b>3</b> Confirm and find it under My Bookings</div></div></div>
 
- <div class="phone reveal"><div class="screen">
-  <div class="notch"></div>
-  <form id="bookForm">
-   <h3>Book a workshop</h3><p class="sub">Passion Art Cafe &amp; Studio · Demo</p>
-   <label for="ws">Workshop</label>
-   <select id="ws"><option>Wheel Pottery — BD 18</option><option>Candle Pouring — BD 14</option><option>Canvas Painting — BD 12</option></select>
-   <label>Day</label><div class="chips" id="days"></div>
-   <label>Time</label><div class="chips" id="times"></div>
-   <label>Seats</label><div class="seats"><button type="button" id="minus" aria-label="Fewer seats">−</button><b id="seatN">2 seats</b><button type="button" id="plus" aria-label="More seats">+</button></div>
-   <label for="nm">Your name</label><input id="nm" placeholder="e.g. Sara" autocomplete="name">
-   <div class="total">Sample total <span id="total">BD 36</span></div>
-   <button class="btn" type="submit">Confirm demo booking →</button>
-  </form>
-  <div class="confirm" id="confirm"><div class="tick">✓</div><h3>You’re booked in!</h3><p id="confirmText"></p><p style="font-size:12px;margin-top:10px">Demo only — no real reservation was made and nothing was charged.</p><button class="again" id="again">Make another demo booking</button></div>
+ <div class="iphone reveal" id="iphoneApp" style="--ip-bg:#fff8ec;--ip-card:#ffffff;--ip-ink:#2b1a12;--ip-muted:#8a6a55;--ip-accent:#c65a2e;--ip-accent2:#8f3418;--ip-onaccent:#fff7ea;--ip-soft:#f3e3cb;--ip-line:#2b1a1222;--ip-head:Fraunces,serif" aria-label="Interactive demo app inside an iPhone frame">
+ <span class="ip-side ip-silent"></span><span class="ip-side ip-vol1"></span><span class="ip-side ip-vol2"></span><span class="ip-side ip-power"></span>
+ <div class="ip-frame"><div class="ip-screen">
+  <div class="ip-island" aria-hidden="true"><i></i></div>
+  <div class="ip-status" aria-hidden="true"><span id="ipClock">9:41</span>
+   <span class="ip-status-icons">
+    <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.5" y="0" width="3" height="12" rx="1"/></svg>
+    <svg width="17" height="12" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 5.5C6.5 1.8 13.5 1.8 18 5.5"/><path d="M5 9c3-2.4 7-2.4 10 0"/><circle cx="10" cy="12.2" r="1.3" fill="currentColor" stroke="none"/></svg>
+    <svg width="27" height="13" viewBox="0 0 27 13"><rect x="0.7" y="0.7" width="21" height="11.6" rx="3.5" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.4" y="2.4" width="15.5" height="8.2" rx="2" fill="currentColor"/><path d="M24.5 4.5v4c1.2-.3 2-1.1 2-2s-.8-1.7-2-2z" fill="currentColor" opacity=".5"/></svg>
+   </span></div>
+  <div class="ip-views" id="ipViews"></div>
+  <div class="ip-flow" id="ipFlow" aria-hidden="true"></div>
+  <div class="ip-toast" id="ipToast" role="status"></div>
+  <nav class="ip-tabs" id="ipTabs" aria-label="App tabs"></nav>
+  <div class="ip-homebar" aria-hidden="true"></div>
  </div></div>
+</div>
 </section>
 
 <section id="events">
@@ -163,23 +297,178 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 // parallax
 if(!reduced){const p=document.querySelector('[data-parallax]');addEventListener('scroll',()=>{p.style.transform='translateY('+Math.min(scrollY*.06,40)+'px) scale(1.06)'},{passive:true})}
-// booking state
-let seats=2,day='Fri',time='4:00 PM';
-const days=['Thu','Fri','Sat','Sun','Mon'],times=['10:00 AM','1:00 PM','4:00 PM','7:00 PM'];
-function chips(id,arr,get,set){const box=document.getElementById(id);box.innerHTML=arr.map(v=>'<button type="button" class="chip'+(v===get()?' sel':'')+'" data-v="'+v+'">'+v+'</button>').join('');
- box.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{set(c.dataset.v);chips(id,arr,get,set)})}
-chips('days',days,()=>day,v=>day=v);chips('times',times,()=>time,v=>time=v);
-const ws=document.getElementById('ws');
-function price(){return +ws.value.match(/BD (\d+)/)[1]}
-function sync(){document.getElementById('seatN').textContent=seats+(seats===1?' seat':' seats');document.getElementById('total').textContent='BD '+(price()*seats)}
-ws.onchange=sync;sync();
-document.getElementById('plus').onclick=()=>{seats=Math.min(12,seats+1);sync()};
-document.getElementById('minus').onclick=()=>{seats=Math.max(1,seats-1);sync()};
-document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{ws.value=b.dataset.pick;document.querySelectorAll('[data-pick]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sync();document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'})});
-document.getElementById('bookForm').onsubmit=e=>{e.preventDefault();const name=document.getElementById('nm').value.trim()||'friend';
- document.getElementById('confirmText').innerHTML='Thanks, <b>'+name.replace(/</g,'&lt;')+'</b> — <b>'+seats+' seat'+(seats>1?'s':'')+'</b> for <b>'+ws.value.split(' — ')[0]+'</b> on <b>'+day+' at '+time+'</b>.<br>Sample total: <b>BD '+(price()*seats)+'</b>, payable at the studio in this demo.';
- e.target.style.display='none';document.getElementById('confirm').classList.add('show')};
-document.getElementById('again').onclick=()=>{document.getElementById('confirm').classList.remove('show');document.getElementById('bookForm').style.display='block'};
+
+/* ===== iPhone app demo engine ===== */
+(function(){
+const C={"appName": "Passion Art Cafe", "place": "Budaiya \u00b7 Bahrain", "user": "Sara", "memberLine": "Clay Club member \u00b7 Budaiya", "hours": "Open 7 days \u00b7 sample hours", "curPre": "BD ", "curSuf": "", "freeLabel": null, "refPrefix": "PAC", "browseTab": "Menu", "browseTitle": "Workshops & menu", "browseCta": "Browse workshops & menu", "homeSec": "Make something today", "searchHint": "Search pottery, coffee, cake\u2026", "footNote": "Sample workshops, menu & prices for this demo concept.", "verb": "Book a workshop", "verbByCat": {"Coffee": "Order for pickup", "Food": "Order for pickup", "Parties": "Book a party"}, "qtyWord": "seat", "qtyByCat": {"Coffee": "item", "Food": "item", "Parties": "guest"}, "confirmNoun": "booking", "successTitle": "You're booked in!", "againLabel": "Book something else", "times": ["10:00 AM", "1:00 PM", "4:00 PM", "7:00 PM"], "cats": ["Workshops", "Coffee", "Food", "Parties"], "hero": {"id": "pottery", "img": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?q=80&w=800&auto=format&fit=crop", "kicker": "Clay studio \u00b7 Budaiya", "title": "Your seat at the wheel"}, "extra": {"label": "Add from the cafe", "options": [{"label": "No thanks", "add": 0}, {"label": "Spanish Latte", "add": 2.2}, {"label": "Date & Walnut Cake", "add": 1.8}]}, "stats": [["240", "Clay points"], ["6", "Visits"], ["Clay Club", "Tier"]], "seed": {"id": "candle", "inDays": 3, "time": "4:00 PM", "qty": 2}, "items": [{"id": "pottery", "name": "Wheel Pottery", "cat": "Workshops", "price": 18, "dur": "90 min", "img": "https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?q=80&w=800&auto=format&fit=crop", "desc": "Centre, open and pull your first bowl or mug. Glazed and kiln-fired for collection.", "tag": "Most loved", "rating": "4.9", "per": "per seat"}, {"id": "candle", "name": "Candle Pouring", "cat": "Workshops", "price": 14, "dur": "60 min", "img": "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?q=80&w=800&auto=format&fit=crop", "desc": "Blend your own scent, pick a vessel and pour a candle to take home the same day.", "tag": "Take home", "rating": "4.8", "per": "per seat"}, {"id": "paint", "name": "Canvas Painting", "cat": "Workshops", "price": 12, "dur": "2 hrs", "img": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=800&auto=format&fit=crop", "desc": "A guided canvas session with all paints provided \u2014 follow the theme or go freestyle.", "tag": "Canvas included", "rating": "4.9", "per": "per seat"}, {"id": "party", "name": "Private Studio Party", "cat": "Parties", "price": 120, "dur": "2 hrs", "img": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=800&auto=format&fit=crop", "desc": "The whole studio for your group \u2014 a craft session plus cafe drinks for up to 20 guests.", "tag": "Private hire", "rating": "5.0", "per": "per group"}, {"id": "latte", "name": "Spanish Latte", "cat": "Coffee", "price": 2.2, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop", "desc": "Double shot with sweetened milk, over ice or hot.", "tag": "Cafe counter", "rating": "4.9"}, {"id": "v60", "name": "V60 Pour Over", "cat": "Coffee", "price": 2.5, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop", "desc": "Single-origin, brewed slow at the counter.", "tag": "Slow bar", "rating": "4.8"}, {"id": "matcha", "name": "Matcha Latte", "cat": "Coffee", "price": 2.4, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=800&auto=format&fit=crop", "desc": "Ceremonial-grade matcha with oat or dairy milk.", "tag": "Cafe counter", "rating": "4.7"}, {"id": "cake", "name": "Date & Walnut Cake", "cat": "Food", "price": 1.8, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800&auto=format&fit=crop", "desc": "A Bahraini-inspired bake, sliced fresh at the counter.", "tag": "Fresh bake", "rating": "4.9"}, {"id": "halloumi", "name": "Halloumi Sandwich", "cat": "Food", "price": 3.2, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=800&auto=format&fit=crop", "desc": "Grilled halloumi, pesto and rocket in toasted bread.", "tag": "Cafe counter", "rating": "4.8"}, {"id": "acai", "name": "Acai Bowl", "cat": "Food", "price": 3.8, "dur": "Pickup", "img": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?q=80&w=800&auto=format&fit=crop", "desc": "Granola, berries and honey over a thick acai blend.", "tag": "Fresh", "rating": "4.7"}]};
+const R=document.getElementById('iphoneApp'); if(!R) return;
+const $=s=>R.querySelector(s), $$=s=>[...R.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=> n===0&&C.freeLabel ? C.freeLabel : C.curPre+(Math.round(n*10)/10)+C.curSuf;
+const ICONS={
+ home:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>',
+ book:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ menu:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>',
+ ticket:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2.5 2.5 0 0 0 0 5v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1a2.5 2.5 0 0 0 0-5z"/><path d="M13 6v2M13 11v2M13 16v2"/></svg>',
+ user:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5"/></svg>',
+ search:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>',
+ tick:'<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>'};
+let userName=C.user, activeTab=0, cat='All', query='';
+let bookings=[];
+const dayFmt=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+function refCode(){return C.refPrefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase()}
+if(C.seed){const it=C.items.find(i=>i.id===C.seed.id);const d=new Date(Date.now()+C.seed.inDays*864e5);
+ bookings.push({item:it,dateLabel:dayFmt(d),time:C.seed.time,qty:C.seed.qty||1,extra:C.seed.extra||'',total:it.price*(C.seed.qty||1),ref:refCode(),name:userName});}
+function toast(msg){const t=$('#ipToast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2600)}
+/* status clock */
+function clock(){const d=new Date();let h=d.getHours()%12;if(h===0)h=12;$('#ipClock').textContent=h+':'+String(d.getMinutes()).padStart(2,'0')}
+clock();setInterval(clock,30000);
+function greeting(){const h=new Date().getHours();return h<12?'Good morning':h<18?'Good afternoon':'Good evening'}
+function cardHTML(it){return '<button type="button" class="ip-card" data-open="'+it.id+'"><img loading="lazy" src="'+it.img+'" alt="">'
+ +'<span class="ip-card-body"><span class="ip-tag">'+esc(it.tag||it.cat)+'</span><b>'+esc(it.name)+'</b><p>'+esc(it.desc)+'</p>'
+ +'<span class="ip-card-foot"><span class="ip-price">'+money(it.price)+'</span><span class="ip-meta">★ '+it.rating+' · '+esc(it.dur)+'</span><span class="ip-plus">+</span></span></span></button>'}
+function filtered(){return C.items.filter(it=>(cat==='All'||it.cat===cat)&&(!query||(it.name+' '+it.cat+' '+it.desc).toLowerCase().includes(query)))}
+function listHTML(){const f=filtered();return f.length?f.map(cardHTML).join(''):'<div class="ip-empty"><b>Nothing found</b>Try a different search or category.</div>'}
+function catsHTML(){return ['All',...C.cats].map(c=>'<button type="button" class="ip-chip'+(c===cat?' sel':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>').join('')}
+function progressHTML(){if(!C.progress)return '';const done=Math.min(C.progress.goal,C.progress.base+bookings.length);
+ return '<div class="ip-progress"><div class="row"><span>'+esc(C.progress.label)+'</span><span>'+done+' / '+C.progress.goal+' sessions</span></div>'
+ +'<div class="ip-bar"><i style="width:'+(done/C.progress.goal*100)+'%"></i></div><p>'+esc(C.progress.note)+'</p></div>'}
+function homeHTML(){
+ return '<div class="ip-greet"><div><small>'+esc(C.place)+'</small><h3>'+greeting()+',<br>'+esc(userName)+' 👋</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo app · sample data</span>'
+ +'<div class="ip-search">'+ICONS.search+'<input id="ipSearch" type="search" placeholder="'+esc(C.searchHint)+'" value="'+esc(query)+'" aria-label="Search"></div>'
+ +'<button type="button" class="ip-hero" data-open="'+C.hero.id+'"><img src="'+C.hero.img+'" alt=""><span class="ip-hero-cap"><small>'+esc(C.hero.kicker)+'</small><b>'+esc(C.hero.title)+'</b></span></button>'
+ +progressHTML()
+ +'<div class="ip-sec"><h4>'+esc(C.homeSec)+'</h4><span>'+filtered().length+' options</span></div>'
+ +'<div class="ip-cats">'+catsHTML()+'</div><div id="ipHomeList" style="margin-top:8px">'+listHTML()+'</div>'
+ +'<p style="text-align:center;color:var(--ip-muted);font-size:12px;margin-top:14px">'+esc(C.footNote)+'</p>'}
+function browseHTML(){
+ return '<div class="ip-greet"><div><small>'+esc(C.appName)+'</small><h3>'+esc(C.browseTitle)+'</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo · sample prices</span>'
+ +'<div class="ip-search">'+ICONS.search+'<input id="ipSearch2" type="search" placeholder="'+esc(C.searchHint)+'" value="'+esc(query)+'" aria-label="Search"></div>'
+ +'<div class="ip-sec"><h4>Categories</h4></div><div class="ip-cats">'+catsHTML()+'</div>'
+ +'<div id="ipBrowseList" style="margin-top:10px">'+listHTML()+'</div>'}
+function bookingsHTML(){
+ const list=bookings.length?bookings.map((b,i)=>'<div class="ip-booking"><img src="'+b.item.img+'" alt=""><div class="b-body"><b>'+esc(b.item.name)+'</b>'
+  +'<p>'+esc(b.dateLabel)+' · '+esc(b.time)+(b.qty>1?' · '+b.qty+' '+esc(qtyWord(b.item)):'')+(b.extra?' · '+esc(b.extra):'')+'<br>Ref '+esc(b.ref)+' · '+money(b.total)+'</p></div>'
+  +'<button type="button" class="ip-cancel" data-cancel="'+i+'">Cancel</button></div>').join('')
+  :'<div class="ip-empty"><b>No bookings yet</b>Your confirmed demo bookings will appear here.</div>';
+ return '<div class="ip-greet"><div><small>'+esc(C.appName)+'</small><h3>My bookings</h3></div><div class="ip-avatar">'+esc(userName[0]||'G')+'</div></div>'
+ +'<span class="ip-demo-pill">Demo bookings · nothing is sent</span>'
+ +'<div class="ip-sec"><h4>Upcoming</h4><span>'+bookings.length+' booking'+(bookings.length===1?'':'s')+'</span></div>'+list
+ +'<button type="button" class="ip-cta ghost" data-goto="1" style="margin-top:6px">'+esc(C.browseCta)+'</button>'}
+function profileHTML(){
+ return '<div class="ip-profile-head"><div class="ip-avatar">'+esc(userName[0]||'G')+'</div><h3>'+esc(userName)+'</h3><p>'+esc(C.memberLine)+'</p>'
+ +'<span class="ip-demo-pill">Demo profile · sample data</span></div>'
+ +'<div class="ip-stats">'+C.stats.map(s=>'<div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('')+'</div>'
+ +'<div class="ip-sec"><h4>Your details</h4></div>'
+ +'<p class="ip-label" style="margin-top:0">Display name</p><input class="ip-input" id="ipName" value="'+esc(userName)+'" maxlength="24">'
+ +'<div class="ip-sec"><h4>Preferences</h4></div>'
+ +[['Notifications','Booking confirmations & offers'],['Reminders','A nudge before your visit'],['Offers','Member-only demo deals']].map((r,i)=>
+   '<div class="ip-row"><div><b>'+r[0]+'</b><small>'+r[1]+'</small></div><button type="button" class="ip-toggle'+(i<2?' on':'')+'" data-toggle aria-label="Toggle '+r[0]+'"></button></div>').join('')
+ +'<div class="ip-row"><div><b>'+esc(C.place)+'</b><small>'+esc(C.hours)+'</small></div><span>›</span></div>'
+ +'<p style="text-align:center;color:var(--ip-muted);font-size:12px;margin-top:16px">Demo concept app — sample data throughout.<br>Nothing you tap here is sent anywhere.</p>'}
+const VIEWS=[homeHTML,browseHTML,bookingsHTML,profileHTML];
+const TABS=[['Home',ICONS.home],[C.browseTab,C.browseTab==='Menu'?ICONS.menu:ICONS.book],['My Bookings',ICONS.ticket],['Profile',ICONS.user]];
+function renderTabs(){$('#ipTabs').innerHTML='<div class="ip-tab-ind" id="ipTabInd"></div>'+TABS.map((t,i)=>
+ '<button type="button" class="ip-tab'+(i===activeTab?' active':'')+'" data-tab="'+i+'" aria-label="'+t[0]+'">'+t[1]+'<span>'+t[0]+'</span></button>').join('');
+ moveInd();$$('#ipTabs .ip-tab').forEach(b=>b.onclick=()=>goTab(+b.dataset.tab))}
+function moveInd(){const ind=$('#ipTabInd');if(ind)ind.style.transform='translateX('+(activeTab*100)+'%)'}
+function renderViews(keepScroll){const old=$$('.ip-view').map(v=>v.scrollTop);
+ $('#ipViews').innerHTML=VIEWS.map((fn,i)=>'<section class="ip-view'+(i===activeTab?' active':'')+'" data-view="'+i+'">'+fn()+'</section>').join('');
+ if(keepScroll)$$('.ip-view').forEach((v,i)=>v.scrollTop=old[i]||0);
+ bindView()}
+function goTab(i){activeTab=i;$$('.ip-view').forEach(v=>v.classList.toggle('active',+v.dataset.view===i));
+ $$('#ipTabs .ip-tab').forEach((b,j)=>b.classList.toggle('active',j===i));moveInd()}
+function qtyWord(it){return (C.qtyByCat&&C.qtyByCat[it.cat])||C.qtyWord}
+function verb(it){return (C.verbByCat&&C.verbByCat[it.cat])||C.verb}
+function bindView(){
+ $$('[data-open]').forEach(el=>el.onclick=()=>openFlow(el.dataset.open));
+ $$('[data-cat]').forEach(el=>el.onclick=()=>{cat=el.dataset.cat;renderViews(true)});
+ $$('[data-cancel]').forEach(el=>el.onclick=()=>{const b=bookings.splice(+el.dataset.cancel,1)[0];renderViews(true);toast('Cancelled: '+b.item.name)});
+ $$('[data-goto]').forEach(el=>el.onclick=()=>goTab(+el.dataset.goto));
+ $$('[data-toggle]').forEach(el=>el.onclick=()=>{el.classList.toggle('on');toast(el.classList.contains('on')?'Turned on (demo)':'Turned off (demo)')});
+ ['ipSearch','ipSearch2'].forEach(id=>{const inp=document.getElementById(id);if(!inp)return;
+  inp.oninput=()=>{query=inp.value.trim().toLowerCase();const pos=inp.selectionStart;
+   const hl=$('#ipHomeList'),bl=$('#ipBrowseList');if(hl)hl.innerHTML=listHTML();if(bl)bl.innerHTML=listHTML();
+   $$('[data-open]').forEach(el=>el.onclick=()=>openFlow(el.dataset.open));
+   const other=document.getElementById(id==='ipSearch'?'ipSearch2':'ipSearch');if(other)other.value=inp.value;}});
+ const nm=document.getElementById('ipName');
+ if(nm)nm.onchange=()=>{userName=nm.value.trim()||C.user;renderViews(true);toast('Name updated (demo)')};}
+/* ---- booking flow ---- */
+let F=null;
+function openFlow(id){const it=C.items.find(i=>i.id===id);if(!it)return;
+ const dates=[...Array(7)].map((_,i)=>{const d=new Date(Date.now()+(i+1)*864e5);return{label:dayFmt(d),dow:d.toLocaleDateString('en-GB',{weekday:'short'}),num:d.getDate()}});
+ F={item:it,step:1,dates,date:dates[0].label,time:C.times[1]||C.times[0],qty:2,extra:C.extra.options[0],name:userName};
+ if(it.cat==='Parties')F.qty=8;
+ else if(qtyWord(it)==='item'||qtyWord(it)==='spot'||qtyWord(it)==='guest')F.qty=1;
+ renderFlow();const fl=$('#ipFlow');fl.classList.add('open');fl.setAttribute('aria-hidden','false')}
+function closeFlow(){const fl=$('#ipFlow');fl.classList.remove('open');fl.setAttribute('aria-hidden','true')}
+function total(){return F.item.price*F.qty+(F.extra.add||0)}
+function dots(){return '<div class="ip-steps-dots">'+[1,2,3].map(i=>'<i class="'+(F.step>=i?'on':'')+'"></i>').join('')+'</div>'}
+function renderFlow(){const it=F.item,fl=$('#ipFlow');let body='',foot='';
+ const head='<div class="ip-flow-head"><button type="button" class="ip-back" id="ipBack" aria-label="Back">‹</button><div><h4>'+esc(verb(it))+'</h4><small>Step '+F.step+' of 3 · Demo</small></div></div>'+dots();
+ if(F.step===1){
+  body=head+'<img class="ip-flow-img" src="'+it.img+'" alt=""><h5>'+esc(it.name)+'</h5>'
+  +'<p class="ip-desc">'+esc(it.desc)+'</p><p class="ip-meta" style="margin-top:8px">★ '+it.rating+' · '+esc(it.dur)+' · <span class="ip-price">'+money(it.price)+'</span>'+(it.per?' '+esc(it.per):'')+'</p>'
+  +'<p class="ip-label">Choose a day</p><div class="ip-chips">'+F.dates.map(d=>'<button type="button" class="ip-datechip'+(d.label===F.date?' sel':'')+'" data-date="'+esc(d.label)+'"><small>'+d.dow+'</small><b>'+d.num+'</b></button>').join('')+'</div>'
+  +'<p class="ip-label">Choose a time</p><div class="ip-chips">'+C.times.map(t=>'<button type="button" class="ip-chip'+(t===F.time?' sel':'')+'" data-time="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div>'
+  +'<p class="ip-label">'+esc(C.extra.label)+'</p><div class="ip-chips">'+C.extra.options.map((o,i)=>'<button type="button" class="ip-chip'+(o===F.extra?' sel':'')+'" data-extra="'+i+'">'+esc(o.label)+(o.add?' · +'+money(o.add):'')+'</button>').join('')+'</div>'
+  +'<p class="ip-label">How many '+esc(qtyWord(it))+'s?</p><div class="ip-stepper"><button type="button" id="ipMinus" aria-label="Less">−</button><b id="ipQty">'+F.qty+' '+esc(qtyWord(it))+(F.qty>1?'s':'')+'</b><button type="button" id="ipPlus" aria-label="More">+</button></div>'
+  +'<p class="ip-label">Your name</p><input class="ip-input" id="ipFlowName" value="'+esc(F.name)+'" placeholder="Your name" autocomplete="name">'
+  +'<p class="ip-err" id="ipErr"></p>';
+  foot='<button type="button" class="ip-cta" id="ipNext">Continue · '+money(total())+'</button>';
+ }else if(F.step===2){
+  const rows=[[verb(it),it.name],['Day',F.date],['Time',F.time],[qtyWord(it)[0].toUpperCase()+qtyWord(it).slice(1)+'s',F.qty],
+   [C.extra.label,F.extra.label+(F.extra.add?' (+'+money(F.extra.add)+')':'')],['Name',F.name]];
+  body=head+'<h5 style="margin-top:2px">Check &amp; confirm</h5><p class="ip-desc">Sample summary — in the live app this is where real availability and payment would appear.</p>'
+  +'<div class="ip-summary" style="margin-top:18px">'+rows.map(r=>'<div class="row"><span>'+esc(r[0])+'</span><b>'+esc(r[1])+'</b></div>').join('')
+  +'<div class="row total"><span>Sample total</span><b>'+money(total())+'</b></div></div>'
+  +'<p class="ip-desc" style="font-size:12.5px;text-align:center;margin-top:14px">Demo only — confirming sends nothing and charges nothing.</p>';
+  foot='<button type="button" class="ip-cta" id="ipConfirm">Confirm demo '+esc(C.confirmNoun)+' →</button>';
+ }else{
+  body=head+'<div class="ip-success"><div class="ip-tick">'+ICONS.tick+'</div><h5>'+esc(C.successTitle)+'</h5>'
+  +'<p class="ip-desc">Thanks, <b>'+esc(F.name)+'</b> — <b>'+esc(it.name)+'</b><br>'+esc(F.date)+' · '+esc(F.time)+' · '+F.qty+' '+esc(qtyWord(it))+(F.qty>1?'s':'')
+  +'<br>Sample total <b>'+money(total())+'</b></p><span class="ip-ref">REF '+esc(F.ref)+'</span>'
+  +'<p class="ip-desc" style="font-size:12.5px;margin-top:14px">Demo only — no real '+esc(C.confirmNoun)+' was made.<br>It now appears under My Bookings.</p></div>';
+  foot='<button type="button" class="ip-cta" id="ipDone">View my bookings</button><button type="button" class="ip-cta ghost" id="ipAgain">'+esc(C.againLabel)+'</button>';
+ }
+ fl.innerHTML='<div class="ip-flow-scroll">'+body+'</div><div class="ip-flow-foot">'+foot+'</div>';
+ fl.querySelector('.ip-flow-scroll').scrollTop=0;
+ $('#ipBack').onclick=()=>{if(F.step>1&&F.step<3){F.step--;renderFlow()}else closeFlow()};
+ const keepName=()=>{const n=document.getElementById('ipFlowName');if(n)F.name=n.value};
+ $$('[data-date]').forEach(b=>b.onclick=()=>{keepName();F.date=b.dataset.date;renderFlow()});
+ $$('[data-time]').forEach(b=>b.onclick=()=>{keepName();F.time=b.dataset.time;renderFlow()});
+ $$('[data-extra]').forEach(b=>b.onclick=()=>{keepName();F.extra=C.extra.options[+b.dataset.extra];renderFlow()});
+ const q=id=>document.getElementById(id);
+ if(q('ipPlus'))q('ipPlus').onclick=()=>{F.qty=Math.min(20,F.qty+1);syncQty()};
+ if(q('ipMinus'))q('ipMinus').onclick=()=>{F.qty=Math.max(1,F.qty-1);syncQty()};
+ function syncQty(){q('ipQty').textContent=F.qty+' '+qtyWord(it)+(F.qty>1?'s':'');
+  const n=q('ipNext');if(n)n.textContent='Continue · '+money(total())}
+ if(q('ipNext'))q('ipNext').onclick=()=>{F.name=q('ipFlowName').value.trim();
+  if(!F.name){q('ipErr').textContent='Please add your name to continue.';return}
+  if(!F.date||!F.time){q('ipErr').textContent='Please pick a day and time.';return}
+  F.step=2;renderFlow()};
+ if(q('ipConfirm'))q('ipConfirm').onclick=()=>{F.ref=refCode();
+  bookings.unshift({item:it,dateLabel:F.date,time:F.time,qty:F.qty,extra:F.extra.add?F.extra.label:'',total:total(),ref:F.ref,name:F.name});
+  userName=F.name;F.step=3;renderFlow();renderViews(true);toast('Demo '+C.confirmNoun+' confirmed ✓')};
+ if(q('ipDone'))q('ipDone').onclick=()=>{closeFlow();goTab(2)};
+ if(q('ipAgain'))q('ipAgain').onclick=()=>{closeFlow();goTab(1)};
+}
+/* bridges for page-level cards */
+window.__ipOpenByName=name=>{const it=C.items.find(i=>i.name.toLowerCase()===String(name).toLowerCase())
+ ||C.items.find(i=>String(name).toLowerCase().includes(i.name.toLowerCase())||i.name.toLowerCase().includes(String(name).toLowerCase()));
+ if(it)openFlow(it.id);return !!it};
+window.__ipSync=(name,day,time)=>{const it=C.items.find(i=>i.name.toLowerCase()===String(name).toLowerCase())
+ ||{id:'x',name:String(name),cat:C.cats[0],price:0,img:C.hero.img,desc:'',dur:'',rating:'—'};
+ const label=day+' (this week)';
+ if(bookings.some(b=>b.item.name===it.name&&b.dateLabel===label&&b.time===time))return;
+ bookings.unshift({item:it,dateLabel:label,time:time,qty:1,extra:'',total:it.price,ref:refCode(),name:userName});
+ renderViews(true)};
+renderViews();renderTabs();
+})();
+
+document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-pick]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'});setTimeout(()=>window.__ipOpenByName(b.dataset.pick.split(' — ')[0]),reduced?50:650)});
 // menu
 const MENU={coffee:[['Spanish Latte','Double shot, sweetened milk, over ice or hot','BD 2.2'],['V60 Pour Over','Single-origin, brewed slow at the counter','BD 2.5'],['Iced Hibiscus','Tart, floral and very pink','BD 1.8'],['Matcha Latte','Ceremonial grade, oat or dairy','BD 2.4'],['Fresh Mint Lemonade','Blended to order','BD 1.6'],['Hot Chocolate','With a torched marshmallow top','BD 2.0']],
 food:[['Sourdough Toast Plate','Eggs, avocado, chilli crunch','BD 3.5'],['Date & Walnut Cake','A Bahraini-inspired bake*','BD 1.8'],['Cheese Croissant','Baked fresh each morning','BD 1.5'],['Halloumi Sandwich','Grilled halloumi, pesto, rocket','BD 3.2'],['Acai Bowl','Granola, berries, honey','BD 3.8'],['Kids Mini Pancakes','With berries and maple','BD 2.2']]};

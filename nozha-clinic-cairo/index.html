@@ -27,14 +27,146 @@ section{padding:clamp(62px,9vw,116px) clamp(16px,5vw,60px)}.head{display:flex;ju
 .treat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:14px;cursor:pointer;transition:.4s}.card:hover{transform:translateY(-8px);box-shadow:0 28px 56px #045a6324}.card.sel{border-color:var(--teal);box-shadow:0 0 0 4px var(--mint)}.card .im{height:215px;border-radius:18px;overflow:hidden}.card img{width:100%;height:100%;object-fit:cover;transition:.7s}.card:hover img{transform:scale(1.07)}.card .bd{padding:18px 8px 8px}.num{font-family:"Space Grotesk";color:var(--teal);font-weight:700}.card h3{font-family:"Space Grotesk",Cairo;font-size:27px;margin:5px 0}.price{font-weight:800;color:var(--deep)}.card p{color:#4c686e;line-height:1.55;margin-top:8px}.pick{margin-top:15px;font-weight:800;color:var(--teal)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{background:var(--ink);color:#fff;border-radius:24px;padding:26px;min-height:190px;transition:.35s}.step:hover{background:var(--deep);transform:translateY(-6px) rotate(-.6deg)}.step b{font-family:"Space Grotesk";font-size:42px;color:var(--lime)}.step h3{margin:12px 0 7px;font-family:"Space Grotesk",Cairo}.step p{color:#c7dedd;line-height:1.55;font-size:14.5px}
 .doc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,5vw,64px);align-items:center;background:#fff;border-block:1px solid var(--line)}.doc .im{border-radius:32px;overflow:hidden;aspect-ratio:1}.doc .im img{width:100%;height:100%;object-fit:cover}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.tag{background:var(--mint);padding:8px 13px;border-radius:999px;font-weight:700;font-size:13.5px}
-.book{display:grid;grid-template-columns:1fr 370px;gap:clamp(28px,6vw,76px);align-items:center}.form{background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:clamp(22px,4vw,38px);box-shadow:0 30px 70px #045a631f}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-size:13px;font-weight:800;display:block}input,select{width:100%;margin-top:7px;padding:14px;border:1.5px solid #cfe3e0;border-radius:13px;font:inherit;background:#f7fcfb}input:focus,select:focus{outline:2px solid var(--teal)}.full{grid-column:1/-1}
+.book{display:grid;grid-template-columns:1fr 400px;gap:clamp(28px,6vw,76px);align-items:center}.form{background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:clamp(22px,4vw,38px);box-shadow:0 30px 70px #045a631f}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-size:13px;font-weight:800;display:block}input,select{width:100%;margin-top:7px;padding:14px;border:1.5px solid #cfe3e0;border-radius:13px;font:inherit;background:#f7fcfb}input:focus,select:focus{outline:2px solid var(--teal)}.full{grid-column:1/-1}
 .times{display:flex;gap:9px;flex-wrap:wrap}.time{border:1.5px solid #cfe3e0;background:#fff;padding:10px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:700}.time.on{background:var(--teal);border-color:var(--teal);color:#fff}
 .confirm{display:none;text-align:center}.confirm.show{display:block;animation:pop .5s}.tick{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:#e4f7e9;color:#147a3d;display:grid;place-items:center;font-size:38px}@keyframes pop{from{transform:scale(.92);opacity:0}}
-.phone{width:min(345px,88vw);margin:auto;background:var(--ink);border-radius:48px;padding:12px;box-shadow:28px 40px 80px #045a6340;transform:rotate(-3deg);transition:.5s}.phone:hover{transform:rotate(0) translateY(-6px)}.screen{background:#f2fbf9;border-radius:38px;overflow:hidden;min-height:625px}.screen .ph{padding:24px 20px 8px}.screen h3{font-family:"Space Grotesk",Cairo;font-size:27px;line-height:1.15}.pb{padding:16px 20px 22px}.appt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:17px;margin:12px 0}.row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}.row:last-child{border:0}.app-btn{width:100%;justify-content:center}
 footer{background:var(--ink);color:#fff;padding:54px clamp(16px,5vw,60px);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}footer .big{font-family:"Space Grotesk",Cairo;font-size:clamp(35px,6vw,64px);line-height:1}
 .reveal{opacity:0;transform:translateY(32px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(max-width:860px){.nav{display:none}.hero,.doc,.book{grid-template-columns:1fr}.treat{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.chipcard.a{inset-inline-start:8px}.stats{grid-template-columns:1fr 1fr 1fr}.top .btn{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ===== iPhone app demo (2026-12-18 standard) ===== */
+.ip-wrap{position:relative;width:min(384px,94vw);margin:auto}
+.ip-side{position:absolute;background:linear-gradient(90deg,#55555c,#232327);border-radius:3px;z-index:0}
+.ip-side.mute{left:-2.5px;top:118px;width:3.5px;height:30px}
+.ip-side.vup{left:-2.5px;top:162px;width:3.5px;height:56px}
+.ip-side.vdn{left:-2.5px;top:226px;width:3.5px;height:56px}
+.ip-side.pwr{right:-2.5px;top:178px;width:3.5px;height:88px}
+.ip{position:relative;z-index:1;border-radius:54px;padding:11px;background:linear-gradient(145deg,#5b5b62,#17171b 28%,#67676f 52%,#101013 78%,#4a4a51);box-shadow:inset 0 0 0 1.5px #83838c,inset 0 0 0 4px #0a0a0c,0 42px 80px -18px rgba(10,10,20,.55),0 18px 34px rgba(10,10,20,.35);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.ip:hover{transform:translateY(-6px)}
+.ip-screen{position:relative;border-radius:44px;overflow:hidden;background:var(--ipbg);color:var(--ipink);aspect-ratio:362/764;display:flex;flex-direction:column;font-size:15px;line-height:1.45;text-align:start}
+.ip-status{position:absolute;inset:0 0 auto;height:50px;z-index:40;display:flex;align-items:flex-start;justify-content:space-between;padding:15px 28px 0;pointer-events:none;font-weight:700;font-size:14.5px;background:linear-gradient(var(--ipbg) 55%,transparent)}
+.ip-island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:104px;height:29px;background:#050506;border-radius:999px;box-shadow:inset 0 0 0 1px #1d1d20}
+.ip-island:after{content:"";position:absolute;right:11px;top:50%;transform:translateY(-50%);width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3d5a80,#0a0f18 70%)}
+.ip-sicons{display:flex;align-items:center;gap:6px}
+.ip-views{position:relative;flex:1;min-height:0}
+.ip-view{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:58px 18px 108px;opacity:0;transform:translateY(14px) scale(.995);pointer-events:none;transition:opacity .38s ease,transform .38s cubic-bezier(.2,.7,.2,1);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ip-view::-webkit-scrollbar{display:none}
+.ip-view.on{opacity:1;transform:none;pointer-events:auto}
+.ip-sheet{padding:0;background:var(--ipbg);z-index:35;transform:translateY(102%);opacity:1;display:flex;flex-direction:column;transition:transform .48s cubic-bezier(.32,.72,.24,1)}
+.ip-sheet.on{transform:none}
+.ip-sheet-scroll{flex:1;overflow-y:auto;padding:0 18px 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ip-sheet-scroll::-webkit-scrollbar{display:none}
+.ip-sheet-head{display:flex;align-items:center;gap:12px;padding:58px 18px 12px}
+.ip-back{width:38px;height:38px;flex:0 0 auto;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.10);cursor:pointer;display:grid;place-items:center;color:var(--ipink);transition:.2s}
+.ip-back:active{transform:scale(.9)}
+.ip-tabbar{position:absolute;inset:auto 12px 12px;z-index:30;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(0,0,0,.06);border-radius:30px;box-shadow:0 16px 38px rgba(10,10,25,.20);display:flex;padding:8px 8px 20px}
+.ip-tabind{position:absolute;top:8px;left:0;height:52px;border-radius:22px;background:var(--ipa);transition:transform .45s cubic-bezier(.3,1.25,.4,1),width .45s cubic-bezier(.3,1.25,.4,1)}
+.ip-tab{position:relative;z-index:1;flex:1;border:0;background:none;cursor:pointer;font:inherit;font-size:11px;font-weight:700;color:#8b8b93;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:22px;transition:color .3s,transform .15s}
+.ip-tab:active{transform:scale(.92)}
+.ip-tab.on{color:var(--ipon)}
+.ip-homebar{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:99px;background:rgba(20,20,25,.75);z-index:45;pointer-events:none}
+.ip-sheet .ip-homebar{background:rgba(20,20,25,.55)}
+.ip-top{display:flex;align-items:center;gap:11px}
+.ip-ava{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:var(--ipa);color:var(--ipon);display:grid;place-items:center;font-weight:800;font-size:16px}
+.ip-greet{flex:1;min-width:0}.ip-greet small{color:var(--ipmut);font-weight:600;display:block;font-size:12.5px}
+.ip-greet b{font-size:16.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.ip-bell{position:relative;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.08);cursor:pointer;display:grid;place-items:center;color:var(--ipink);transition:.2s}
+.ip-bell:active{transform:scale(.9)}.ip-bell i{position:absolute;top:10px;inset-inline-end:11px;width:8px;height:8px;border-radius:50%;background:#e5484d;border:2px solid #fff}
+.ip-h{font-size:29px;line-height:1.12;letter-spacing:-.02em;margin:18px 0 4px;font-weight:800}
+.ip-wrap[data-theme="squash"] .ip-h,.ip-wrap[data-theme="squash"] .ip-card b{font-family:Archivo,sans-serif;text-transform:uppercase}
+.ip-wrap[data-theme="spa"] .ip-h,.ip-wrap[data-theme="spa"] .ip-card b{font-family:Fraunces,serif}
+.ip-wrap[data-theme="clinic"] .ip-h{font-family:"Space Grotesk",Cairo,sans-serif}
+.ip-sub{color:var(--ipmut);font-size:13.5px}
+.ip-demo{display:inline-block;margin-top:10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#fff;border:1.5px dashed var(--ipa);color:var(--ipa);padding:5px 10px;border-radius:999px}
+.ip-search{display:flex;align-items:center;gap:9px;background:#fff;border-radius:16px;padding:13px 15px;margin:16px 0 14px;box-shadow:0 5px 18px rgba(0,0,0,.06);color:var(--ipmut)}
+.ip-search input{border:0;outline:0;background:none;font:inherit;font-size:14.5px;width:100%;color:var(--ipink);padding:0;margin:0}
+.ip-cats{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none;margin:0 -18px;padding-inline:18px}
+.ip-cats::-webkit-scrollbar{display:none}
+.ip-chip{flex:0 0 auto;border:1.5px solid rgba(0,0,0,.10);background:#fff;color:var(--ipink);padding:9px 15px;border-radius:999px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;transition:.25s}
+.ip-chip:active{transform:scale(.94)}
+.ip-chip.on{background:var(--ipink);color:#fff;border-color:var(--ipink)}
+.ip-feat{position:relative;border-radius:26px;overflow:hidden;cursor:pointer;box-shadow:0 18px 36px rgba(0,0,0,.20);transition:.25s;border:0;padding:0;width:100%;text-align:start;font:inherit;color:#fff;display:block}
+.ip-feat:active{transform:scale(.975)}
+.ip-feat img{width:100%;height:196px;object-fit:cover;display:block}
+.ip-feat .ov{position:absolute;inset:auto 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(5,8,8,.82))}
+.ip-feat .ov b{font-size:21px;display:block;line-height:1.15}
+.ip-feat .ov span{font-size:13px;opacity:.92}
+.ip-feat .pill{position:absolute;top:14px;inset-inline-start:14px;background:var(--ipa2);color:#141414;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.ip-sec{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 12px}
+.ip-sec b{font-size:18px}.ip-sec span{font-size:12.5px;color:var(--ipmut);font-weight:600}
+.ip-card{display:flex;gap:13px;align-items:center;width:100%;text-align:start;background:#fff;border:0;border-radius:22px;padding:11px;margin-bottom:11px;cursor:pointer;font:inherit;color:var(--ipink);box-shadow:0 6px 20px rgba(0,0,0,.055);transition:.22s}
+.ip-card:active{transform:scale(.97)}
+.ip-card img{width:82px;height:82px;border-radius:16px;object-fit:cover;flex:0 0 auto}
+.ip-card .tx{flex:1;min-width:0}.ip-card b{font-size:16px;display:block;line-height:1.2}
+.ip-card small{color:var(--ipmut);display:block;margin:3px 0 5px;font-size:12.5px;line-height:1.4}
+.ip-price{font-weight:800;color:var(--ipa);font-size:14px}
+.ip-price span{color:var(--ipmut);font-weight:600;font-size:12px}
+.ip-plus{width:36px;height:36px;flex:0 0 auto;border-radius:50%;background:var(--ipa);color:var(--ipon);display:grid;place-items:center;font-size:20px;font-weight:700}
+.ip-empty{text-align:center;color:var(--ipmut);padding:34px 14px;background:#fff;border-radius:22px;font-size:14px}
+.ip-row{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:15px;margin-bottom:10px;width:100%;border:0;font:inherit;color:var(--ipink);text-align:start;cursor:pointer;transition:.2s;box-shadow:0 5px 16px rgba(0,0,0,.05)}
+.ip-row:active{transform:scale(.98)}
+.ip-row .tx{flex:1;min-width:0}.ip-row b{display:block;font-size:15px}.ip-row small{color:var(--ipmut);font-size:12.5px}
+.ip-heroimg{width:100%;height:218px;object-fit:cover;border-radius:26px;display:block}
+.ip-people{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none;margin:0 -18px;padding-inline:18px}
+.ip-people::-webkit-scrollbar{display:none}
+.ip-person{flex:0 0 auto;width:104px;border:2px solid transparent;background:#fff;border-radius:20px;padding:12px 8px;text-align:center;cursor:pointer;font:inherit;color:var(--ipink);transition:.22s}
+.ip-person:active{transform:scale(.95)}
+.ip-person.on{border-color:var(--ipa);box-shadow:0 8px 20px rgba(0,0,0,.10)}
+.ip-person img{width:52px;height:52px;border-radius:50%;object-fit:cover;margin:0 auto 7px;display:block}
+.ip-person b{font-size:13.5px;display:block;line-height:1.2}.ip-person small{color:var(--ipmut);font-size:11.5px;display:block;margin-top:2px;line-height:1.3}
+.ip-days{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none;margin:0 -18px;padding-inline:18px}
+.ip-days::-webkit-scrollbar{display:none}
+.ip-day{flex:0 0 auto;width:56px;border:1.5px solid rgba(0,0,0,.10);background:#fff;border-radius:17px;padding:10px 2px;text-align:center;cursor:pointer;font:inherit;color:var(--ipink);transition:.22s}
+.ip-day:active{transform:scale(.93)}
+.ip-day small{display:block;font-size:11px;color:var(--ipmut);font-weight:700;text-transform:uppercase}
+.ip-day b{font-size:17px}.ip-day.on{background:var(--ipa);color:var(--ipon);border-color:var(--ipa)}.ip-day.on small{color:var(--ipon);opacity:.85}
+.ip-times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ip-time{border:1.5px solid rgba(0,0,0,.10);background:#fff;border-radius:14px;padding:12px 2px;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;color:var(--ipink);transition:.2s}
+.ip-time:active{transform:scale(.93)}
+.ip-time.on{background:var(--ipink);color:#fff;border-color:var(--ipink)}
+.ip-time:disabled{opacity:.32;text-decoration:line-through;cursor:not-allowed}
+.ip-addon{display:flex;align-items:center;gap:11px;background:#fff;border-radius:17px;padding:13px 15px;margin-bottom:9px;cursor:pointer;border:1.5px solid transparent;transition:.2s;width:100%;font:inherit;color:var(--ipink);text-align:start}
+.ip-addon.on{border-color:var(--ipa)}
+.ip-check{width:24px;height:24px;flex:0 0 auto;border-radius:8px;border:2px solid rgba(0,0,0,.22);display:grid;place-items:center;color:transparent;font-size:14px;font-weight:900;transition:.2s}
+.ip-addon.on .ip-check{background:var(--ipa);border-color:var(--ipa);color:var(--ipon)}
+.ip-foot{padding:13px 18px 30px;background:linear-gradient(transparent,var(--ipbg) 26%)}
+.ip-total{display:flex;justify-content:space-between;font-weight:800;font-size:16.5px;margin-bottom:11px}
+.ip-total span:first-child{color:var(--ipmut);font-weight:600;font-size:14px}
+.ip-cta{width:100%;border:0;border-radius:18px;padding:17px;background:var(--ipa);color:var(--ipon);font:inherit;font-size:16px;font-weight:800;cursor:pointer;transition:.22s;box-shadow:0 14px 28px -8px var(--ipa)}
+.ip-cta:active{transform:scale(.97)}
+.ip-cta:disabled{opacity:.42;box-shadow:none;cursor:not-allowed}
+.ip-cta.ghost{background:#fff;color:var(--ipink);box-shadow:0 6px 18px rgba(0,0,0,.08);margin-top:10px}
+.ip-sum{background:#fff;border-radius:20px;padding:6px 16px;margin:14px 0}
+.ip-sum div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px dashed rgba(0,0,0,.13);font-size:14px}
+.ip-sum div:last-child{border:0}.ip-sum span{color:var(--ipmut)}.ip-sum b{text-align:end}
+.ip-success{text-align:center;padding-top:16px}
+.ip-tick{width:92px;height:92px;margin:8px auto 18px}
+.ip-tick circle{fill:none;stroke:var(--ipa);stroke-width:5;stroke-dasharray:290;stroke-dashoffset:290}
+.ip-tick path{fill:none;stroke:var(--ipa);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80}
+.ip-sheet.on .ip-tick circle{animation:ipdraw .7s ease forwards}
+.ip-sheet.on .ip-tick path{animation:ipdraw .45s .55s ease forwards}
+@keyframes ipdraw{to{stroke-dashoffset:0}}
+.ip-ref{display:inline-block;background:var(--ipink);color:#fff;font-weight:800;letter-spacing:.1em;padding:9px 16px;border-radius:999px;margin:12px 0 4px;font-size:14px}
+.ip-bookcard{background:#fff;border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 6px 20px rgba(0,0,0,.055)}
+.ip-bookcard .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ip-bookcard b{font-size:16px}.ip-bookcard small{color:var(--ipmut);display:block;margin-top:3px;line-height:1.5}
+.ip-statuspill{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--ipa);color:var(--ipon);padding:5px 10px;border-radius:999px}
+.ip-cancel{margin-top:12px;border:1.5px solid rgba(0,0,0,.14);background:none;border-radius:12px;padding:9px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:#c62f3b;transition:.2s}
+.ip-cancel:active{transform:scale(.94)}
+.ip-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}
+.ip-stats div{background:#fff;border-radius:18px;padding:14px 6px;text-align:center}
+.ip-stats b{font-size:18px;display:block}.ip-stats span{font-size:11.5px;color:var(--ipmut);font-weight:600}
+.ip-switch{width:50px;height:29px;flex:0 0 auto;border-radius:999px;background:#d8d8de;position:relative;transition:.3s;border:0;cursor:pointer;padding:0}
+.ip-switch:after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:23px;height:23px;border-radius:50%;background:#fff;box-shadow:0 2px 7px rgba(0,0,0,.25);transition:.3s}
+.ip-switch.on{background:var(--ipa)}.ip-switch.on:after{transform:translateX(21px)}
+[dir=rtl] .ip-switch.on:after{transform:translateX(-21px)}
+.ip-toast{position:absolute;left:50%;bottom:104px;transform:translate(-50%,16px);z-index:50;background:var(--ipink);color:#fff;font-size:13.5px;font-weight:700;padding:12px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.35s cubic-bezier(.2,.7,.2,1);max-width:86%;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.ip-toast.show{opacity:1;transform:translate(-50%,0)}
+.ip-caption{text-align:center;font-size:12.5px;margin-top:16px;opacity:.72;font-weight:600}
+@media(max-width:420px){.ip{border-radius:48px;padding:9px}.ip-screen{border-radius:40px}.ip-h{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.ip-view,.ip-sheet,.ip-tabind{transition:none}}
+
 </style></head><body>
 <header class="top"><a class="logo" href="#"><span class="mark">✚</span><span data-en="Nozha Clinic" data-ar="عيادة النزهة">Nozha Clinic</span></a>
 <nav class="nav"><a href="#treatments" data-en="Treatments" data-ar="العلاجات">Treatments</a><a href="#how" data-en="How it works" data-ar="كيف يعمل">How it works</a><a href="#book" data-en="Book" data-ar="احجز">Book</a></nav>
@@ -72,7 +204,7 @@ footer{background:var(--ink);color:#fff;padding:54px clamp(16px,5vw,60px);displa
 <section class="book" id="book">
  <div class="reveal"><p class="eyebrow" data-en="Appointment booking" data-ar="حجز المواعيد">Appointment booking</p>
  <h2><span data-en="Request your" data-ar="اطلب">Request your</span> <span class="teal" data-en="appointment" data-ar="موعدك">appointment</span></h2>
- <p class="lead" style="margin:16px 0 26px" data-en="Pick a treatment above and a time below — the phone preview updates with you. This demo confirms on-screen only; nothing is sent." data-ar="اختر علاجًا بالأعلى ووقتًا بالأسفل — وستتحدث معاينة الهاتف معك. هذا النموذج يؤكد على الشاشة فقط ولا يُرسل شيئًا.">Pick a treatment above and a time below — the phone preview updates with you. This demo confirms on-screen only; nothing is sent.</p>
+ <p class="lead" style="margin:16px 0 26px" data-en="Pick a treatment above and a time below to use this form — or try the working app in the phone: browse doctors and treatments, choose a day and time, and confirm to get a reference. This demo confirms on-screen only; nothing is sent." data-ar="اختر علاجًا بالأعلى ووقتًا بالأسفل لاستخدام هذا النموذج — أو جرّب التطبيق العامل في الهاتف: تصفح الأطباء والعلاجات واختر اليوم والوقت وأكّد لتحصل على رقم مرجع. هذا النموذج يؤكد على الشاشة فقط ولا يُرسل شيئًا.">Pick a treatment above and a time below to use this form — or try the working app in the phone: browse doctors and treatments, choose a day and time, and confirm to get a reference. This demo confirms on-screen only; nothing is sent.</p>
  <form class="form" id="form"><div class="grid">
   <label><span data-en="Your name" data-ar="الاسم">Your name</span><input required name="name" autocomplete="name" placeholder="e.g. Mariam"></label>
   <label><span data-en="Phone / WhatsApp" data-ar="الهاتف / واتساب">Phone / WhatsApp</span><input required name="phone" type="tel" autocomplete="tel" placeholder="+20 …"></label>
@@ -85,18 +217,24 @@ footer{background:var(--ink);color:#fff;padding:54px clamp(16px,5vw,60px);displa
  <div class="form confirm" id="confirm" role="status"><div class="tick">✓</div><h2 style="font-size:36px" data-en="Request received*" data-ar="تم استلام الطلب*">Request received*</h2><p id="summary" style="line-height:1.7;margin:16px 0"></p><p class="sample" id="ref"></p><br><br><button class="btn" id="again" data-en="Book another" data-ar="احجز موعدًا آخر">Book another</button><p style="font-size:12px;margin-top:14px;color:#6b878d" data-en="*Demo confirmation — sample data, nothing was sent." data-ar="*تأكيد تجريبي — بيانات نموذجية، لم يُرسل شيء.">*Demo confirmation — sample data, nothing was sent.</p></div>
  </div>
 
- <div class="phone reveal" aria-label="Phone mockup of the appointment app"><div class="screen">
-  <div class="ph"><small style="letter-spacing:.16em;font-weight:800;color:var(--teal)" data-en="NOZHA CLINIC · DEMO APP" data-ar="عيادة النزهة · تطبيق تجريبي">NOZHA CLINIC · DEMO APP</small>
-  <h3 data-en="Your appointment" data-ar="موعدك">Your appointment</h3></div>
-  <div class="pb"><div class="appt">
-   <div class="row"><span data-en="Treatment" data-ar="العلاج">Treatment</span><b id="appTreat">—</b></div>
-   <div class="row"><span data-en="When" data-ar="الموعد">When</span><b id="appWhen">—</b></div>
-   <div class="row"><span data-en="Sample price" data-ar="السعر التجريبي">Sample price</span><b id="appPrice">—</b></div>
-   <div class="row"><span data-en="Location" data-ar="الموقع">Location</span><b data-en="Nozha, Cairo" data-ar="النزهة، القاهرة">Nozha, Cairo</b></div>
-  </div>
-  <button class="btn lime app-btn" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})" data-en="Confirm in app" data-ar="أكّد في التطبيق">Confirm in app</button>
-  <p style="font-size:12px;text-align:center;margin-top:12px;color:#6b878d" data-en="Interactive mockup · sample data" data-ar="نموذج تفاعلي · بيانات تجريبية">Interactive mockup · sample data</p></div>
- </div></div>
+ <div class="ip-wrap reveal" data-theme="clinic" style="--ipa:#008f86;--ipa2:#d9f26d;--ipon:#ffffff;--ipbg:#f2fbf9;--ipink:#07272b;--ipmut:#5b767b" role="region" aria-label="Nozha Clinic appointment app demo in an iPhone frame">
+<span class="ip-side mute"></span><span class="ip-side vup"></span><span class="ip-side vdn"></span><span class="ip-side pwr"></span>
+<div class="ip"><div class="ip-screen" id="ipScreen">
+<div class="ip-status"><span id="ipClock">9:41</span><span class="ip-island"></span><span class="ip-sicons" aria-hidden="true"><svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 4a10 10 0 0 1 13 0M4 6.8a6.4 6.4 0 0 1 8 0"/><circle cx="8" cy="10" r="1.3" fill="currentColor" stroke="none"/></svg><svg width="27" height="12" viewBox="0 0 27 12"><rect x=".7" y=".7" width="21" height="10.6" rx="3.2" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.2" y="2.2" width="15.5" height="7.6" rx="1.8" fill="currentColor"/><path d="M24.5 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" opacity=".5"/></svg></span></div>
+<div class="ip-views">
+<section class="ip-view on" data-view="home" id="ipHome"></section>
+<section class="ip-view" data-view="explore" id="ipExplore"></section>
+<section class="ip-view" data-view="bookings" id="ipBookings"></section>
+<section class="ip-view" data-view="profile" id="ipProfile"></section>
+<section class="ip-view ip-sheet" data-view="detail" id="ipDetail"></section>
+<section class="ip-view ip-sheet" data-view="success" id="ipSuccess"></section>
+</div>
+<nav class="ip-tabbar" id="ipTabbar" aria-label="App navigation"><span class="ip-tabind" id="ipTabInd"></span></nav>
+<div class="ip-toast" id="ipToast" role="status"></div>
+<div class="ip-homebar"></div>
+</div></div>
+<p class="ip-caption">Working demo app · tap through it — Home, Doctors, Appointments, Profile · EN / عربي · Sample EGP prices</p>
+</div>
 </section>
 </main>
 <footer><div><div class="big" data-en="Nozha Clinic" data-ar="عيادة النزهة">Nozha Clinic</div><p data-en="Dental · Cairo, Egypt · Demo concept website" data-ar="أسنان · القاهرة، مصر · موقع تجريبي">Dental · Cairo, Egypt · Demo concept website</p></div>
@@ -127,7 +265,7 @@ function render(){
  document.querySelectorAll('.time').forEach(b=>b.onclick=()=>{sel.time=b.dataset.t;render()});
  const s=T[sel.id],d=$('fDate').value;
  const when=(d?new Date(d+'T12:00').toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{weekday:'short',day:'numeric',month:'short'}):(lang==='ar'?'اليوم':'Today'))+' · '+sel.time;
- $('appTreat').textContent=s[lang];$('appWhen').textContent=when;$('appPrice').textContent=(lang==='ar'?'يبدأ من ':'from ')+fmt(s.price);
+ sel.when=when;
  $('chipSlot').textContent=when;
 }
 function setLang(l){lang=l;document.documentElement.lang=l==='ar'?'ar':'en';document.documentElement.dir=l==='ar'?'rtl':'ltr';
@@ -138,12 +276,276 @@ $('fTreat').onchange=e=>{sel.id=e.target.value;render()};$('fDate').onchange=ren
 $('fDate').value=new Date().toISOString().slice(0,10);$('fDate').min=$('fDate').value;render();
 $('form').onsubmit=e=>{e.preventDefault();const name=new FormData(e.target).get('name'),s=T[sel.id];
  $('summary').innerHTML=lang==='ar'
-  ?`<b>${name}</b>، تم استلام طلبك التجريبي لعلاج <b>${s.ar}</b> في <b>${$('appWhen').textContent}</b>.<br>السعر التجريبي: يبدأ من ${fmt(s.price)}`
-  :`<b>${name}</b>, your sample <b>${s.en}</b> request for <b>${$('appWhen').textContent}</b> has been received.<br>Sample price: from ${fmt(s.price)}`;
+  ?`<b>${name}</b>، تم استلام طلبك التجريبي لعلاج <b>${s.ar}</b> في <b>${sel.when}</b>.<br>السعر التجريبي: يبدأ من ${fmt(s.price)}`
+  :`<b>${name}</b>, your sample <b>${s.en}</b> request for <b>${sel.when}</b> has been received.<br>Sample price: from ${fmt(s.price)}`;
  $('ref').textContent=(lang==='ar'?'مرجع تجريبي · ':'Demo ref · ')+'NZ-'+Math.random().toString(36).slice(2,7).toUpperCase();
  $('form').style.display='none';$('confirm').classList.add('show');$('confirm').scrollIntoView({behavior:'smooth',block:'center'})};
 $('again').onclick=()=>{$('confirm').classList.remove('show');$('form').style.display='block';$('form').reset();$('fDate').value=new Date().toISOString().slice(0,10);render()};
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 addEventListener('scroll',()=>{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)$('heroImg').style.transform=`translateY(${Math.min(scrollY*.07,55)}px)`},{passive:true});
+</script>
+<script>
+window.IPCFG={
+ fallback:"https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=900&auto=format&fit=crop", avatar:"M",
+ user:{en:"Mariam (demo)",ar:"مريم (تجريبي)"}, refPrefix:"NZ",
+ curPre:{en:"EGP ",ar:""}, curPost:{en:"",ar:"جنيه"},
+ tabs:[["home",{en:"Home",ar:"الرئيسية"}],["explore",{en:"Doctors",ar:"الأطباء"}],
+       ["bookings",{en:"Appointments",ar:"مواعيدي"}],["profile",{en:"Profile",ar:"حسابي"}]],
+ cats:[{id:"all",label:{en:"All",ar:"الكل"}},{id:"implants",label:{en:"Implants",ar:"زراعة"}},
+       {id:"smile",label:{en:"Smile",ar:"ابتسامة"}},{id:"whitening",label:{en:"Whitening",ar:"تبييض"}},
+       {id:"checkup",label:{en:"Check-up",ar:"فحص"}}],
+ times:["12:00 PM","2:00 PM","4:00 PM","6:00 PM","8:00 PM","9:00 PM"],
+ items:[
+  {id:"implants",cat:"implants",name:{en:"Dental Implants",ar:"زراعة الأسنان"},
+   meta:{en:"Planned over visits · assessment first",ar:"تُخطَّط على زيارات · تقييم أولًا"},
+   per:{en:"from",ar:"يبدأ من"},price:18000,
+   desc:{en:"A structured implant journey, starting with assessment and a clear written plan.",
+         ar:"رحلة زراعة منظمة تبدأ بالتقييم وخطة مكتوبة واضحة."},
+   img:"https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=900&auto=format&fit=crop"},
+  {id:"smile",cat:"smile",name:{en:"Smile Makeover",ar:"تجميل الابتسامة"},
+   meta:{en:"Design + fitting visits",ar:"زيارات تصميم وتركيب"},
+   per:{en:"from",ar:"يبدأ من"},price:25000,
+   desc:{en:"Veneers and cosmetic planning shaped around your face, discussed step by step.",
+         ar:"قشرة تجميلية وتخطيط جمالي يناسب ملامحك، يُناقش خطوة بخطوة."},
+   img:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=900&auto=format&fit=crop"},
+  {id:"whitening",cat:"whitening",name:{en:"Teeth Whitening",ar:"تبييض الأسنان"},
+   meta:{en:"Single session (sample)",ar:"جلسة واحدة (تجريبي)"},
+   per:{en:"from",ar:"يبدأ من"},price:3500,
+   desc:{en:"In-clinic whitening with a shade discussion before you begin.",
+         ar:"تبييض داخل العيادة مع مناقشة درجة اللون قبل البدء."},
+   img:"https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?q=80&w=900&auto=format&fit=crop"},
+  {id:"checkup",cat:"checkup",name:{en:"Check-up & Cleaning",ar:"فحص وتنظيف"},
+   meta:{en:"Exam, polish & advice",ar:"فحص وتلميع وإرشادات"},
+   per:{en:"from",ar:"يبدأ من"},price:900,
+   desc:{en:"A full examination and professional clean, with honest next-step advice.",
+         ar:"فحص شامل وتنظيف احترافي مع نصائح واضحة للخطوات التالية."},
+   img:"https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=900&auto=format&fit=crop"}],
+ people:[
+  {name:{en:"Sample Dentist 1",ar:"طبيب تجريبي ١"},role:{en:"Implant focus (sample)",ar:"تركيز على الزراعة (تجريبي)"},
+   img:"https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=900&auto=format&fit=crop"},
+  {name:{en:"Sample Dentist 2",ar:"طبيبة تجريبية ٢"},role:{en:"Cosmetic focus (sample)",ar:"تركيز على التجميل (تجريبي)"},
+   img:"https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=900&auto=format&fit=crop"},
+  {name:{en:"Sample Dentist 3",ar:"طبيب تجريبي ٣"},role:{en:"General dentistry (sample)",ar:"طب أسنان عام (تجريبي)"},
+   img:"https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=900&auto=format&fit=crop"}],
+ addons:[
+  {name:{en:"Digital X-ray (sample)",ar:"أشعة رقمية (تجريبي)"},meta:{en:"If the dentist advises it",ar:"إذا نصح الطبيب بذلك"},price:400},
+  {name:{en:"Polish finish",ar:"تلميع نهائي"},meta:{en:"After your treatment",ar:"بعد العلاج"},price:350}],
+ seed:{title:{en:"Check-up & Cleaning",ar:"فحص وتنظيف"},person:{en:"Sample Dentist 3",ar:"طبيب تجريبي ٣"},
+       when:{en:"Sample · Sat · 4:00 PM",ar:"تجريبي · السبت · ٤:٠٠ م"},total:900,ref:"NZ-DEMO1",sample:true},
+ stats:[["2",{en:"Visits",ar:"زيارات"}],["1",{en:"Plan",ar:"خطة"}],["EN/عربي",{en:"Languages",ar:"لغات"}]],
+ menu:[[{en:"Treatment plan",ar:"خطة العلاج"},{en:"Confirmed after in-person assessment",ar:"تُؤكَّد بعد التقييم الشخصي"}],
+       [{en:"Clinic location",ar:"موقع العيادة"},{en:"Nozha, Cairo · address to be confirmed",ar:"النزهة، القاهرة · يُؤكَّد العنوان لاحقًا"}],
+       [{en:"Opening hours",ar:"ساعات العمل"},{en:"Sample: Sat–Thu, 12pm–10pm",ar:"تجريبي: السبت–الخميس، ١٢–١٠ مساءً"}]],
+ str:{
+  en:{greet:"Hello,",headline:"A calmer way to care for your smile.",subline:"Implants, smile makeover and whitening in Nozha, Cairo.",
+   demo:"Demo app · sample data",search:"Search treatments or doctors…",featured:"Featured treatment",popular:"Treatments",
+   tapBook:"Tap to book",noResults:"Nothing matches — try “implants” or “whitening”.",
+   exploreTitle:"Doctors & treatments",exploreSub:"Sample dentist profiles — real names and credentials are confirmed by the clinic before launch.",
+   peopleTitle:"Dentists (sample)",allTitle:"All treatments",
+   bookingsTitle:"My appointments",bookingsSub:"Your upcoming visits to Nozha Clinic.",
+   noBookings:"No appointments yet — your confirmed visits will appear here.",bookNew:"Book an appointment",
+   profileTitle:"Profile",member:"Demo patient · Cairo",notif:"Appointment reminders",notifSub:"A reminder before your visit",
+   demoNote:"Demo app — sample data, no real appointment is made.",
+   bookTitle:"Book appointment",choosePerson:"Choose your dentist",chooseDay:"Pick a day",chooseTime:"Pick a time",
+   sampleSlots:"Sample slots",extras:"Optional extras",total:"Total",sample:"sample",
+   confirm:"Confirm appointment",pickTimeFirst:"Select a time first",today:"Today",
+   successTitle:"Request received!",successSub:"The clinic would confirm this slot with you. Keep your reference:",
+   ref:"Ref",what:"Treatment",withWho:"With",when:"When",viewBookings:"View my appointments",done:"Done",
+   confirmed:"Confirmed",cancel:"Cancel appointment",cancelled:"Appointment cancelled (demo)",
+   bellToast:"No new notifications (demo)",menuToast:"Demo profile — sample data",
+   notifOn:"Reminders on (demo)",notifOff:"Reminders off (demo)"},
+  ar:{greet:"مرحبًا،",headline:"طريقة أهدأ للعناية بابتسامتك.",subline:"زراعة الأسنان وتجميل الابتسامة والتبييض في النزهة، القاهرة.",
+   demo:"تطبيق تجريبي · بيانات نموذجية",search:"ابحث عن علاج أو طبيب…",featured:"علاج مميز",popular:"العلاجات",
+   tapBook:"اضغط للحجز",noResults:"لا توجد نتائج — جرّب «زراعة» أو «تبييض».",
+   exploreTitle:"الأطباء والعلاجات",exploreSub:"ملفات أطباء تجريبية — تُؤكَّد الأسماء والمؤهلات الحقيقية من العيادة قبل الإطلاق.",
+   peopleTitle:"الأطباء (تجريبي)",allTitle:"كل العلاجات",
+   bookingsTitle:"مواعيدي",bookingsSub:"زياراتك القادمة إلى عيادة النزهة.",
+   noBookings:"لا مواعيد بعد — ستظهر زياراتك المؤكدة هنا.",bookNew:"احجز موعدًا",
+   profileTitle:"حسابي",member:"مريض تجريبي · القاهرة",notif:"تذكير بالمواعيد",notifSub:"تذكير قبل زيارتك",
+   demoNote:"تطبيق تجريبي — بيانات نموذجية، لا يتم حجز موعد حقيقي.",
+   bookTitle:"حجز موعد",choosePerson:"اختر طبيبك",chooseDay:"اختر اليوم",chooseTime:"اختر الوقت",
+   sampleSlots:"مواعيد تجريبية",extras:"إضافات اختيارية",total:"الإجمالي",sample:"تجريبي",
+   confirm:"تأكيد الموعد",pickTimeFirst:"اختر الوقت أولًا",today:"اليوم",
+   successTitle:"تم استلام الطلب!",successSub:"ستؤكد العيادة هذا الموعد معك. احتفظ برقم المرجع:",
+   ref:"مرجع",what:"العلاج",withWho:"مع",when:"الموعد",viewBookings:"عرض مواعيدي",done:"تم",
+   confirmed:"مؤكد",cancel:"إلغاء الموعد",cancelled:"أُلغي الموعد (تجريبي)",
+   bellToast:"لا إشعارات جديدة (تجريبي)",menuToast:"ملف تجريبي — بيانات نموذجية",
+   notifOn:"التذكير مفعّل (تجريبي)",notifOff:"التذكير متوقف (تجريبي)"}}};
+
+/* ===== iPhone app demo engine ===== */
+(function(){
+const C=window.IPCFG; if(!C) return;
+const $=id=>document.getElementById(id);
+const screen=$('ipScreen'); if(!screen) return;
+let lang=(document.documentElement.lang==='ar'&&C.str.ar)?'ar':'en';
+const tx=v=>(v&&typeof v==='object')?(v[lang]||v.en||''):v;
+const S=()=>C.str[lang]||C.str.en;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money=n=>tx(C.curPre)+Number(n).toLocaleString(lang==='ar'?'ar-EG':'en-US')+(C.curPost?' '+tx(C.curPost):'');
+const st={tab:'home',cat:'all',q:'',item:null,person:0,day:0,time:null,addons:new Set(),bookings:C.seed?[Object.assign({},C.seed)]:[],notif:true,lastRef:null};
+const ICONS={
+ home:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/></svg>',
+ explore:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg>',
+ bookings:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+ profile:'<svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.6-3.4 4.3-5 7.5-5s5.9 1.6 7.5 5"/></svg>',
+ bell:'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>',
+ search:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg>',
+ back:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5-7 7 7 7"/></svg>',
+ chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:.35;flex:0 0 auto"><path d="m9.5 5 7 7-7 7"/></svg>'};
+function clock(){const d=new Date();let h=d.getHours()%12;if(h===0)h=12;$('ipClock').textContent=h+':'+String(d.getMinutes()).padStart(2,'0')}
+clock();setInterval(clock,20000);
+let toastT;function toast(m){const t=$('ipToast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2400)}
+function dates(){return [...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d})}
+function fmtDay(d){return d.toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{weekday:'short',day:'numeric',month:'short'})}
+function imgTag(src,alt,cls){return `<img ${cls?`class="${cls}"`:''} src="${src}" alt="${esc(alt)}" loading="lazy" onerror="this.onerror=null;this.src='${C.fallback}'">`}
+function filtered(){const q=st.q.trim().toLowerCase();return C.items.filter(it=>(st.cat==='all'||it.cat===st.cat)&&(!q||(tx(it.name)+' '+tx(it.meta)+' '+tx(it.desc)).toLowerCase().includes(q)))}
+function cardHTML(it){return `<button class="ip-card" data-act="open" data-id="${it.id}">${imgTag(it.img,tx(it.name))}<span class="tx"><b>${esc(tx(it.name))}</b><small>${esc(tx(it.meta))}</small><span class="ip-price">${money(it.price)} <span>${esc(tx(it.per||''))}</span></span></span><span class="ip-plus">+</span></button>`}
+function cardsHTML(){const list=filtered();return list.length?list.map(cardHTML).join(''):`<div class="ip-empty">${esc(S().noResults)}</div>`}
+function catsHTML(){return C.cats.map(c=>`<button class="ip-chip ${st.cat===c.id?'on':''}" data-act="cat" data-id="${c.id}">${esc(tx(c.label))}</button>`).join('')}
+function renderHome(){
+ const f=C.items[0];
+ $('ipHome').innerHTML=`
+ <div class="ip-top"><span class="ip-ava">${esc(C.avatar)}</span><div class="ip-greet"><small>${esc(S().greet)}</small><b>${esc(tx(C.user))}</b></div>
+ <button class="ip-bell" data-act="bell" aria-label="Notifications">${ICONS.bell}<i></i></button></div>
+ <h3 class="ip-h">${esc(S().headline)}</h3><p class="ip-sub">${esc(S().subline)}</p>
+ <span class="ip-demo">${esc(S().demo)}</span>
+ <label class="ip-search">${ICONS.search}<input id="ipSearch" type="search" placeholder="${esc(S().search)}" value="${esc(st.q)}" aria-label="${esc(S().search)}"></label>
+ <div class="ip-cats" id="ipCats">${catsHTML()}</div>
+ <button class="ip-feat" data-act="open" data-id="${f.id}">${imgTag(f.img,tx(f.name))}<span class="pill">${esc(S().featured)}</span>
+ <span class="ov"><b>${esc(tx(f.name))}</b><span>${esc(tx(f.meta))} · ${money(f.price)} ${esc(tx(f.per||''))}</span></span></button>
+ <div class="ip-sec"><b>${esc(S().popular)}</b><span>${esc(S().tapBook)}</span></div>
+ <div id="ipCards">${cardsHTML()}</div>`;
+ const inp=$('ipSearch');
+ inp.addEventListener('input',()=>{st.q=inp.value;$('ipCards').innerHTML=cardsHTML()});
+}
+function renderExplore(){
+ $('ipExplore').innerHTML=`<h3 class="ip-h" style="margin-top:6px">${esc(S().exploreTitle)}</h3><p class="ip-sub">${esc(S().exploreSub)}</p>
+ <span class="ip-demo">${esc(S().demo)}</span>
+ ${C.people&&C.people.length?`<div class="ip-sec"><b>${esc(S().peopleTitle)}</b></div>`+C.people.map((p,i)=>`<button class="ip-row" data-act="person" data-i="${i}">${imgTag(p.img,tx(p.name),'ip-ava')}<span class="tx"><b>${esc(tx(p.name))}</b><small>${esc(tx(p.role))}</small></span>${ICONS.chev}</button>`).join(''):''}
+ <div class="ip-sec"><b>${esc(S().allTitle)}</b><span>${C.items.length}</span></div>
+ ${C.items.map(cardHTML).join('')}`;
+}
+function bookingHTML(b,i){return `<div class="ip-bookcard"><div class="hd"><div><b>${esc(tx(b.title))}</b><small>${esc(tx(b.when))}${b.person?'<br>'+esc(tx(b.person)):''}<br>${esc(S().ref)} ${esc(b.ref)} · ${money(b.total)}${b.sample?' · '+esc(S().sample):''}</small></div><span class="ip-statuspill">${esc(S().confirmed)}</span></div>
+ <button class="ip-cancel" data-act="cancel" data-i="${i}">${esc(S().cancel)}</button></div>`}
+function renderBookings(){
+ $('ipBookings').innerHTML=`<h3 class="ip-h" style="margin-top:6px">${esc(S().bookingsTitle)}</h3><p class="ip-sub">${esc(S().bookingsSub)}</p>
+ <span class="ip-demo">${esc(S().demo)}</span><div style="height:16px"></div>
+ ${st.bookings.length?st.bookings.map(bookingHTML).join(''):`<div class="ip-empty">${esc(S().noBookings)}</div>`}
+ <button class="ip-cta" data-act="tab" data-id="home" style="margin-top:14px">${esc(S().bookNew)}</button>`;
+}
+function renderProfile(){
+ $('ipProfile').innerHTML=`<h3 class="ip-h" style="margin-top:6px">${esc(S().profileTitle)}</h3>
+ <div class="ip-top" style="margin-top:16px"><span class="ip-ava" style="width:58px;height:58px;font-size:21px">${esc(C.avatar)}</span>
+ <div class="ip-greet"><b style="font-size:19px">${esc(tx(C.user))}</b><small>${esc(S().member)}</small></div></div>
+ <div class="ip-stats">${C.stats.map(s=>`<div><b>${esc(tx(s[0]))}</b><span>${esc(tx(s[1]))}</span></div>`).join('')}</div>
+ ${C.menu.map(m=>`<button class="ip-row" data-act="menu"><span class="tx"><b>${esc(tx(m[0]))}</b><small>${esc(tx(m[1]))}</small></span>${ICONS.chev}</button>`).join('')}
+ <div class="ip-row" style="cursor:default"><span class="tx"><b>${esc(S().notif)}</b><small>${esc(S().notifSub)}</small></span>
+ <button class="ip-switch ${st.notif?'on':''}" data-act="notif" aria-label="${esc(S().notif)}" aria-pressed="${st.notif}"></button></div>
+ <p class="ip-sub" style="text-align:center;margin-top:16px">${esc(S().demoNote)}</p>`;
+}
+function taken(ti){const ii=C.items.indexOf(st.item);return (ti*2+st.day*3+ii)%4===1}
+function total(){return st.item.price+[...st.addons].reduce((a,i)=>a+C.addons[i].price,0)}
+function renderDetail(){
+ const it=st.item;if(!it)return;
+ const ds=dates();
+ const prevEl=$('ipDetail').querySelector('.ip-sheet-scroll');
+ const prevScroll=prevEl?prevEl.scrollTop:0;
+ $('ipDetail').innerHTML=`
+ <div class="ip-sheet-head"><button class="ip-back" data-act="back" aria-label="Back">${ICONS.back}</button>
+ <div><b style="font-size:18px">${esc(S().bookTitle)}</b><div class="ip-sub" style="font-size:12.5px">${esc(S().demo)}</div></div></div>
+ <div class="ip-sheet-scroll">
+ ${imgTag(it.img,tx(it.name),'ip-heroimg')}
+ <h3 class="ip-h" style="font-size:25px;margin-top:16px">${esc(tx(it.name))}</h3>
+ <p class="ip-sub">${esc(tx(it.desc))}</p>
+ <p style="margin-top:9px"><span class="ip-price" style="font-size:17px">${money(it.price)}</span> <span class="ip-sub">${esc(tx(it.per||''))} · ${esc(tx(it.meta))}</span></p>
+ ${C.people&&C.people.length?`<div class="ip-sec"><b>${esc(S().choosePerson)}</b></div>
+ <div class="ip-people">${C.people.map((p,i)=>`<button class="ip-person ${st.person===i?'on':''}" data-act="pickPerson" data-i="${i}">${imgTag(p.img,tx(p.name))}<b>${esc(tx(p.name))}</b><small>${esc(tx(p.role))}</small></button>`).join('')}</div>`:''}
+ <div class="ip-sec"><b>${esc(S().chooseDay)}</b></div>
+ <div class="ip-days">${ds.map((d,i)=>`<button class="ip-day ${st.day===i?'on':''}" data-act="day" data-i="${i}"><small>${i===0?esc(S().today):d.toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{weekday:'short'})}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString(lang==='ar'?'ar-EG':'en-GB',{month:'short'})}</small></button>`).join('')}</div>
+ <div class="ip-sec"><b>${esc(S().chooseTime)}</b><span>${esc(S().sampleSlots)}</span></div>
+ <div class="ip-times">${C.times.map((t,i)=>`<button class="ip-time ${st.time===t?'on':''}" data-act="time" data-t="${t}" ${taken(i)?'disabled':''}>${t}</button>`).join('')}</div>
+ ${C.addons&&C.addons.length?`<div class="ip-sec"><b>${esc(S().extras)}</b></div>`+C.addons.map((a,i)=>`<button class="ip-addon ${st.addons.has(i)?'on':''}" data-act="addon" data-i="${i}"><span class="ip-check">✓</span><span style="flex:1"><b>${esc(tx(a.name))}</b><br><small class="ip-sub">${esc(tx(a.meta||''))}</small></span><b>${money(a.price)}</b></button>`).join(''):''}
+ <div style="height:6px"></div></div>
+ <div class="ip-foot"><div class="ip-total"><span>${esc(S().total)} (${esc(S().sample)})</span><span>${money(total())}</span></div>
+ <button class="ip-cta" data-act="confirm" ${st.time?'':'disabled'}>${st.time?esc(S().confirm)+' · '+fmtDay(ds[st.day])+' · '+st.time:esc(S().pickTimeFirst)}</button></div>
+ <div class="ip-homebar"></div>`;
+ const sc=$('ipDetail').querySelector('.ip-sheet-scroll');if(sc)sc.scrollTop=prevScroll;
+}
+function renderSuccess(b){
+ $('ipSuccess').innerHTML=`
+ <div class="ip-sheet-scroll ip-success" style="padding-top:64px">
+ <svg class="ip-tick" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><path d="M32 51l13 13 24-27"/></svg>
+ <h3 class="ip-h" style="margin-top:0">${esc(S().successTitle)}</h3>
+ <p class="ip-sub">${esc(S().successSub)}</p>
+ <span class="ip-ref">${esc(S().ref)} ${esc(b.ref)}</span>
+ <div class="ip-sum" style="text-align:start">
+ <div><span>${esc(S().what)}</span><b>${esc(tx(b.title))}</b></div>
+ ${b.person?`<div><span>${esc(S().withWho)}</span><b>${esc(tx(b.person))}</b></div>`:''}
+ <div><span>${esc(S().when)}</span><b>${esc(tx(b.when))}</b></div>
+ <div><span>${esc(S().total)}</span><b>${money(b.total)} (${esc(S().sample)})</b></div></div>
+ <button class="ip-cta" data-act="gotoBookings">${esc(S().viewBookings)}</button>
+ <button class="ip-cta ghost" data-act="done">${esc(S().done)}</button>
+ <p class="ip-sub" style="margin-top:14px">${esc(S().demoNote)}</p></div>
+ <div class="ip-homebar"></div>`;
+}
+function show(view){
+ document.querySelectorAll('.ip-view').forEach(v=>v.classList.toggle('on',v.dataset.view===view));
+ if(['home','explore','bookings','profile'].includes(view)){st.tab=view;syncTabs()}
+ const el=document.querySelector(`.ip-view[data-view="${view}"]`);
+ if(el&&view!=='detail')el.scrollTop=0;
+}
+function syncTabs(){
+ document.querySelectorAll('.ip-tab').forEach(b=>b.classList.toggle('on',b.dataset.id===st.tab));
+ const btn=document.querySelector(`.ip-tab[data-id="${st.tab}"]`),ind=$('ipTabInd');
+ if(btn&&ind){ind.style.width=btn.offsetWidth+'px';ind.style.transform=`translateX(${btn.offsetLeft}px)`}
+}
+function renderTabs(){
+ $('ipTabbar').innerHTML='<span class="ip-tabind" id="ipTabInd"></span>'+C.tabs.map(t=>
+ `<button class="ip-tab ${st.tab===t[0]?'on':''}" data-act="tab" data-id="${t[0]}">${ICONS[t[0]]}<span>${esc(tx(t[1]))}</span></button>`).join('');
+ requestAnimationFrame(syncTabs);
+}
+function openItem(id,personIdx){
+ st.item=C.items.find(i=>i.id===id)||C.items[0];
+ if(typeof personIdx==='number')st.person=personIdx;
+ st.day=0;st.time=null;st.addons=new Set();
+ renderDetail();show('detail');
+ const sc=$('ipDetail').querySelector('.ip-sheet-scroll');if(sc)sc.scrollTop=0;
+}
+function confirmBooking(){
+ const ds=dates(),person=(C.people&&C.people.length)?tx(C.people[st.person].name):null;
+ const b={title:tx(st.item.name),person,when:fmtDay(ds[st.day])+' · '+st.time,
+  total:total(),ref:C.refPrefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase()};
+ st.bookings.unshift(b);st.lastRef=b.ref;renderBookings();renderSuccess(b);show('success');
+}
+screen.addEventListener('click',e=>{
+ const el=e.target.closest('[data-act]');if(!el)return;
+ const act=el.dataset.act;
+ if(act==='tab')show(el.dataset.id);
+ else if(act==='open')openItem(el.dataset.id);
+ else if(act==='person')openItem(C.items[0].id,+el.dataset.i);
+ else if(act==='cat'){st.cat=el.dataset.id;$('ipCats').innerHTML=catsHTML();$('ipCards').innerHTML=cardsHTML()}
+ else if(act==='bell')toast(S().bellToast);
+ else if(act==='back')show(st.tab);
+ else if(act==='pickPerson'){st.person=+el.dataset.i;renderDetail()}
+ else if(act==='day'){st.day=+el.dataset.i;st.time=null;renderDetail()}
+ else if(act==='time'){st.time=el.dataset.t;renderDetail()}
+ else if(act==='addon'){const i=+el.dataset.i;st.addons.has(i)?st.addons.delete(i):st.addons.add(i);renderDetail()}
+ else if(act==='confirm'){if(st.time)confirmBooking()}
+ else if(act==='gotoBookings'){show('bookings')}
+ else if(act==='done'){show('home')}
+ else if(act==='cancel'){st.bookings.splice(+el.dataset.i,1);renderBookings();toast(S().cancelled)}
+ else if(act==='notif'){st.notif=!st.notif;el.classList.toggle('on',st.notif);el.setAttribute('aria-pressed',st.notif);toast(st.notif?S().notifOn:S().notifOff)}
+ else if(act==='menu')toast(S().menuToast);
+});
+function renderAll(){renderTabs();renderHome();renderExplore();renderBookings();renderProfile();
+ if(st.item)renderDetail();syncTabs()}
+screen.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+renderAll();
+addEventListener('resize',syncTabs);
+setTimeout(syncTabs,350);
+['btnEN','btnAR'].forEach(id=>{const b=$(id);if(b)b.addEventListener('click',()=>{
+ lang=(document.documentElement.lang==='ar'&&C.str.ar)?'ar':'en';
+ screen.setAttribute('dir',lang==='ar'?'rtl':'ltr');renderAll()})});
+})();
 </script></body></html>
