@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wooden Spoon Café Hamilton — Demo Concept</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,600&family=Nunito+Sans:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:'Nunito Sans',sans-serif;background:#f6f1e3;color:#33402a;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.demo{background:#4c6b3c;color:#eef6e2;text-align:center;padding:9px;font-size:13px;font-weight:800}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:sticky;top:0;background:rgba(246,241,227,.93);backdrop-filter:blur(12px);z-index:50}
+.logo{font-family:Fraunces,serif;font-weight:800;font-size:28px}.logo span{color:#7a9a52}
+.links{display:flex;gap:26px;font-weight:800;font-size:14px}
+.btn{display:inline-block;background:#4c6b3c;color:#fff;padding:14px 27px;border-radius:999px;font-weight:900;border:0;cursor:pointer;transition:.3s;box-shadow:0 12px 26px rgba(76,107,60,.32)}
+.btn:hover{transform:translateY(-3px);background:#3d5730}.ghost{background:#fff;color:#33402a;border:2px solid #cdd8b8;box-shadow:none}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:4vw;padding:5vw;align-items:center;min-height:88vh;
+background:radial-gradient(circle at 88% 12%,#dce9c4 0 16%,transparent 17%),radial-gradient(circle at 4% 92%,#eadfc4 0 13%,transparent 14%)}
+.eyebrow{letter-spacing:.24em;text-transform:uppercase;color:#7a9a52;font-weight:900;font-size:12px}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,7.4vw,100px);line-height:.95;margin:18px 0}h1 em{color:#7a9a52}
+.lede{font-size:19px;line-height:1.7;color:#5a6a4c;max-width:560px}.cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.gfbadge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:2px dashed #7a9a52;color:#4c6b3c;padding:10px 18px;border-radius:999px;font-weight:900;margin-top:22px}
+.heroimg{position:relative}.heroimg img.main{width:100%;height:610px;object-fit:cover;border-radius:44% 56% 52% 48%/38% 42% 58% 62%;box-shadow:0 35px 70px rgba(60,80,40,.28)}
+.sticker{position:absolute;left:-14px;bottom:56px;background:#fff;padding:17px 22px;border-radius:22px;box-shadow:0 20px 45px rgba(0,0,0,.16);transform:rotate(-3deg)}
+.sticker b{font-family:Fraunces,serif;font-size:26px;color:#4c6b3c}
+section{padding:90px 5vw}h2{font-family:Fraunces,serif;font-size:clamp(38px,5vw,62px);line-height:1.02;margin:14px 0 18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.card{background:#fff;border-radius:30px;overflow:hidden;transition:.35s;box-shadow:0 12px 30px rgba(80,100,50,.1)}
+.card:hover{transform:translateY(-10px) rotate(.6deg)}.card img{width:100%;height:230px;object-fit:cover}.card div{padding:24px}
+.card p{color:#6a7a5a;line-height:1.6;margin:8px 0}.price{color:#4c6b3c;font-weight:900;font-size:20px}
+.tag{display:inline-block;background:#eef6e2;color:#4c6b3c;font-size:11px;font-weight:900;letter-spacing:.08em;padding:5px 11px;border-radius:999px;text-transform:uppercase}
+.why{background:#33402a;color:#f0f4e4;border-radius:46px;margin:0 3vw;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
+.why img{width:100%;height:500px;object-fit:cover;border-radius:32px}.why p{line-height:1.85;color:#cfdcbb;font-size:17px}
+.checks{display:grid;gap:12px;margin-top:24px}.checks span{background:rgba(255,255,255,.08);padding:14px 18px;border-radius:16px;font-weight:700}
+.appwrap{display:grid;grid-template-columns:1fr auto;gap:5vw;align-items:center;background:linear-gradient(140deg,#e7efD2,#f6f1e3)}
+.steps{display:grid;gap:14px;margin-top:26px}.step{background:#fff;padding:18px 22px;border-radius:20px;display:flex;gap:16px;align-items:center;transition:.3s}
+.step:hover{transform:translateX(8px)}.step i{width:42px;height:42px;border-radius:50%;background:#7a9a52;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:900;flex:none}
+.phone{width:min(370px,92vw);height:740px;background:#141414;border-radius:52px;padding:12px;position:relative;box-shadow:0 45px 90px rgba(40,60,25,.4),inset 0 0 0 3px #444;flex:none}
+.phone:before{content:"";position:absolute;right:-4px;top:190px;width:4px;height:92px;background:#333;border-radius:4px}
+.phone:after{content:"";position:absolute;left:-4px;top:160px;width:4px;height:130px;background:#333;border-radius:4px;box-shadow:0 70px 0 #333}
+.screen{background:#faf6ea;height:100%;border-radius:42px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:112px;height:28px;background:#000;border-radius:999px;z-index:5}
+.status{display:flex;justify-content:space-between;padding:13px 24px 4px;font-size:13px;font-weight:800}
+.appbody{flex:1;overflow-y:auto;padding:16px 18px 12px;scrollbar-width:none}.appbody::-webkit-scrollbar{display:none}
+.appscreen{display:none;animation:fade .35s}.appscreen.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.appbody h3{font-family:Fraunces,serif;font-size:30px;line-height:1.05;margin:8px 0}
+.appbody img.heroapp{width:100%;height:175px;object-fit:cover;border-radius:22px}
+.item{display:flex;gap:13px;align-items:center;background:#fff;padding:13px;border-radius:20px;margin:11px 0;transition:.25s}
+.item:hover{transform:scale(1.02)}.item img{width:58px;height:58px;border-radius:15px;object-fit:cover}
+.add{margin-left:auto;width:38px;height:38px;border-radius:50%;border:0;background:#4c6b3c;color:#fff;font-size:21px;cursor:pointer;transition:.2s;flex:none}
+.add:active{transform:scale(.85)}.qty{font-weight:900;color:#4c6b3c;min-width:18px;text-align:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.chip{border:2px solid #dfe6cc;background:#fff;padding:9px 13px;border-radius:999px;font-weight:800;cursor:pointer;transition:.2s;font:inherit}
+.chip.sel{background:#4c6b3c;color:#fff;border-color:#4c6b3c;transform:scale(1.05)}
+.cartbar{background:#33402a;color:#fff;border-radius:20px;padding:16px 18px;margin-top:14px;display:flex;justify-content:space-between;align-items:center}
+.tabbar{display:flex;justify-content:space-around;padding:12px 8px 6px;background:#fff;border-top:1px solid #e6ecd4}
+.tab{background:none;border:0;font:inherit;font-size:11px;font-weight:900;color:#93a37e;cursor:pointer;padding:6px 10px;border-radius:12px}
+.tab.on{color:#4c6b3c;background:#eef6e2}.homebar{width:130px;height:5px;background:#141414;border-radius:99px;margin:5px auto 8px}
+.wide{width:100%;text-align:center;margin-top:14px}.success{text-align:center;padding:28px 6px}
+.tick{width:82px;height:82px;border-radius:50%;background:#7a9a52;color:#fff;font-size:42px;display:grid;place-items:center;margin:18px auto;animation:pop .5s}
+@keyframes pop{from{transform:scale(.4)}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:4vw}.visitcard{background:#fff;border-radius:30px;padding:34px;line-height:1.95}
+footer{background:#33402a;color:#cfdcbb;padding:54px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.reveal{opacity:0;transform:translateY(36px);transition:.8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none}.hero,.why,.appwrap,.visit{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.heroimg img.main{height:430px}.phone{margin:auto;height:700px}section{padding:60px 6vw}}
+</style></head><body>
+<div class="demo">Demo concept — sample menu, prices &amp; pre-order flow. Not the café’s live website.</div>
+<nav><a class="logo">Wooden Spoon<span> 🥄</span></a><div class="links"><a href="#menu">Menu</a><a href="#why">100% gluten-free</a><a href="#app">Pre-order</a><a href="#visit">Visit</a></div><a class="btn" href="#app">Pre-order pickup</a></nav>
+
+<header class="hero"><div class="reveal in"><p class="eyebrow">Hamilton · 100% gluten-free café</p>
+<h1>Every bite,<br><em>safely</em> delicious.</h1>
+<p class="lede">A café where coeliacs never have to ask “is this safe?” — because everything is. This demo adds pre-order pickup: order on your phone, stroll in, and your food is waiting with your name on it.</p>
+<div class="cta"><a class="btn" href="#app">Try pre-order app</a><a class="btn ghost" href="#menu">See sample menu</a></div>
+<div class="gfbadge">🌾✕ 100% gluten-free kitchen</div>
+<p style="margin-top:16px;color:#7d8c6c;font-weight:700">Demo concept — sample menu/prices in NZD</p></div>
+<div class="heroimg reveal in"><img class="main" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=80&auto=format&fit=crop" alt="Fresh healthy café food">
+<div class="sticker"><b>Order ahead</b><br><span>Skip the queue,<br>keep the calm (demo)</span></div></div></header>
+
+<section id="menu"><p class="eyebrow reveal">Sample menu · NZD · All gluten-free</p><h2 class="reveal">Baked, bowled &amp;<br>brewed — safely.</h2>
+<div class="grid3">
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80&auto=format&fit=crop" alt="Nourish bowl"><div><span class="tag">GF · DF option</span><h3 style="margin-top:10px">Nourish bowl</h3><p>Roast vegetables, greens, seeds and tahini-herb dressing.</p><span class="price">NZ$19.50</span></div></article>
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?w=900&q=80&auto=format&fit=crop" alt="Breakfast"><div><span class="tag">GF · All day</span><h3 style="margin-top:10px">Spoon breakfast</h3><p>Eggs, avocado and house GF toast that actually tastes like toast.</p><span class="price">NZ$22</span></div></article>
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900&q=80&auto=format&fit=crop" alt="Fresh cabinet food"><div><span class="tag">GF · Cabinet</span><h3 style="margin-top:10px">Cabinet bakes</h3><p>Slices, muffins and cakes from a dedicated GF kitchen.</p><span class="price">from NZ$6.50</span></div></article>
+</div><p style="margin-top:18px;color:#7d8c6c">Demo concept — sample menu/prices only.</p></section>
+
+<section class="why" id="why"><img class="reveal" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1100&q=80&auto=format&fit=crop" alt="Café plate">
+<div class="reveal"><p class="eyebrow">Why it matters</p><h2>No “may contain”.<br>No second-guessing.</h2>
+<p>For coeliac diners, a 100% gluten-free kitchen is freedom — order anything on the menu. Pre-ordering makes it even easier: your regular order, saved, ready at the counter when you arrive.</p>
+<div class="checks"><span>✓ Dedicated gluten-free kitchen</span><span>✓ Whole menu safe to choose from</span><span>✓ Demo: pre-order &amp; pickup times</span></div></div></section>
+
+<section class="appwrap" id="app"><div class="reveal"><p class="eyebrow">Try the app demo</p><h2>Tap, order,<br>pick up smiling.</h2>
+<p class="lede">Add items in the phone, choose a pickup time, and confirm. Watch the cart total update like the real thing.</p>
+<div class="steps"><div class="step"><i>1</i><div><b>Add your favourites</b><br>Everything gluten-free, no filtering needed</div></div>
+<div class="step"><i>2</i><div><b>Choose pickup time</b><br>In 15, 30 or 45 minutes</div></div>
+<div class="step"><i>3</i><div><b>Grab &amp; go</b><br>Reference code at the counter</div></div></div></div>
+
+<div class="phone reveal" aria-label="Wooden Spoon pre-order app demo"><div class="screen"><div class="island"></div>
+<div class="status"><span>9:41</span><span>5G ▰▰▰▱ 🔋</span></div>
+<div class="appbody">
+<div class="appscreen on" data-screen="home"><p class="eyebrow">Wooden Spoon · Hamilton</p><h3>Kia ora!<br>What’s safe today?<br><span style="color:#7a9a52">Everything.</span></h3>
+<img class="heroapp" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=80&auto=format&fit=crop" alt="Fresh food">
+<div class="item" onclick="go('order')"><div><b>Pre-order pickup</b><br><small>Ready in ~15 min (demo)</small></div><b style="margin-left:auto">→</b></div>
+<div class="item"><div><b>100% gluten-free</b><br><small>Whole menu, every day</small></div><span style="margin-left:auto">🌾✕</span></div></div>
+
+<div class="appscreen" data-screen="order"><p class="eyebrow">Pre-order · Sample NZD</p><h3>Build your order</h3>
+<div id="items"></div>
+<p style="font-weight:900;margin-top:16px">Pickup time</p>
+<div class="chips" data-group="time"><button class="chip sel">In 15 min</button><button class="chip">In 30 min</button><button class="chip">In 45 min</button><button class="chip">12:30 pm</button></div>
+<div class="cartbar"><span id="cartCount">0 items</span><b id="cartTotal">NZ$0.00</b></div>
+<button class="btn wide" onclick="confirmOrder()">Confirm pickup order</button>
+<p style="font-size:12px;color:#93a37e;margin-top:10px;text-align:center">Demo only — no real order is placed.</p></div>
+
+<div class="appscreen" data-screen="done"><div class="success"><div class="tick">✓</div><h3>Order received!</h3>
+<p id="summary" style="line-height:1.75;color:#6a7a5a"></p>
+<p style="margin-top:14px">Pickup code<br><b id="ref" style="font-size:24px;color:#4c6b3c"></b></p>
+<button class="btn wide" onclick="go('home')">Back to home</button></div></div>
+</div>
+<div class="tabbar"><button class="tab on" data-tab="home" onclick="go('home')">⌂<br>Home</button><button class="tab" data-tab="order" onclick="go('order')">🥄<br>Order</button></div>
+<div class="homebar"></div></div></div></section>
+
+<section class="visit" id="visit"><div class="reveal"><p class="eyebrow">Visit</p><h2>Hamilton’s safe<br>happy place.</h2><p class="lede">Sample hours for this demo — the live site would carry the café’s real address, hours and phone.</p></div>
+<div class="visitcard reveal"><b>Sample hours</b><br>Mon–Fri · 7:30 am – 3:00 pm<br>Sat · 8:00 am – 2:30 pm<br><br><b>Good to know</b><br>100% gluten-free kitchen. This demo shows pre-order pickup on top.<br><br><a class="btn" href="#app">Try the pre-order demo</a></div></section>
+
+<footer><div class="logo">Wooden Spoon<span> 🥄</span></div>
+<p>Demo concept by Muhammad Ammar Amjad — sample data.<br>Photos: Unsplash. No real orders are taken here.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function go(name){document.querySelectorAll('.appscreen').forEach(s=>s.classList.toggle('on',s.dataset.screen===name));
+document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.tab===name));
+document.querySelector('.appbody').scrollTop=0}
+const MENU=[{name:'Nourish bowl',note:'GF · tahini-herb',price:19.5,img:'photo-1546069901-ba9599a7e63c'},
+{name:'Spoon breakfast',note:'GF toast · eggs · avo',price:22,img:'photo-1493770348161-369560ae357d'},
+{name:'Cabinet slice',note:'GF · baked today',price:6.5,img:'photo-1490645935967-10de6ba17061'},
+{name:'Flat white',note:'Oat milk available',price:5.5,img:'photo-1495474472287-4d71bcdd2085'}];
+const cart=MENU.map(()=>0);
+const wrap=document.getElementById('items');
+MENU.forEach((m,i)=>{const d=document.createElement('div');d.className='item';
+d.innerHTML=`<img src="https://images.unsplash.com/${m.img}?w=200&q=80&auto=format&fit=crop" alt="">
+<div><b>${m.name}</b><br><small>${m.note}</small><br><b style="color:#4c6b3c">NZ$${m.price.toFixed(2)}</b></div>
+<span class="qty" id="qty${i}"></span><button class="add" onclick="add(${i})" aria-label="Add ${m.name}">+</button>`;wrap.appendChild(d)});
+function add(i){cart[i]++;render()}
+function render(){let n=0,t=0;cart.forEach((q,i)=>{n+=q;t+=q*MENU[i].price;
+document.getElementById('qty'+i).textContent=q?'×'+q:''});
+document.getElementById('cartCount').textContent=n+(n===1?' item':' items');
+document.getElementById('cartTotal').textContent='NZ$'+t.toFixed(2)}
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{if(!e.target.classList.contains('chip'))return;
+g.querySelectorAll('.chip').forEach(c=>c.classList.remove('sel'));e.target.classList.add('sel')}));
+function confirmOrder(){const lines=cart.map((q,i)=>q?`${q} × ${MENU[i].name}`:'').filter(Boolean);
+const time=document.querySelector('[data-group="time"] .sel').textContent;
+const total=document.getElementById('cartTotal').textContent;
+document.getElementById('summary').innerHTML=(lines.length?lines.join('<br>'):'1 × Nourish bowl (demo default)')+
+`<br><br>Pickup: <b>${time}</b> · Total <b>${total}</b><br>Show your code at the counter.`;
+document.getElementById('ref').textContent='SPOON-'+Math.random().toString(36).slice(2,7).toUpperCase();go('done')}
+render();
+</script></body></html>

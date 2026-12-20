@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OMA Artisan Bakery & Café — Demo Concept</title><meta name="description" content="Demo concept website for OMA Artisan Bakery & Café. Sample data only.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Karla:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#f7f0e6;--ink:#3a2a1e;--acc:#9a5b2e;--soft:#efe3d0;--display:'Fraunces',serif;--body:'Karla',sans-serif;--radius:24px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+section{padding:84px 0}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--acc)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;font-weight:600}
+h2{font-size:clamp(32px,5vw,52px);margin:12px 0 18px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;transition:.3s;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.07);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card .pad{padding:22px}.card img{height:200px;width:100%;object-fit:cover}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+.menurow{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow small{display:block;opacity:.65}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 86%,transparent);border-bottom:1px solid rgba(0,0,0,.07)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+nav .links{display:flex;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}
+@media(max-width:640px){nav .links{display:none}section{padding:56px 0}}
+.book{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.1)}
+.choices{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 22px}
+.choice{border:1.5px solid #ddd;background:#fff;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:600;transition:.25s}
+.choice:hover{border-color:var(--acc)}.choice.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+label{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+input,select{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:12px;margin:7px 0 18px;font-size:15px;font-family:inherit}
+.success{display:none;text-align:center;padding:30px 10px}.success .tick{font-size:54px}
+footer{background:var(--ink);color:#fff;padding:52px 0;text-align:center}
+.demo-note{background:#fff8e1;border:1px solid #f0d98c;color:#6b5a12;padding:10px 16px;border-radius:12px;font-size:13px;margin:18px 0}
+
+.phone-wrap{display:flex;justify-content:center;padding:10px 0}
+.phone{width:min(340px,88vw);background:#111;border-radius:52px;padding:11px;box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 0 0 2px #333;position:relative}
+.phone:before{content:"";position:absolute;right:-3px;top:170px;width:3px;height:88px;background:#333;border-radius:3px}
+.phone:after{content:"";position:absolute;left:-3px;top:150px;width:3px;height:56px;background:#333;border-radius:3px;box-shadow:0 70px 0 #333}
+.screen{background:#fff;border-radius:42px;overflow:hidden;height:640px;display:flex;flex-direction:column;position:relative;color:#1c1c1c;font-family:-apple-system,'Segoe UI',sans-serif}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;background:#000;border-radius:20px;z-index:5}
+.statusbar{display:flex;justify-content:space-between;padding:12px 26px 4px;font-size:12px;font-weight:600}
+.appbody{flex:1;overflow-y:auto;padding:14px 18px 90px;scrollbar-width:none}
+.appbody::-webkit-scrollbar{display:none}
+.tabbar{position:absolute;bottom:0;left:0;right:0;background:rgba(255,255,255,.96);border-top:1px solid #eee;display:flex;justify-content:space-around;padding:10px 6px 22px;z-index:4}
+.tabbar button{background:none;border:0;font-size:11px;cursor:pointer;color:#888;display:flex;flex-direction:column;align-items:center;gap:2px}
+.tabbar button.on{color:#111;font-weight:700}
+.homebar{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:4px;background:#111;z-index:6}
+.appscreen{display:none;animation:fade .35s ease}.appscreen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.acard{border:1px solid #eee;border-radius:18px;padding:14px;margin:10px 0;cursor:pointer;transition:.25s;background:#fff}
+.acard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.acard.sel{border-color:#111;box-shadow:0 0 0 1px #111}
+.slot{display:inline-block;border:1px solid #ddd;border-radius:999px;padding:7px 13px;margin:4px 3px;cursor:pointer;font-size:13px;background:#fff}
+.slot.sel{background:#111;color:#fff;border-color:#111}
+.abtn{width:100%;padding:15px;border:0;border-radius:16px;background:#111;color:#fff;font-weight:700;cursor:pointer;margin-top:14px;transition:.25s}
+.abtn:hover{opacity:.85;transform:translateY(-1px)}
+.qty{display:inline-flex;gap:10px;align-items:center}.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #ddd;background:#fff;cursor:pointer}
+</style></head><body><nav><div class="wrap"><strong style="font-family:var(--display);font-size:22px">OMA</strong><div class="links"><a href="#story">Story</a><a href="#menu">Today's Bake</a><a href="#app">Pre-order App</a><a href="#visit">Visit</a></div></div></nav>
+<header style="padding:72px 0 0"><div class="wrap" style="text-align:center">
+<p class="eyebrow reveal in">Muscat, Oman · Artisan bakery &amp; café</p>
+<h1 class="reveal in" style="font-size:clamp(54px,10vw,110px);letter-spacing:.04em;margin:12px 0">OMA</h1>
+<p class="reveal in" style="font-family:var(--display);font-style:italic;font-size:clamp(19px,3vw,26px);opacity:.75">Baked at dawn. Gone by noon. Reserved by you.</p>
+<p class="reveal in" style="margin:30px 0"><a class="btn" href="#app">Pre-order for pickup</a></p></div>
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400&q=80&auto=format&fit=crop" alt="OMA artisan bread" style="width:100%;height:min(58vh,520px);object-fit:cover"></header>
+<section id="story"><div class="wrap grid g2" style="align-items:center">
+<div class="reveal"><p class="eyebrow">Founder-led</p><h2>Small batches, serious craft.</h2>
+<p>OMA is a founder-led artisan bakery in Muscat: slow-fermented doughs, laminated pastry, and a daily drop announced on Instagram that regularly sells out. The craft is old; the queue doesn't have to be.</p>
+<p style="margin-top:14px">This demo pairs the bakery's calm, warm identity with a pre-order pickup app — regulars reserve the drop before it disappears, and the counter stays unhurried.</p>
+<div class="demo-note">Demo concept — sample menu/prices in OMR.</div></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=1400&q=80&auto=format&fit=crop" alt="Fresh loaves" style="border-radius:24px;height:430px;width:100%;object-fit:cover">
+</div></section>
+<section id="menu" style="background:#fff"><div class="wrap grid g2" style="align-items:start">
+<div><p class="eyebrow reveal">Sample menu</p><h2 class="reveal">Today's bake</h2><div class="menurow reveal"><div>Sourdough Loaf<small>48-hour ferment, stone-baked</small></div><span class="price">OMR 3.50</span></div><div class="menurow reveal"><div>Butter Croissant<small>Laminated over three days</small></div><span class="price">OMR 1.80</span></div><div class="menurow reveal"><div>Cardamom Bun<small>Swedish-style, pearl sugar</small></div><span class="price">OMR 2.20</span></div><div class="menurow reveal"><div>Date & Walnut Loaf<small>Omani dates, toasted walnuts</small></div><span class="price">OMR 4.00</span></div><div class="menurow reveal"><div>Pistachio Danish<small>Pistachio cream, flaked pastry</small></div><span class="price">OMR 2.60</span></div><div class="menurow reveal"><div>Flat White<small>Single-origin espresso</small></div><span class="price">OMR 2.00</span></div>
+<p style="opacity:.6;margin-top:12px">Demo concept — sample menu and prices.</p></div>
+<img class="reveal" src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=1400&q=80&auto=format&fit=crop" alt="Coffee and pastry" style="border-radius:24px;height:460px;width:100%;object-fit:cover">
+</div></section>
+<section id="app" style="background:var(--soft)"><div class="wrap grid g2" style="align-items:center">
+<div class="reveal"><p class="eyebrow">Pre-order pickup</p><h2>Never miss the drop.</h2>
+<p>Instagram announces it; the app reserves it. Customers choose from today's bake, pick a pickup time and pay ahead — no sold-out disappointment, no DM orders lost in the thread.</p>
+<ul style="margin:20px 0 0 18px"><li>Live daily-drop menu with quantities</li><li>Pickup slots that match the bake</li><li>Confirmation with order reference</li></ul>
+<p style="margin-top:18px"><strong>Try it:</strong> add bakes in the Drop tab, then confirm in Pickup.</p></div>
+<div class="reveal"><div class="phone-wrap"><div class="phone"><div class="screen"><div class="island"></div>
+<div class="statusbar"><span>9:41</span><span>5G ▂▄▆ 🔋</span></div>
+<div class="appbody"><div class="appscreen on" data-scr="0"><p style="font-size:12px;letter-spacing:.22em;color:#9a5b2e;font-weight:700">OMA · MUSCAT</p>
+<h3 style="font-family:Georgia,serif;font-size:27px;margin:8px 0">Today's bake,<br>reserved for you.</h3>
+<img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80&auto=format&fit=crop" style="border-radius:18px;height:165px;width:100%;object-fit:cover" alt="Croissants">
+<div class="acard" onclick="goTab(1)"><strong>Pre-order for pickup →</strong><br><small>Daily drops sell out — reserve before you arrive.</small></div>
+<div class="acard"><strong>From the founder</strong><br><small>Small batches, baked at dawn. Demo concept — sample data.</small></div></div><div class="appscreen" data-scr="1"><h3 style="font-family:Georgia,serif;font-size:24px">Today's drop</h3><p style="color:#8a7a68;font-size:13px">Demo concept — sample menu/prices in OMR.</p><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Sourdough Loaf</strong><br><small style="color:#8a7a68">48-hour ferment, stone-baked</small><div class="price" style="color:#9a5b2e">OMR 3.50</div></div>
+<span class="qty"><button onclick="chg5('Sourdough Loaf',-1)">−</button><strong id="q5-0">0</strong><button onclick="chg5('Sourdough Loaf',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Butter Croissant</strong><br><small style="color:#8a7a68">Laminated over three days</small><div class="price" style="color:#9a5b2e">OMR 1.80</div></div>
+<span class="qty"><button onclick="chg5('Butter Croissant',-1)">−</button><strong id="q5-1">0</strong><button onclick="chg5('Butter Croissant',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Cardamom Bun</strong><br><small style="color:#8a7a68">Swedish-style, pearl sugar</small><div class="price" style="color:#9a5b2e">OMR 2.20</div></div>
+<span class="qty"><button onclick="chg5('Cardamom Bun',-1)">−</button><strong id="q5-2">0</strong><button onclick="chg5('Cardamom Bun',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Date & Walnut Loaf</strong><br><small style="color:#8a7a68">Omani dates, toasted walnuts</small><div class="price" style="color:#9a5b2e">OMR 4.00</div></div>
+<span class="qty"><button onclick="chg5('Date & Walnut Loaf',-1)">−</button><strong id="q5-3">0</strong><button onclick="chg5('Date & Walnut Loaf',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Pistachio Danish</strong><br><small style="color:#8a7a68">Pistachio cream, flaked pastry</small><div class="price" style="color:#9a5b2e">OMR 2.60</div></div>
+<span class="qty"><button onclick="chg5('Pistachio Danish',-1)">−</button><strong id="q5-4">0</strong><button onclick="chg5('Pistachio Danish',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Flat White</strong><br><small style="color:#8a7a68">Single-origin espresso</small><div class="price" style="color:#9a5b2e">OMR 2.00</div></div>
+<span class="qty"><button onclick="chg5('Flat White',-1)">−</button><strong id="q5-5">0</strong><button onclick="chg5('Flat White',1)">+</button></span></div></div>
+<button class="abtn" style="background:#9a5b2e" onclick="goTab(2)">Review pre-order · <span id="omaTotal">OMR 0.00</span></button></div><div class="appscreen" data-scr="2"><h3 style="font-family:Georgia,serif;font-size:24px">Pickup</h3>
+<div id="omaLines" style="margin:14px 0;color:#555">Nothing reserved yet — choose from Today's drop.</div>
+<p style="font-weight:700">Pickup time</p>
+<div><span class="slot">8:00 AM</span><span class="slot sel">9:30 AM</span><span class="slot">11:00 AM</span><span class="slot">1:00 PM</span></div>
+<p style="font-weight:700;margin-top:14px">Your name</p><input id="omaName" placeholder="Full name" style="margin:6px 0">
+<button class="abtn" style="background:#9a5b2e" onclick="checkout5()">Confirm pre-order</button>
+<div id="omaDone" style="display:none;text-align:center;padding:20px 0"><div style="font-size:44px">🥐</div><strong>Reserved for pickup.</strong><p id="omaRef" style="color:#666"></p><p style="font-size:12px;color:#999">Demo concept — sample pre-order, nothing was reserved.</p></div></div><div class="appscreen" data-scr="3"><h3 style="font-family:Georgia,serif;font-size:24px">Visit</h3>
+<div class="acard"><strong>Muscat, Oman</strong><br><small>Demo address placeholder.</small></div>
+<div class="acard"><strong>Hours</strong><br><small>Daily · 7am–3pm, or until sold out</small></div>
+<div class="acard"><strong>Daily drops</strong><br><small>Announced on Instagram — reserved first in the app.</small></div></div></div><div class="tabbar"><button class="on" data-tab="0"><span style="font-size:18px">⌂</span>Home</button><button class="" data-tab="1"><span style="font-size:18px">🥐</span>Drop</button><button class="" data-tab="2"><span style="font-size:18px">◷</span>Pickup</button><button class="" data-tab="3"><span style="font-size:18px">◎</span>Visit</button></div><div class="homebar"></div></div></div></div></div>
+</div></section>
+<section id="visit"><div class="wrap grid g3">
+<div class="reveal"><h3>Visit</h3><p>Muscat, Oman<br>(demo address placeholder)</p></div>
+<div class="reveal"><h3>Hours</h3><p>Daily · 7am–3pm<br>or until sold out</p></div>
+<div class="reveal"><h3>Daily drops</h3><p>Follow the drop on Instagram — reserve first in the app.</p></div>
+</div></section>
+<footer><div class="wrap"><p style="font-family:var(--display);font-size:26px">OMA Artisan Bakery & Café</p>
+<p style="opacity:.75;margin-top:10px">Demo concept by Muhammad Ammar Amjad — sample data. Prices, menus and availability shown are illustrative only.</p></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+let sel={};
+document.querySelectorAll('.choices').forEach(g=>{g.querySelectorAll('.choice').forEach(c=>c.onclick=()=>{g.querySelectorAll('.choice').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel[g.dataset.k]=c.textContent.trim()})});
+function confirmBooking(prefix){const name=document.getElementById('bk-name').value.trim()||'Guest';const date=document.getElementById('bk-date').value;if(!sel.what||!sel.time||!date){alert('Please choose an option, a date and a time slot.');return}
+const ref=prefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+document.getElementById('bk-form').style.display='none';const s=document.getElementById('bk-success');s.style.display='block';
+s.innerHTML='<div class="tick">✓</div><h3>Request received, '+name+'!</h3><p>'+sel.what+' · '+date+' · '+sel.time+'</p><p><strong>Reference: '+ref+'</strong></p><p style="opacity:.65">Demo concept — this is a sample flow, no real reservation was made.</p>'}
+
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('[data-scr]').forEach(s=>s.classList.toggle('on',s.dataset.scr==b.dataset.tab));document.querySelector('.appbody').scrollTop=0});
+function goTab(i){document.querySelector('[data-tab="'+i+'"]').click()}
+document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{s.parentElement.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel')});
+
+const P5={'Sourdough Loaf':3.5,'Butter Croissant':1.8,'Cardamom Bun':2.2,'Date & Walnut Loaf':4.0,'Pistachio Danish':2.6,'Flat White':2.0},I5={'Sourdough Loaf':0,'Butter Croissant':1,'Cardamom Bun':2,'Date & Walnut Loaf':3,'Pistachio Danish':4,'Flat White':5};let cart5={};
+function chg5(n,d){cart5[n]=Math.max(0,(cart5[n]||0)+d);document.getElementById('q5-'+I5[n]).textContent=cart5[n];render5()}
+function total5(){return Object.entries(cart5).reduce((s,[n,q])=>s+P5[n]*q,0)}
+function render5(){document.getElementById('omaTotal').textContent='OMR '+total5().toFixed(2);
+const lines=Object.entries(cart5).filter(([,q])=>q>0).map(([n,q])=>q+' × '+n+' — OMR '+(P5[n]*q).toFixed(2));
+document.getElementById('omaLines').innerHTML=lines.length?lines.join('<br>')+'<br><strong>Total: OMR '+total5().toFixed(2)+'</strong>':'Nothing reserved yet — choose from Today\'s drop.'}
+function checkout5(){if(!total5()){alert('Choose at least one bake first.');goTab(1);return}
+const n=document.getElementById('omaName').value.trim()||'Guest';const d=document.getElementById('omaDone');d.style.display='block';
+document.getElementById('omaRef').textContent='Thanks '+n+' · OMR '+total5().toFixed(2)+' · Ref OMA-'+Math.random().toString(36).slice(2,7).toUpperCase();d.scrollIntoView({behavior:'smooth'})}
+</script></body></html>

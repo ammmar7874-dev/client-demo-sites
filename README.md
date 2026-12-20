@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (22)
+## Live demos (71)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -30,6 +30,55 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 | Squashness | Mexico City, Mexico | [squashness-mexico-city.vercel.app](https://squashness-mexico-city.vercel.app) | [`squashness-mexico-city/`](squashness-mexico-city/index.html) |
 | Tuğra Cafe Hotel | Istanbul, Türkiye | [tugra-cafe-hotel-istanbul.vercel.app](https://tugra-cafe-hotel-istanbul.vercel.app) | [`tugra-cafe-hotel-istanbul/`](tugra-cafe-hotel-istanbul/index.html) |
 | Uluwatu Fitness Center | Bali, Indonesia | [uluwatu-fitness-bali.vercel.app](https://uluwatu-fitness-bali.vercel.app) | [`uluwatu-fitness-bali/`](uluwatu-fitness-bali/index.html) |
+| Little Lane Coffee Company | Galway, Ireland | [little-lane-coffee-galway.vercel.app](https://little-lane-coffee-galway.vercel.app) | [`little-lane-coffee-galway/`](little-lane-coffee-galway/index.html) |
+| JB Beauty | Cork, Ireland | [jb-beauty-cork.vercel.app](https://jb-beauty-cork.vercel.app) | [`jb-beauty-cork/`](jb-beauty-cork/index.html) |
+| Central Gym Utrecht | Utrecht, Netherlands | [central-gym-utrecht.vercel.app](https://central-gym-utrecht.vercel.app) | [`central-gym-utrecht/`](central-gym-utrecht/index.html) |
+| Floresta Cafe by Hungry Biker | Porto, Portugal | [floresta-cafe-porto.vercel.app](https://floresta-cafe-porto.vercel.app) | [`floresta-cafe-porto/`](floresta-cafe-porto/index.html) |
+| Newnails | Valencia, Spain | [newnails-valencia.vercel.app](https://newnails-valencia.vercel.app) | [`newnails-valencia/`](newnails-valencia/index.html) |
+| A Cozinha do Manel | Porto, Portugal | [a-cozinha-do-manel-porto.vercel.app](https://a-cozinha-do-manel-porto.vercel.app) | [`a-cozinha-do-manel-porto/`](a-cozinha-do-manel-porto/index.html) |
+| Sisco Café | Brisbane, Australia | [sisco-cafe-brisbane.vercel.app](https://sisco-cafe-brisbane.vercel.app) | [`sisco-cafe-brisbane/`](sisco-cafe-brisbane/index.html) |
+| Sahara Moroccan Casbah | Adelaide, Australia | [sahara-moroccan-casbah-adelaide.vercel.app](https://sahara-moroccan-casbah-adelaide.vercel.app) | [`sahara-moroccan-casbah-adelaide/`](sahara-moroccan-casbah-adelaide/index.html) |
+| El Matador Grill & Bar | Wellington, New Zealand | [el-matador-wellington.vercel.app](https://el-matador-wellington.vercel.app) | [`el-matador-wellington/`](el-matador-wellington/index.html) |
+| Wooden Spoon Café | Hamilton, New Zealand | [wooden-spoon-cafe-hamilton.vercel.app](https://wooden-spoon-cafe-hamilton.vercel.app) | [`wooden-spoon-cafe-hamilton/`](wooden-spoon-cafe-hamilton/index.html) |
+| Metal Zone CrossFit | Hamilton, New Zealand | [metal-zone-crossfit-hamilton.vercel.app](https://metal-zone-crossfit-hamilton.vercel.app) | [`metal-zone-crossfit-hamilton/`](metal-zone-crossfit-hamilton/index.html) |
+| George's Kitchen | Phoenix, Arizona, USA | [georges-kitchen-phoenix.vercel.app](https://georges-kitchen-phoenix.vercel.app) | [`georges-kitchen-phoenix/`](georges-kitchen-phoenix/index.html) |
+| Little Lion Cafe | San Diego, California, USA | [little-lion-cafe-san-diego.vercel.app](https://little-lion-cafe-san-diego.vercel.app) | [`little-lion-cafe-san-diego/`](little-lion-cafe-san-diego/index.html) |
+| The Head Spa | Portland, Oregon, USA | [the-head-spa-portland.vercel.app](https://the-head-spa-portland.vercel.app) | [`the-head-spa-portland/`](the-head-spa-portland/index.html) |
+| Niko's Bistro | Calgary, Canada | [nikos-bistro-calgary.vercel.app](https://nikos-bistro-calgary.vercel.app) | [`nikos-bistro-calgary/`](nikos-bistro-calgary/index.html) |
+| Pizza Fan | Doha, Qatar | [pizza-fan-doha.vercel.app](https://pizza-fan-doha.vercel.app) | [`pizza-fan-doha/`](pizza-fan-doha/index.html) |
+| OMA Artisan Bakery & Café | Muscat, Oman | [oma-bakery-muscat.vercel.app](https://oma-bakery-muscat.vercel.app) | [`oma-bakery-muscat/`](oma-bakery-muscat/index.html) |
+| Ostaria Hotel Apartments | Amman, Jordan | [ostaria-hotel-amman.vercel.app](https://ostaria-hotel-amman.vercel.app) | [`ostaria-hotel-amman/`](ostaria-hotel-amman/index.html) |
+| Bella's Touch Hair Salon | Cape Town, South Africa | [bellas-touch-salon-cape-town.vercel.app](https://bellas-touch-salon-cape-town.vercel.app) | [`bellas-touch-salon-cape-town/`](bellas-touch-salon-cape-town/index.html) |
+| Turkish Café | Santiago, Chile | [turkish-cafe-santiago.vercel.app](https://turkish-cafe-santiago.vercel.app) | [`turkish-cafe-santiago/`](turkish-cafe-santiago/index.html) |
+| Luxi Spa | Santiago, Chile | [luxi-spa-santiago.vercel.app](https://luxi-spa-santiago.vercel.app) | [`luxi-spa-santiago/`](luxi-spa-santiago/index.html) |
+| Hazel Café & Cakery | Colombo, Sri Lanka | [hazel-cafe-colombo.vercel.app](https://hazel-cafe-colombo.vercel.app) | [`hazel-cafe-colombo/`](hazel-cafe-colombo/index.html) |
+| Juniper Botanical Spa & Nail Artistry | Phoenix, Arizona, USA | [juniper-botanical-spa-phoenix.vercel.app](https://juniper-botanical-spa-phoenix.vercel.app) | [`juniper-botanical-spa-phoenix/`](juniper-botanical-spa-phoenix/index.html) |
+| Little Vietnam | Glasgow, Scotland | [little-vietnam-glasgow.vercel.app](https://little-vietnam-glasgow.vercel.app) | [`little-vietnam-glasgow/`](little-vietnam-glasgow/index.html) |
+| Foxy Beauty Salon | Cardiff, Wales | [foxy-beauty-cardiff.vercel.app](https://foxy-beauty-cardiff.vercel.app) | [`foxy-beauty-cardiff/`](foxy-beauty-cardiff/index.html) |
+| Brew & Brownie | York, England | [brew-and-brownie-york.vercel.app](https://brew-and-brownie-york.vercel.app) | [`brew-and-brownie-york/`](brew-and-brownie-york/index.html) |
+| Natali Beauty Studio | Edinburgh, Scotland | [natali-beauty-edinburgh.vercel.app](https://natali-beauty-edinburgh.vercel.app) | [`natali-beauty-edinburgh/`](natali-beauty-edinburgh/index.html) |
+| Café Foy | Cambridge, England | [cafe-foy-cambridge.vercel.app](https://cafe-foy-cambridge.vercel.app) | [`cafe-foy-cambridge/`](cafe-foy-cambridge/index.html) |
+| Same-Same but Different | Bath, England | [same-same-bath.vercel.app](https://same-same-bath.vercel.app) | [`same-same-bath/`](same-same-bath/index.html) |
+| Ponto Final | Almada / Lisbon, Portugal | [ponto-final-almada.vercel.app](https://ponto-final-almada.vercel.app) | [`ponto-final-almada/`](ponto-final-almada/index.html) |
+| Bep of Meo | Berlin, Germany | [bep-of-meo-berlin.vercel.app](https://bep-of-meo-berlin.vercel.app) | [`bep-of-meo-berlin/`](bep-of-meo-berlin/index.html) |
+| Tini Jane Studio | Amsterdam, Netherlands | [tini-jane-studio-amsterdam.vercel.app](https://tini-jane-studio-amsterdam.vercel.app) | [`tini-jane-studio-amsterdam/`](tini-jane-studio-amsterdam/index.html) |
+| Dirty Coco Café | Stockholm, Sweden | [dirty-coco-stockholm.vercel.app](https://dirty-coco-stockholm.vercel.app) | [`dirty-coco-stockholm/`](dirty-coco-stockholm/index.html) |
+| Skinteq Amsterdam | Amsterdam, Netherlands | [skinteq-amsterdam.vercel.app](https://skinteq-amsterdam.vercel.app) | [`skinteq-amsterdam/`](skinteq-amsterdam/index.html) |
+| Stash Café | Montréal, Canada | [stash-cafe-montreal.vercel.app](https://stash-cafe-montreal.vercel.app) | [`stash-cafe-montreal/`](stash-cafe-montreal/index.html) |
+| Blonde and Gold Salon | Seattle, USA | [blonde-and-gold-seattle.vercel.app](https://blonde-and-gold-seattle.vercel.app) | [`blonde-and-gold-seattle/`](blonde-and-gold-seattle/index.html) |
+| Before and After Fitness Club | Toronto, Canada | [before-after-fitness-toronto.vercel.app](https://before-after-fitness-toronto.vercel.app) | [`before-after-fitness-toronto/`](before-after-fitness-toronto/index.html) |
+| Marina's Bistro and Rum Bar | Chicago, USA | [marinas-bistro-chicago.vercel.app](https://marinas-bistro-chicago.vercel.app) | [`marinas-bistro-chicago/`](marinas-bistro-chicago/index.html) |
+| Capitaine Sandwich | Montréal, Canada | [capitaine-sandwich-montreal.vercel.app](https://capitaine-sandwich-montreal.vercel.app) | [`capitaine-sandwich-montreal/`](capitaine-sandwich-montreal/index.html) |
+| Nova Dental Clinic | Cairo, Egypt | [nova-dental-cairo.vercel.app](https://nova-dental-cairo.vercel.app) | [`nova-dental-cairo/`](nova-dental-cairo/index.html) |
+| Kafeneio | Johannesburg, South Africa | [kafeneio-linden-johannesburg.vercel.app](https://kafeneio-linden-johannesburg.vercel.app) | [`kafeneio-linden-johannesburg/`](kafeneio-linden-johannesburg/index.html) |
+| La Colina Hotel Cottage | Bogotá, Colombia | [la-colina-hotel-bogota.vercel.app](https://la-colina-hotel-bogota.vercel.app) | [`la-colina-hotel-bogota/`](la-colina-hotel-bogota/index.html) |
+| ExtreemSpa | Nairobi, Kenya | [extreem-spa-nairobi.vercel.app](https://extreem-spa-nairobi.vercel.app) | [`extreem-spa-nairobi/`](extreem-spa-nairobi/index.html) |
+| Cherleyans | Accra, Ghana | [cherleyans-accra.vercel.app](https://cherleyans-accra.vercel.app) | [`cherleyans-accra/`](cherleyans-accra/index.html) |
+| Egawa-An | East Perth, Australia | [egawa-an-east-perth.vercel.app](https://egawa-an-east-perth.vercel.app) | [`egawa-an-east-perth/`](egawa-an-east-perth/index.html) |
+| Kerry St Pear Tree | Perth, Australia | [kerry-st-pear-tree-perth.vercel.app](https://kerry-st-pear-tree-perth.vercel.app) | [`kerry-st-pear-tree-perth/`](kerry-st-pear-tree-perth/index.html) |
+| Chic Hairdressing | Auckland, New Zealand | [chic-hairdressing-auckland.vercel.app](https://chic-hairdressing-auckland.vercel.app) | [`chic-hairdressing-auckland/`](chic-hairdressing-auckland/index.html) |
+| Kinnaree by Vanessa Wu | Bangkok, Thailand | [kinnaree-bangkok.vercel.app](https://kinnaree-bangkok.vercel.app) | [`kinnaree-bangkok/`](kinnaree-bangkok/index.html) |
+| Preme Spa | Bangkok, Thailand | [preme-spa-bangkok.vercel.app](https://preme-spa-bangkok.vercel.app) | [`preme-spa-bangkok/`](preme-spa-bangkok/index.html) |
 
 ## What's inside each demo
 

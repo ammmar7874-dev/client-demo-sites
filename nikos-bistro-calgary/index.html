@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niko's Bistro — Demo Concept</title><meta name="description" content="Demo concept website for Niko's Bistro. Sample data only.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#faf5ec;--ink:#2b1a17;--acc:#7c2d2d;--soft:#f0e4d3;--display:'Playfair Display',serif;--body:'Source Sans 3',sans-serif;--radius:16px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+section{padding:84px 0}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--acc)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;font-weight:600}
+h2{font-size:clamp(32px,5vw,52px);margin:12px 0 18px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;transition:.3s;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.07);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card .pad{padding:22px}.card img{height:200px;width:100%;object-fit:cover}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+.menurow{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow small{display:block;opacity:.65}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 86%,transparent);border-bottom:1px solid rgba(0,0,0,.07)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+nav .links{display:flex;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}
+@media(max-width:640px){nav .links{display:none}section{padding:56px 0}}
+.book{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.1)}
+.choices{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 22px}
+.choice{border:1.5px solid #ddd;background:#fff;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:600;transition:.25s}
+.choice:hover{border-color:var(--acc)}.choice.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+label{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+input,select{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:12px;margin:7px 0 18px;font-size:15px;font-family:inherit}
+.success{display:none;text-align:center;padding:30px 10px}.success .tick{font-size:54px}
+footer{background:var(--ink);color:#fff;padding:52px 0;text-align:center}
+.demo-note{background:#fff8e1;border:1px solid #f0d98c;color:#6b5a12;padding:10px 16px;border-radius:12px;font-size:13px;margin:18px 0}
+@media(max-width:640px){#story .reveal{columns:1!important}}</style></head><body><nav><div class="wrap"><strong style="font-family:var(--display);font-size:22px">Niko's Bistro</strong><div class="links"><a href="#story">Story</a><a href="#menu">Menu</a><a href="#book">Reserve</a><a href="#visit">Visit</a></div></div></nav>
+<header style="text-align:center;padding:64px 0 0"><div class="wrap reveal in">
+<p class="eyebrow">Calgary, Alberta · Est. two decades ago</p>
+<h1 style="font-size:clamp(52px,9vw,104px);margin:14px 0 6px">Niko's Bistro</h1>
+<p style="font-family:var(--display);font-style:italic;font-size:clamp(19px,3vw,26px);opacity:.75">Twenty years of Italian cooking — a new chapter, the same table.</p>
+<div style="border-top:3px double var(--ink);border-bottom:1px solid var(--ink);margin:30px 0;padding:10px 0;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.18em;text-transform:uppercase"><span>New owners · 2026</span><span>Calgary, Canada</span><span>Reservations open</span></div>
+</div><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&q=80&auto=format&fit=crop" alt="Niko's Bistro dining room" style="width:100%;height:min(62vh,560px);object-fit:cover"></header>
+<section id="story"><div class="wrap" style="max-width:820px"><p class="eyebrow reveal">The story</p>
+<h2 class="reveal">A beloved room, handed over with care.</h2>
+<div class="reveal" style="columns:2;column-gap:36px">
+<p>For twenty years, Niko's has been where Calgary marks its occasions — first dates that became anniversaries, family Sundays that became traditions. In 2026, new owners took the keys with a simple promise: honour what regulars love, and quietly raise everything else.</p>
+<p style="margin-top:12px">The recipes stay. The room gets its glow back. And reservations — once a phone call and a hope — now take a minute online, so the table you want is the table you get.</p>
+<p style="margin-top:12px">This demo shows that next chapter: editorial, warm, and built around booking the table.</p></div>
+<div class="demo-note reveal">Demo concept — sample menu/prices in CAD.</div></div></section>
+<section id="menu" style="background:#fff"><div class="wrap grid g2" style="align-items:start">
+<div class="reveal"><p class="eyebrow">Sample menu</p><h2>Classics, kept classic.</h2>
+<div class="menurow"><div>Arancini<small>saffron risotto, fontina, sugo</small></div><span class="price">$16</span></div>
+<div class="menurow"><div>Burrata &amp; Prosciutto<small>grilled bread, basil oil</small></div><span class="price">$21</span></div>
+<div class="menurow"><div>Tagliatelle al Ragù<small>slow beef &amp; pork, parmigiano</small></div><span class="price">$29</span></div>
+<div class="menurow"><div>Osso Buco<small>gremolata, saffron risotto</small></div><span class="price">$42</span></div>
+<div class="menurow"><div>Tiramisù<small>the one regulars ask about</small></div><span class="price">$13</span></div>
+<p style="opacity:.6;margin-top:12px">Demo concept — sample menu and prices.</p></div>
+<div class="grid reveal" style="gap:18px">
+<img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1400&q=80&auto=format&fit=crop" alt="Fresh pasta" style="border-radius:16px;height:250px;width:100%;object-fit:cover">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1400&q=80&auto=format&fit=crop" alt="Pasta dish" style="border-radius:16px;height:250px;width:100%;object-fit:cover"></div>
+</div></section>
+<section id="book"><div class="wrap grid g2" style="align-items:start">
+<div class="reveal"><p class="eyebrow">Reservations</p><h2>Your table, held.</h2>
+<p>Anniversary, family Sunday, or a Tuesday that needs saving — reserve in a minute. Large parties and private dining can be requested in the same flow in the live version.</p>
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80&auto=format&fit=crop" alt="Restaurant tables" style="border-radius:16px;height:240px;width:100%;object-fit:cover;margin-top:22px"></div>
+<div class="book reveal"><h3 style="font-size:28px">Reserve a table</h3>
+<div class="demo-note">Demo concept — sample booking flow. No real reservation is made.</div>
+<div id="bk-form"><label>Party size</label><div class="choices" data-k="what"><button type="button" class="choice">2 guests</button><button type="button" class="choice">3–4 guests</button><button type="button" class="choice">5–6 guests</button><button type="button" class="choice">7+ / private dining</button></div>
+<label>Date</label><input type="date" id="bk-date">
+<label>Time</label><div class="choices" data-k="time"><button type="button" class="choice">5:00 PM</button><button type="button" class="choice">5:45 PM</button><button type="button" class="choice">6:30 PM</button><button type="button" class="choice">7:15 PM</button><button type="button" class="choice">8:00 PM</button><button type="button" class="choice">8:45 PM</button></div>
+<label>Your name</label><input id="bk-name" placeholder="Full name">
+<button class="btn" onclick="confirmBooking('NIKO')">Confirm reservation</button></div>
+<div class="success" id="bk-success"></div></div>
+</div></section>
+<section style="background:#2b1a17;color:#f5ead9"><div class="wrap"><p class="eyebrow reveal" style="color:#d8b98a">From the new owners</p>
+<h2 class="reveal">What stays, what evolves.</h2>
+<div class="grid g3">
+<div class="reveal" style="border:1px solid #ffffff2a;border-radius:16px;padding:26px"><h3 style="margin-bottom:10px">The recipes stay</h3><p style="opacity:.85">The ragù still simmers all afternoon. The tiramisù is still the one regulars ask about. Twenty years of muscle memory is not something you renovate away — it is the whole point of the room.</p></div>
+<div class="reveal" style="border:1px solid #ffffff2a;border-radius:16px;padding:26px"><h3 style="margin-bottom:10px">The room glows again</h3><p style="opacity:.85">Fresh light, repaired leather, a bar that invites a pre-dinner negroni. Small, careful changes that make a beloved room feel looked after rather than replaced.</p></div>
+<div class="reveal" style="border:1px solid #ffffff2a;border-radius:16px;padding:26px"><h3 style="margin-bottom:10px">Booking gets easy</h3><p style="opacity:.85">Online reservations with instant confirmation, a waitlist for Friday nights, and private-dining requests handled in the same flow — so the phone stops ringing during service.</p></div>
+</div>
+<div class="grid g3" style="margin-top:34px">
+<div class="reveal"><h3>Pairings</h3><p style="opacity:.85">A short, honest Italian wine list built to sit beside the menu — sample pours from $14 a glass in this demo.</p></div>
+<div class="reveal"><h3>Sunday family style</h3><p style="opacity:.85">Shared platters for the table, priced per person, booked ahead so the kitchen can plan the afternoon around you.</p></div>
+<div class="reveal"><h3>Gift cards</h3><p style="opacity:.85">For the couple who had their first date here in 2009 — and everyone who wants to send them back.</p></div>
+</div>
+<p style="opacity:.55;margin-top:26px;font-size:13px">Demo concept — sample copy and prices in CAD.</p></div></section>
+<section id="visit" style="background:var(--soft)"><div class="wrap grid g3">
+<div class="reveal"><h3>Visit</h3><p>Calgary, Alberta, Canada<br>(demo address placeholder)</p></div>
+<div class="reveal"><h3>Hours</h3><p>Tue–Sun · 5pm–10pm<br>Closed Mondays</p></div>
+<div class="reveal"><h3>Private dining</h3><p>Milestones and family gatherings — ask about the back room.</p></div>
+</div></section>
+<footer><div class="wrap"><p style="font-family:var(--display);font-size:26px">Niko's Bistro</p>
+<p style="opacity:.75;margin-top:10px">Demo concept by Muhammad Ammar Amjad — sample data. Prices, menus and availability shown are illustrative only.</p></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+let sel={};
+document.querySelectorAll('.choices').forEach(g=>{g.querySelectorAll('.choice').forEach(c=>c.onclick=()=>{g.querySelectorAll('.choice').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel[g.dataset.k]=c.textContent.trim()})});
+function confirmBooking(prefix){const name=document.getElementById('bk-name').value.trim()||'Guest';const date=document.getElementById('bk-date').value;if(!sel.what||!sel.time||!date){alert('Please choose an option, a date and a time slot.');return}
+const ref=prefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+document.getElementById('bk-form').style.display='none';const s=document.getElementById('bk-success');s.style.display='block';
+s.innerHTML='<div class="tick">✓</div><h3>Request received, '+name+'!</h3><p>'+sel.what+' · '+date+' · '+sel.time+'</p><p><strong>Reference: '+ref+'</strong></p><p style="opacity:.65">Demo concept — this is a sample flow, no real reservation was made.</p>'}
+</script></body></html>

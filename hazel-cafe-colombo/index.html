@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hazel Café & Cakery Colombo — Demo Concept</title><meta name="description" content="Demo concept website with sample data by Muhammad Ammar Amjad.">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1c1c1c;line-height:1.6;overflow-x:hidden}img{max-width:100%}a{color:inherit}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+.btn{display:inline-block;border:0;cursor:pointer;padding:15px 26px;border-radius:999px;font:inherit;font-weight:800;text-decoration:none;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(0,0,0,.18)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.badge{display:inline-block;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.muted{color:#777;font-size:14px}.tick{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:#e8f7ee;color:#178a4c}.ref{font-weight:900;letter-spacing:.08em}
+.slot{border:1px solid #ddd;background:#fff;border-radius:999px;padding:10px 16px;margin:4px;cursor:pointer;font:inherit;transition:.2s}.slot.sel{background:#111;color:#fff}
+.opt{cursor:pointer;transition:.3s}.opt.sel{outline:3px solid currentColor;outline-offset:3px}
+input,select{font:inherit}section{padding:84px 6vw}h1,h2{line-height:1.05;margin:.2em 0}h2{font-size:clamp(32px,5vw,54px)}.wrap{max-width:1180px;margin:auto}
+footer{padding:44px 6vw;text-align:center}
+@media(max-width:760px){section{padding:58px 20px}}
+
+.phoneWrap{display:flex;justify-content:center;padding:10px}
+.phone{width:min(375px,92vw);height:720px;max-height:82vh;background:#111;border-radius:52px;padding:11px;position:relative;box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 0 0 2px #444;flex:none}
+.phone:before,.phone:after{content:"";position:absolute;background:#333;border-radius:3px}
+.phone:before{right:-3px;top:170px;width:3px;height:92px}
+.phone:after{left:-3px;top:150px;width:3px;height:56px;box-shadow:0 70px 0 #333}
+.screenWrap{background:#fff;border-radius:42px;overflow:hidden;height:100%;display:flex;flex-direction:column;position:relative}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:112px;height:28px;background:#000;border-radius:20px;z-index:5}
+.status{display:flex;justify-content:space-between;padding:12px 26px 4px;font-size:12px;font-weight:700;color:#111}
+.screens{flex:1;overflow:hidden;position:relative}
+.screen{position:absolute;inset:0;overflow-y:auto;padding:16px 18px 24px;opacity:0;pointer-events:none;transform:translateX(24px);transition:.35s;scrollbar-width:none}
+.screen::-webkit-scrollbar{display:none}
+.screen.active{opacity:1;pointer-events:auto;transform:none}
+.tabbar{display:flex;border-top:1px solid #eee;padding:10px 8px 22px;background:#fff;position:relative}
+.tabbar:before{content:"";position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:130px;height:5px;border-radius:3px;background:#111}
+.tab{flex:1;background:none;border:0;font:inherit;font-size:11px;color:#888;cursor:pointer;padding:6px 2px;border-radius:12px;transition:.25s}
+.tab.active{color:#111;font-weight:800;background:#f3f3f3}
+.acard{display:flex;gap:12px;align-items:center;border:1px solid #eee;border-radius:18px;padding:10px;margin:10px 0;cursor:pointer;transition:.25s;background:#fff;text-align:left;width:100%;font:inherit}
+.acard:hover,.acard.sel{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.10);border-color:#111}
+.acard img{width:64px;height:64px;object-fit:cover;border-radius:14px}
+.acard b{display:block;font-size:14px}.acard span{font-size:12px;color:#777}
+.aslot{border:1px solid #ddd;background:#fff;border-radius:999px;padding:9px 13px;margin:4px;cursor:pointer;font:inherit;transition:.2s}
+.aslot.sel{background:#111;color:#fff}
+.appHero{border-radius:22px;overflow:hidden;position:relative;margin:10px 0}
+.appHero img{width:100%;height:180px;object-fit:cover;display:block}
+.appHero div{position:absolute;inset:auto 0 0;padding:28px 16px 14px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+
+
+body{background:#fff6f1;color:#4a2f35}.serif{font-family:Georgia,serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;position:sticky;top:0;background:rgba(255,246,241,.94);backdrop-filter:blur(10px);z-index:20}
+.btn{background:#e56b8c;color:#fff}.badge{background:#ffe0e9;color:#c24a6e}
+.hero{text-align:center;padding:70px 6vw 40px;background:radial-gradient(circle at 15% 20%,#ffe3ec,transparent 42%),radial-gradient(circle at 85% 10%,#dff3e6,transparent 40%),#fff6f1}
+.hero h1{font-size:clamp(46px,8vw,92px)}.hero img{width:min(980px,100%);height:480px;object-fit:cover;border-radius:36px;box-shadow:0 30px 60px rgba(197,90,120,.25);margin-top:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:30px 0}.card{background:#fff;border-radius:30px;overflow:hidden;color:#e56b8c;box-shadow:0 16px 36px rgba(197,90,120,.14)}.card img{height:210px;width:100%;object-fit:cover;transition:.5s}.card:hover{transform:translateY(-6px) rotate(-.5deg)}.card:hover img{transform:scale(1.06)}.card div{padding:20px;color:#4a2f35}
+.book{background:#fff;border-radius:30px;padding:30px;box-shadow:0 18px 44px rgba(0,0,0,.07)}.book input{padding:13px;border:1px solid #f0cfd8;border-radius:14px}#summary{background:#fff0f4;padding:16px;border-radius:16px;margin:14px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}footer{background:#4a2f35;color:#f3d7de}
+@media(max-width:860px){.grid,.split{grid-template-columns:1fr}.hero img{height:340px}}
+</style></head><body>
+<nav><b class="serif" style="font-size:24px">Hazel Café & Cakery</b><span>Colombo</span><a class="btn" href="#book">Pre-order</a></nav>
+<header class="hero"><div class="rv in"><span class="badge">Café · Cakery · Colombo, Sri Lanka</span><h1 class="serif">Cakes worth<br>planning your day around.</h1>
+<p>Hazel already wins hearts on Instagram. This concept adds what DMs can't: a menu with prices, cake pre-orders with pickup times, and Hazel's own little app.</p>
+<a class="btn" href="#app">Try the pre-order app ↓</a><p class="muted">Demo concept — sample prices in LKR</p></div>
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1600&q=80" alt="Pastel cakes and pastries"></header>
+<section><div class="wrap"><span class="badge">From the counter · sample LKR</span><h2 class="serif">Pre-order something sweet</h2>
+<div class="grid"><article class="opt card rv" data-name="Strawberry Cloud Cake" data-price="8500" onclick="pick(this)"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=900&q=80" alt="Strawberry Cloud Cake"><div><h3>Strawberry Cloud Cake</h3><p>Vanilla sponge, strawberry cream, fresh berries.</p><strong>LKR 8,500</strong> <span class="muted">sample</span></div></article><article class="opt card rv" data-name="Chocolate Celebration Cake" data-price="9800" onclick="pick(this)"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=80" alt="Chocolate Celebration Cake"><div><h3>Chocolate Celebration Cake</h3><p>Dark chocolate layers, ganache, cocoa finish.</p><strong>LKR 9,800</strong> <span class="muted">sample</span></div></article><article class="opt card rv" data-name="Cake & Coffee for Two" data-price="4200" onclick="pick(this)"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80" alt="Cake & Coffee for Two"><div><h3>Cake & Coffee for Two</h3><p>Two slices, two coffees — café favourite.</p><strong>LKR 4,200</strong> <span class="muted">sample</span></div></article></div>
+<div id="bookForm" class="book rv"><h3>Cake pre-order — demo flow</h3>
+<label>Date<br><input type="date" id="bdate"></label><label>Quantity<br><input type="number" id="qty" value="1" min="1" max="20" style="width:90px"></label>
+<p><b>Choose a time</b><br><button class="slot" onclick="pickT(this)">10:00 pickup</button><button class="slot" onclick="pickT(this)">12:00 pickup</button><button class="slot" onclick="pickT(this)">15:00 pickup</button><button class="slot" onclick="pickT(this)">17:30 pickup</button></p>
+<div id="summary" data-cur="LKR">Choose an option to see your estimate.</div>
+<p class="muted">Demo concept — sample prices. No payment, no real reservation.</p>
+<button class="btn" id="confirmBtn" disabled onclick="confirmBooking()">Confirm request — demo</button></div>
+<div id="success" class="book" style="display:none;text-align:center"></div>
+</div></section>
+<section id="app" style="background:#ffeef3"><div class="wrap split"><div class="rv"><span class="badge">Hazel in your pocket</span><h2 class="serif">Order ahead, skip the DM queue.</h2>
+<p>Try the phone — menu, pre-order times and confirmation all work. Live version: custom cake messages, deposits, pickup reminders and weekend specials.</p>
+<p class="muted">Demo concept — sample menu/prices. No real order is placed.</p></div>
+
+<div class="phoneWrap rv"><div class="phone" id="hazelPhone"><div class="screenWrap"><div class="island"></div>
+<div class="status"><span>9:41</span><span>5G ▂▄▆ 🔋</span></div>
+<div class="screens">
+<section class="screen active"><p class="muted">Assalamu alaikum / Hello 👋</p><h3 style="margin:4px 0;font-size:24px">Hazel Café</h3>
+<div class="appHero"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1600&q=80" alt=""><div><b>Order in under a minute</b><br><small>Demo app — sample data</small></div></div>
+<p><b>Popular</b></p><button class="acard" data-name="Strawberry Cloud Cake" data-price="8500" data-label="LKR 8,500" onclick="appPick(this,'hazelPhone')"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=900&q=80" alt=""><span><b>Strawberry Cloud Cake</b><span>Vanilla sponge, strawberry cream, fresh berries.<br>LKR 8,500</span></span></button><button class="acard" data-name="Chocolate Celebration Cake" data-price="9800" data-label="LKR 9,800" onclick="appPick(this,'hazelPhone')"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=80" alt=""><span><b>Chocolate Celebration Cake</b><span>Dark chocolate layers, ganache, cocoa finish.<br>LKR 9,800</span></span></button><button class="acard" data-name="Cake & Coffee for Two" data-price="4200" data-label="LKR 4,200" onclick="appPick(this,'hazelPhone')"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=80" alt=""><span><b>Cake & Coffee for Two</b><span>Two slices, two coffees — café favourite.<br>LKR 4,200</span></span></button></section>
+<section class="screen"><h3>Order</h3><p class="appChosen muted">Choose something from Home first.</p><p><b>Pick a time</b></p><div><button class="aslot" onclick="appTime(this)">09:00</button><button class="aslot" onclick="appTime(this)">10:30</button><button class="aslot" onclick="appTime(this)">12:00</button><button class="aslot" onclick="appTime(this)">14:00</button><button class="aslot" onclick="appTime(this)">15:30</button><button class="aslot" onclick="appTime(this)">17:00</button><button class="aslot" onclick="appTime(this)">18:30</button></div>
+<p><b>Date</b></p><input type="date" style="width:100%;padding:13px;border:1px solid #ddd;border-radius:14px;font:inherit">
+<p class="muted">Demo flow — sample prices, no payment taken.</p>
+<button class="btn" style="width:100%" onclick="appConfirm('hazelPhone')">Confirm — demo</button></section>
+<section class="screen"><div class="appSuccess" style="text-align:center;padding-top:70px"><div class="tick">○</div><h4>Nothing booked yet</h4><p class="muted">Your confirmed demo booking will appear here.</p></div></section>
+<section class="screen"><h3>Profile</h3><p class="muted">Demo concept by Muhammad Ammar Amjad.<br><br>In the live app: saved favourites, booking history, reminders and offers — all under the business's own brand.</p></section>
+</div>
+<nav class="tabbar"><button class="tab active" onclick="tab('hazelPhone',0)">⌂<br>Home</button><button class="tab" onclick="tab('hazelPhone',1)">◷<br>Order</button><button class="tab" onclick="tab('hazelPhone',2)">✓<br>Bookings</button><button class="tab" onclick="tab('hazelPhone',3)">○<br>Profile</button></nav>
+</div></div></div></div></section>
+<section><div class="wrap split"><img class="rv" style="border-radius:30px;height:380px;width:100%;object-fit:cover" src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=1200&q=80" alt="Cake decorating">
+<div class="rv"><h2 class="serif">Visit</h2><p>Colombo, Sri Lanka · Demo hours 08:30–20:00 daily<br><span class="muted">Live version: exact address, map, Instagram feed and WhatsApp.</span></p></div></div></section>
+<footer>Demo concept by Muhammad Ammar Amjad — sample data<br><span class="muted">Not the official Hazel Café & Cakery website.</span></footer><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('input[type=date]').forEach(d=>{d.min=new Date().toISOString().slice(0,10);d.value=d.min});
+let sel={item:'',price:0,time:'',date:'',qty:1};
+function pick(el){document.querySelectorAll('.opt').forEach(o=>o.classList.remove('sel'));el.classList.add('sel');sel.item=el.dataset.name;sel.price=+el.dataset.price;upd()}
+function pickT(el){el.parentElement.querySelectorAll('.slot').forEach(o=>o.classList.remove('sel'));el.classList.add('sel');sel.time=el.textContent.trim();upd()}
+function fmt(n){return n.toLocaleString('en-US')}
+function upd(){const s=document.getElementById('summary');if(!s)return;const d=document.getElementById('bdate');sel.date=d?d.value:'';const q=document.getElementById('qty');sel.qty=q?+q.value:1;const cur=s.dataset.cur;const nights=document.getElementById('nights');let total=sel.price*sel.qty;let extra='';if(nights){const n=Math.max(1,+nights.value||1);total=sel.price*n;extra=' × '+n+' night(s)'}s.innerHTML=sel.item?`<b>${sel.item}</b>${extra}<br><span>${sel.date||'Pick a date'} ${sel.time?'· '+sel.time:''}</span><strong>${cur} ${fmt(total)}</strong>`:'Choose an option to see your estimate.';const btn=document.getElementById('confirmBtn');if(btn)btn.disabled=!(sel.item&&sel.time&&sel.date)}
+function confirmBooking(){if(!(sel.item&&sel.time))return;const ref='DEMO-'+Math.random().toString(36).slice(2,8).toUpperCase();document.getElementById('bookForm').style.display='none';const ok=document.getElementById('success');ok.style.display='block';ok.innerHTML=`<div class="tick">✓</div><h3>Request received — demo</h3><p>${sel.item} · ${sel.date} · ${sel.time}</p><p class="ref">Reference: ${ref}</p><p class="muted">This is a demo flow. In the live version this would notify the business instantly and add it to their calendar.</p><button class="btn" onclick="location.reload()">Make another request</button>`;ok.scrollIntoView({behavior:'smooth',block:'center'})}
+/* iPhone app */
+function tab(phone,idx){const p=document.getElementById(phone);if(!p)return;p.querySelectorAll('.screen').forEach((s,i)=>s.classList.toggle('active',i===idx));p.querySelectorAll('.tab').forEach((t,i)=>t.classList.toggle('active',i===idx))}
+let appSel={name:'',price:0,time:''};
+function appPick(el,phone){appSel.name=el.dataset.name;appSel.price=+el.dataset.price;const p=document.getElementById(phone);p.querySelectorAll('.acard').forEach(c=>c.classList.remove('sel'));el.classList.add('sel');const lbl=p.querySelector('.appChosen');if(lbl)lbl.textContent=appSel.name+' — '+el.dataset.label;tab(phone,1)}
+function appTime(el){el.parentElement.querySelectorAll('.aslot').forEach(o=>o.classList.remove('sel'));el.classList.add('sel');appSel.time=el.textContent.trim()}
+function appConfirm(phone){const p=document.getElementById(phone);const ref='APP-'+Math.random().toString(36).slice(2,7).toUpperCase();const box=p.querySelector('.appSuccess');box.innerHTML=`<div class="tick">✓</div><h4>Confirmed — demo</h4><p>${appSel.name||'Your selection'}<br>${appSel.time||'Time to confirm'}</p><p class="ref">${ref}</p><p class="muted">Demo only — no real booking was made.</p>`;tab(phone,2)}
+document.addEventListener('change',e=>{if(e.target.id==='bdate'||e.target.id==='qty'||e.target.id==='nights')upd()});
+</script></body></html>

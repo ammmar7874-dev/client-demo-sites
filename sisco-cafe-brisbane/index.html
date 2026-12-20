@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sisco Café Brisbane — Demo Concept</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,600&family=DM+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:'DM Sans',sans-serif;background:#fff6e9;color:#2b1d12;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.demo{background:#2b1d12;color:#ffd9a0;text-align:center;padding:9px;font-size:13px;letter-spacing:.06em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:sticky;top:0;background:rgba(255,246,233,.92);backdrop-filter:blur(12px);z-index:50}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:30px}.logo span{color:#e2602e}.links{display:flex;gap:26px;font-weight:700;font-size:14px}
+.btn{display:inline-block;background:#e2602e;color:#fff;padding:14px 26px;border-radius:999px;font-weight:900;border:0;cursor:pointer;transition:.3s;box-shadow:0 10px 25px rgba(226,96,46,.35)}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);background:#c94e20}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;padding:5vw;align-items:center;min-height:88vh;background:radial-gradient(circle at 85% 15%,#ffd9a0 0 18%,transparent 19%),radial-gradient(circle at 5% 90%,#f7c59f 0 12%,transparent 13%)}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;color:#e2602e;font-weight:900;font-size:12px}
+h1{font-family:Fraunces,serif;font-size:clamp(52px,7.5vw,104px);line-height:.92;font-weight:900;margin:18px 0}h1 em{color:#e2602e}
+.lede{font-size:19px;line-height:1.65;max-width:560px;color:#5b4633}.herocta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.ghost{background:transparent;color:#2b1d12;border:2px solid #2b1d12;box-shadow:none}
+.heroimg{position:relative}.heroimg img.main{width:100%;height:620px;object-fit:cover;border-radius:260px 260px 28px 28px;box-shadow:0 35px 70px rgba(80,40,0,.25)}
+.badge{position:absolute;left:-24px;bottom:44px;background:#fff;padding:18px 22px;border-radius:20px;box-shadow:0 20px 45px rgba(0,0,0,.18);transform:rotate(-3deg)}
+.badge b{font-family:Fraunces,serif;font-size:28px;color:#e2602e}.sun{position:absolute;right:-10px;top:-22px;width:92px;height:92px;background:#ffb703;border-radius:50%;display:grid;place-items:center;font-weight:900;text-align:center;font-size:12px;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marquee{background:#e2602e;color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:Fraunces,serif;font-size:22px}
+.marquee div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:90px 5vw}h2{font-family:Fraunces,serif;font-size:clamp(38px,5vw,64px);line-height:1;margin:14px 0 18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.card{background:#fff;border-radius:26px;overflow:hidden;transition:.35s;box-shadow:0 12px 30px rgba(90,50,0,.08)}
+.card:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:0 28px 55px rgba(90,50,0,.18)}
+.card img{width:100%;height:230px;object-fit:cover}.card div{padding:24px}.price{color:#e2602e;font-weight:900;font-size:20px}
+.card p{color:#6b5542;line-height:1.6;margin:8px 0}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;background:#2b1d12;color:#fff6e9;border-radius:44px;margin:0 3vw}
+.story img{width:100%;height:520px;object-fit:cover;border-radius:28px}.story p{line-height:1.8;color:#e8d5bf;font-size:17px}
+.stats{display:flex;gap:34px;margin-top:28px}.stats b{font-family:Fraunces,serif;font-size:36px;color:#ffb703;display:block}
+.appwrap{display:grid;grid-template-columns:1fr auto;gap:5vw;align-items:center;background:linear-gradient(135deg,#ffe3c2,#fff6e9)}
+.steps{display:grid;gap:14px;margin-top:26px}.step{background:#fff;padding:18px 22px;border-radius:18px;display:flex;gap:16px;align-items:center;transition:.3s}
+.step:hover{transform:translateX(8px)}.step i{width:42px;height:42px;border-radius:50%;background:#e2602e;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:900;flex:none}
+/* iPhone */
+.phone{width:min(370px,92vw);height:740px;background:#111;border-radius:52px;padding:12px;position:relative;box-shadow:0 45px 90px rgba(0,0,0,.35),inset 0 0 0 3px #444;flex:none}
+.phone:before{content:"";position:absolute;right:-4px;top:190px;width:4px;height:92px;background:#333;border-radius:4px}
+.phone:after{content:"";position:absolute;left:-4px;top:160px;width:4px;height:130px;background:#333;border-radius:4px;box-shadow:0 70px 0 #333}
+.screen{background:#fff8ee;height:100%;border-radius:42px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:112px;height:28px;background:#000;border-radius:999px;z-index:5}
+.status{display:flex;justify-content:space-between;padding:13px 24px 4px;font-size:13px;font-weight:800}
+.appbody{flex:1;overflow-y:auto;padding:16px 18px 12px;scrollbar-width:none}.appbody::-webkit-scrollbar{display:none}
+.appscreen{display:none;animation:fade .35s}.appscreen.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.appbody h3{font-family:Fraunces,serif;font-size:30px;line-height:1.05;margin:8px 0}
+.appbody img.heroapp{width:100%;height:180px;object-fit:cover;border-radius:22px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{border:2px solid #ecd9c2;background:#fff;padding:9px 13px;border-radius:999px;font-weight:800;cursor:pointer;transition:.2s}
+.chip.sel{background:#e2602e;color:#fff;border-color:#e2602e;transform:scale(1.05)}
+.mini{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:15px;border-radius:18px;margin:10px 0;cursor:pointer;transition:.25s;border:2px solid transparent}
+.mini:hover{transform:scale(1.02)}.mini.sel{border-color:#e2602e;background:#fff1e2}
+.tabbar{display:flex;justify-content:space-around;padding:12px 8px 6px;background:#fff;border-top:1px solid #f0dfc9}
+.tab{background:none;border:0;font:inherit;font-size:11px;font-weight:900;color:#9a7d63;cursor:pointer;padding:6px 10px;border-radius:12px}
+.tab.on{color:#e2602e;background:#ffe9d6}.homebar{width:130px;height:5px;background:#111;border-radius:99px;margin:5px auto 8px}
+.wide{width:100%;text-align:center;margin-top:14px}.success{text-align:center;padding:30px 6px}.tick{width:82px;height:82px;border-radius:50%;background:#2e9e5b;color:#fff;font-size:42px;display:grid;place-items:center;margin:18px auto;animation:pop .5s}
+@keyframes pop{from{transform:scale(.4)}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:4vw}.visitcard{background:#fff;border-radius:28px;padding:34px;line-height:1.9}
+footer{background:#2b1d12;color:#e8d5bf;padding:55px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.reveal{opacity:0;transform:translateY(36px);transition:.8s}.reveal.in{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none}.hero,.story,.appwrap,.visit{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.heroimg img.main{height:430px}.phone{margin:auto;height:700px}section{padding:60px 6vw}}
+</style></head><body>
+<div class="demo">Demo concept — sample menu, prices &amp; booking flow. Not the café’s live website.</div>
+<nav><a class="logo">Sisco<span>.</span></a><div class="links"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#app">Book a table</a><a href="#visit">Visit</a></div><a class="btn" href="#app">Book a table</a></nav>
+
+<header class="hero"><div class="reveal in"><p class="eyebrow">Brisbane · Husband &amp; wife café · Since 2007</p>
+<h1>Sunshine,<br>served <em>daily.</em></h1>
+<p class="lede">A neighbourhood table that has felt like home since 2007. Great coffee, generous breakfasts and familiar faces — now with a demo way to book your table before you leave home, instead of only by phone.</p>
+<div class="herocta"><a class="btn" href="#app">Try table booking</a><a class="btn ghost" href="#menu">See sample menu</a></div>
+<p style="margin-top:18px;color:#8a6d52;font-weight:700">Demo concept — sample menu/prices in AUD</p></div>
+<div class="heroimg reveal in"><div class="sun">SINCE<br>2007 ☀</div><img class="main" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80&auto=format&fit=crop" alt="Sunny café interior">
+<div class="badge"><b>Book in 30 sec</b><br><span>Pick a time · we’ll have<br>the table ready (demo)</span></div></div></header>
+
+<div class="marquee"><div>Flat whites ✦ All-day breakfast ✦ House-baked sweets ✦ Sunny courtyard ✦ Flat whites ✦ All-day breakfast ✦ House-baked sweets ✦ Sunny courtyard ✦&nbsp;</div></div>
+
+<section id="menu"><p class="eyebrow reveal">Sample menu · AUD</p><h2 class="reveal">Morning favourites,<br>done properly.</h2>
+<div class="grid3">
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80&auto=format&fit=crop" alt="Coffee"><div><h3>Signature flat white</h3><p>Double shot, silky milk, beans roasted for a smooth Brisbane morning.</p><span class="price">A$5.50</span></div></article>
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80&auto=format&fit=crop" alt="Breakfast plate"><div><h3>Sisco big breakfast</h3><p>Eggs your way, bacon, mushrooms, tomato, sourdough and relish.</p><span class="price">A$24.00</span></div></article>
+<article class="card reveal"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80&auto=format&fit=crop" alt="Fresh bowl"><div><h3>Garden brunch bowl</h3><p>Greens, avocado, poached egg, seeds and lemon-herb dressing.</p><span class="price">A$19.50</span></div></article>
+</div><p style="margin-top:18px;color:#8a6d52">Demo concept — sample menu/prices only.</p></section>
+
+<section class="story" id="story"><img class="reveal" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1100&q=80&auto=format&fit=crop" alt="Café counter">
+<div class="reveal"><p class="eyebrow">Our story</p><h2>Two people.<br>One neighbourhood.<br>Nearly two decades.</h2>
+<p>Sisco has been run by husband and wife since 2007 — the kind of café where regulars are greeted by name and weekends start at the same sunny table. This demo shows how that warmth could extend online: browse the menu, choose a time, and arrive to a table with your name on it.</p>
+<div class="stats"><div><b>2007</b>Established</div><div><b>7 days</b>Sample hours</div><div><b>30 sec</b>Demo booking</div></div></div></section>
+
+<section class="appwrap" id="app"><div class="reveal"><p class="eyebrow">Try the app demo</p><h2>No more phone tag<br>for a table.</h2>
+<p class="lede">Tap through the phone — choose guests, a day and a time, then confirm. It works exactly like the real app would feel.</p>
+<div class="steps"><div class="step"><i>1</i><div><b>Choose your party</b><br>2, 4 or 6 guests, inside or courtyard</div></div>
+<div class="step"><i>2</i><div><b>Pick a time slot</b><br>Live-looking availability for today &amp; tomorrow</div></div>
+<div class="step"><i>3</i><div><b>Get a reference</b><br>Instant confirmation screen, ready to show</div></div></div></div>
+
+<div class="phone reveal" aria-label="Sisco Café app demo"><div class="screen"><div class="island"></div>
+<div class="status"><span>9:41</span><span>5G ▰▰▰▱ 🔋</span></div>
+<div class="appbody">
+<div class="appscreen on" data-screen="home"><p class="eyebrow">Sisco Café · Brisbane</p><h3>Good morning,<br>sunshine ☀</h3>
+<img class="heroapp" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80&auto=format&fit=crop" alt="Café">
+<div class="mini" onclick="go('book')"><div><b>Book a table</b><br><small>Today from 8:30 am</small></div><b>→</b></div>
+<div class="mini" onclick="go('menu')"><div><b>Today’s menu</b><br><small>Breakfast till 2 pm (sample)</small></div><b>→</b></div>
+<div class="mini"><div><b>Courtyard seating</b><br><small>Sunny spots available</small></div><span>☀️</span></div></div>
+
+<div class="appscreen" data-screen="menu"><p class="eyebrow">Sample menu · AUD</p><h3>Morning menu</h3>
+<div class="mini"><div><b>Flat white</b><br><small>Double shot</small></div><b>A$5.50</b></div>
+<div class="mini"><div><b>Big breakfast</b><br><small>Eggs, bacon, sourdough</small></div><b>A$24</b></div>
+<div class="mini"><div><b>Brunch bowl</b><br><small>Avocado &amp; poached egg</small></div><b>A$19.50</b></div>
+<div class="mini"><div><b>Banana bread</b><br><small>Toasted, house butter</small></div><b>A$8</b></div>
+<button class="btn wide" onclick="go('book')">Book a table →</button></div>
+
+<div class="appscreen" data-screen="book"><p class="eyebrow">Table booking · Demo</p><h3>Reserve your<br>sunny spot</h3>
+<p><b>Guests</b></p><div class="chips" data-group="guests"><button class="chip sel">2 guests</button><button class="chip">4 guests</button><button class="chip">6 guests</button></div>
+<p><b>Where</b></p><div class="chips" data-group="area"><button class="chip sel">Courtyard</button><button class="chip">Inside</button><button class="chip">Window</button></div>
+<p><b>Day</b></p><div class="chips" data-group="day"><button class="chip sel">Today</button><button class="chip">Tomorrow</button><button class="chip">Saturday</button></div>
+<p><b>Time</b></p><div class="chips" data-group="time"><button class="chip">8:30</button><button class="chip sel">9:30</button><button class="chip">10:30</button><button class="chip">11:30</button><button class="chip">12:30</button></div>
+<button class="btn wide" onclick="confirmBooking()">Confirm booking</button>
+<p style="font-size:12px;color:#9a7d63;margin-top:10px;text-align:center">Demo only — no real reservation is made.</p></div>
+
+<div class="appscreen" data-screen="done"><div class="success"><div class="tick">✓</div><h3>Table reserved!</h3>
+<p id="summary" style="line-height:1.7;color:#6b5542"></p><p style="margin-top:14px">Reference<br><b id="ref" style="font-size:22px;color:#e2602e"></b></p>
+<button class="btn wide" onclick="go('home')">Back to home</button></div></div>
+</div>
+<div class="tabbar"><button class="tab on" data-tab="home" onclick="go('home')">⌂<br>Home</button><button class="tab" data-tab="menu" onclick="go('menu')">☕<br>Menu</button><button class="tab" data-tab="book" onclick="go('book')">▦<br>Book</button></div>
+<div class="homebar"></div></div></div></section>
+
+<section class="visit" id="visit"><div class="reveal"><p class="eyebrow">Visit</p><h2>Find your<br>regular table.</h2><p class="lede">Brisbane, Australia. Sample hours for this demo — the live site would carry the café’s real address, hours and phone.</p></div>
+<div class="visitcard reveal"><b>Sample hours</b><br>Mon–Fri · 7:00 am – 2:30 pm<br>Sat–Sun · 7:30 am – 3:00 pm<br><br><b>Bookings today</b><br>Currently phone-only — this demo shows the online alternative.<br><br><a class="btn" href="#app">Try the demo booking</a></div></section>
+
+<footer><div><div class="logo">Sisco<span>.</span></div><p>Brisbane · Since 2007</p></div>
+<p>Demo concept by Muhammad Ammar Amjad — sample data.<br>Photos: Unsplash. No real bookings are taken here.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function go(name){document.querySelectorAll('.appscreen').forEach(s=>s.classList.toggle('on',s.dataset.screen===name));
+document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.tab===name));
+document.querySelector('.appbody').scrollTop=0}
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{if(!e.target.classList.contains('chip'))return;
+g.querySelectorAll('.chip').forEach(c=>c.classList.remove('sel'));e.target.classList.add('sel')}));
+function pick(g){return document.querySelector(`[data-group="${g}"] .sel`).textContent}
+function confirmBooking(){document.getElementById('summary').innerHTML=`${pick('guests')} · ${pick('area')}<br>${pick('day')} at ${pick('time')}<br>We’ll have your table ready.`;
+document.getElementById('ref').textContent='SISCO-'+Math.random().toString(36).slice(2,7).toUpperCase();go('done')}
+</script></body></html>

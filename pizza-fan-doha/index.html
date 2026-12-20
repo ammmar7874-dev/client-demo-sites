@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizza Fan — Demo Concept</title><meta name="description" content="Demo concept website for Pizza Fan. Sample data only.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>:root{--bg:#fffaf2;--ink:#33150f;--acc:#d43d2a;--soft:#ffe9d6;--display:'Baloo 2',cursive;--body:'Nunito',sans-serif;--radius:22px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+section{padding:84px 0}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--acc)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;font-weight:600}
+h2{font-size:clamp(32px,5vw,52px);margin:12px 0 18px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;transition:.3s;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.07);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card .pad{padding:22px}.card img{height:200px;width:100%;object-fit:cover}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+.menurow{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow small{display:block;opacity:.65}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 86%,transparent);border-bottom:1px solid rgba(0,0,0,.07)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+nav .links{display:flex;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}
+@media(max-width:640px){nav .links{display:none}section{padding:56px 0}}
+.book{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.1)}
+.choices{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 22px}
+.choice{border:1.5px solid #ddd;background:#fff;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:600;transition:.25s}
+.choice:hover{border-color:var(--acc)}.choice.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+label{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+input,select{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:12px;margin:7px 0 18px;font-size:15px;font-family:inherit}
+.success{display:none;text-align:center;padding:30px 10px}.success .tick{font-size:54px}
+footer{background:var(--ink);color:#fff;padding:52px 0;text-align:center}
+.demo-note{background:#fff8e1;border:1px solid #f0d98c;color:#6b5a12;padding:10px 16px;border-radius:12px;font-size:13px;margin:18px 0}
+
+.phone-wrap{display:flex;justify-content:center;padding:10px 0}
+.phone{width:min(340px,88vw);background:#111;border-radius:52px;padding:11px;box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 0 0 2px #333;position:relative}
+.phone:before{content:"";position:absolute;right:-3px;top:170px;width:3px;height:88px;background:#333;border-radius:3px}
+.phone:after{content:"";position:absolute;left:-3px;top:150px;width:3px;height:56px;background:#333;border-radius:3px;box-shadow:0 70px 0 #333}
+.screen{background:#fff;border-radius:42px;overflow:hidden;height:640px;display:flex;flex-direction:column;position:relative;color:#1c1c1c;font-family:-apple-system,'Segoe UI',sans-serif}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;background:#000;border-radius:20px;z-index:5}
+.statusbar{display:flex;justify-content:space-between;padding:12px 26px 4px;font-size:12px;font-weight:600}
+.appbody{flex:1;overflow-y:auto;padding:14px 18px 90px;scrollbar-width:none}
+.appbody::-webkit-scrollbar{display:none}
+.tabbar{position:absolute;bottom:0;left:0;right:0;background:rgba(255,255,255,.96);border-top:1px solid #eee;display:flex;justify-content:space-around;padding:10px 6px 22px;z-index:4}
+.tabbar button{background:none;border:0;font-size:11px;cursor:pointer;color:#888;display:flex;flex-direction:column;align-items:center;gap:2px}
+.tabbar button.on{color:#111;font-weight:700}
+.homebar{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);width:120px;height:4px;border-radius:4px;background:#111;z-index:6}
+.appscreen{display:none;animation:fade .35s ease}.appscreen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.acard{border:1px solid #eee;border-radius:18px;padding:14px;margin:10px 0;cursor:pointer;transition:.25s;background:#fff}
+.acard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.acard.sel{border-color:#111;box-shadow:0 0 0 1px #111}
+.slot{display:inline-block;border:1px solid #ddd;border-radius:999px;padding:7px 13px;margin:4px 3px;cursor:pointer;font-size:13px;background:#fff}
+.slot.sel{background:#111;color:#fff;border-color:#111}
+.abtn{width:100%;padding:15px;border:0;border-radius:16px;background:#111;color:#fff;font-weight:700;cursor:pointer;margin-top:14px;transition:.25s}
+.abtn:hover{opacity:.85;transform:translateY(-1px)}
+.qty{display:inline-flex;gap:10px;align-items:center}.qty button{width:26px;height:26px;border-radius:50%;border:1px solid #ddd;background:#fff;cursor:pointer}
+</style></head><body><nav><div class="wrap"><strong style="font-family:var(--display);font-size:22px">🍕 Pizza Fan</strong><div class="links"><a href="#menu">Menu</a><a href="#app">Order App</a><a href="#visit">Visit</a></div></div></nav>
+<header style="background:var(--acc);color:#fff;padding:70px 0 0;overflow:hidden"><div class="wrap grid g2" style="align-items:center">
+<div class="reveal in"><span class="tag" style="background:#ffd23f;color:#7a1f12">Doha, Qatar</span>
+<h1 style="font-size:clamp(48px,8vw,88px);margin:16px 0">Pizza Fan.<br>Order in taps,<br>not phone calls.</h1>
+<p style="font-size:18px;opacity:.94">The pizza Doha already orders by phone and WhatsApp — now with a proper ordering app: menu, cart, checkout, confirmation.</p>
+<p style="margin-top:28px"><a class="btn" style="background:#ffd23f;color:#7a1f12" href="#app">Try the ordering app</a></p>
+<p style="margin:16px 0 40px;font-size:13px;opacity:.85">Demo concept — sample menu/prices in QAR.</p></div>
+<div class="reveal in"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1400&q=80&auto=format&fit=crop" alt="Pizza Fan pizza" style="border-radius:50%;aspect-ratio:1;object-fit:cover;width:min(480px,90vw);margin:auto;box-shadow:0 40px 80px rgba(0,0,0,.35);border:10px solid #fff3"></div>
+</div><div style="height:26px;background:repeating-conic-gradient(#fff 0 25%,#b92c1a 0 50%) 0 0/26px 26px;margin-top:50px"></div></header>
+<section id="menu"><div class="wrap"><p class="eyebrow reveal">Sample menu</p><h2 class="reveal">The line-up</h2>
+<div class="grid g3"><div class="card reveal"><div class="pad"><h3>Margherita</h3><p style="opacity:.7">San Marzano tomato, mozzarella, basil</p><p class="price" style="font-size:20px;margin-top:8px">QAR 32</p></div></div><div class="card reveal"><div class="pad"><h3>Pepperoni</h3><p style="opacity:.7">Beef pepperoni, mozzarella, oregano</p><p class="price" style="font-size:20px;margin-top:8px">QAR 45</p></div></div><div class="card reveal"><div class="pad"><h3>BBQ Chicken</h3><p style="opacity:.7">Smoky BBQ base, chicken, red onion</p><p class="price" style="font-size:20px;margin-top:8px">QAR 48</p></div></div><div class="card reveal"><div class="pad"><h3>Veggie Supreme</h3><p style="opacity:.7">Peppers, mushrooms, olives, sweetcorn</p><p class="price" style="font-size:20px;margin-top:8px">QAR 42</p></div></div><div class="card reveal"><div class="pad"><h3>Diavola</h3><p style="opacity:.7">Spicy salami, chilli honey, mozzarella</p><p class="price" style="font-size:20px;margin-top:8px">QAR 49</p></div></div><div class="card reveal"><div class="pad"><h3>Quattro Formaggi</h3><p style="opacity:.7">Four cheeses, thyme</p><p class="price" style="font-size:20px;margin-top:8px">QAR 52</p></div></div></div>
+<p style="opacity:.6;margin-top:14px">Demo concept — sample menu and prices.</p></div></section>
+<div class="wrap" style="padding-bottom:70px"><div class="grid g2">
+<img class="reveal" src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=1400&q=80&auto=format&fit=crop" alt="Pizza from the oven" style="border-radius:22px;height:300px;width:100%;object-fit:cover">
+<img class="reveal" src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=1400&q=80&auto=format&fit=crop" alt="Sharing pizza" style="border-radius:22px;height:300px;width:100%;object-fit:cover">
+</div></div>
+<section id="app" style="background:#fff3e0"><div class="wrap grid g2" style="align-items:center">
+<div class="reveal"><div class="phone-wrap"><div class="phone"><div class="screen"><div class="island"></div>
+<div class="statusbar"><span>9:41</span><span>5G ▂▄▆ 🔋</span></div>
+<div class="appbody"><div class="appscreen on" data-scr="0"><p style="font-size:12px;letter-spacing:.18em;color:#d43d2a;font-weight:800">PIZZA FAN · DOHA</p>
+<h3 style="font-size:27px;font-weight:900;margin:6px 0">Hot, cheesy,<br>on its way. 🍕</h3>
+<img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700&q=80&auto=format&fit=crop" style="border-radius:18px;height:160px;width:100%;object-fit:cover" alt="Pizza">
+<div class="acard" onclick="goTab(1)"><strong>Order now →</strong><br><small>No more busy signals. Build your order in the app.</small></div>
+<div class="acard"><strong>Family Night</strong><br><small>Sample offer placeholder — demo data.</small></div></div><div class="appscreen" data-scr="1"><h3 style="font-size:24px;font-weight:900">Menu</h3><p style="color:#888;font-size:13px">Demo concept — sample menu/prices in QAR.</p><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Margherita</strong><br><small style="color:#777">San Marzano tomato, mozzarella, basil</small><div class="price" style="color:#d43d2a">QAR 32</div></div>
+<span class="qty"><button onclick="chg('Margherita',-1)">−</button><strong id="q-Margherita">0</strong><button onclick="chg('Margherita',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Pepperoni</strong><br><small style="color:#777">Beef pepperoni, mozzarella, oregano</small><div class="price" style="color:#d43d2a">QAR 45</div></div>
+<span class="qty"><button onclick="chg('Pepperoni',-1)">−</button><strong id="q-Pepperoni">0</strong><button onclick="chg('Pepperoni',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>BBQ Chicken</strong><br><small style="color:#777">Smoky BBQ base, chicken, red onion</small><div class="price" style="color:#d43d2a">QAR 48</div></div>
+<span class="qty"><button onclick="chg('BBQ Chicken',-1)">−</button><strong id="q-BBQChicken">0</strong><button onclick="chg('BBQ Chicken',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Veggie Supreme</strong><br><small style="color:#777">Peppers, mushrooms, olives, sweetcorn</small><div class="price" style="color:#d43d2a">QAR 42</div></div>
+<span class="qty"><button onclick="chg('Veggie Supreme',-1)">−</button><strong id="q-VeggieSupreme">0</strong><button onclick="chg('Veggie Supreme',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Diavola</strong><br><small style="color:#777">Spicy salami, chilli honey, mozzarella</small><div class="price" style="color:#d43d2a">QAR 49</div></div>
+<span class="qty"><button onclick="chg('Diavola',-1)">−</button><strong id="q-Diavola">0</strong><button onclick="chg('Diavola',1)">+</button></span></div></div><div class="acard"><div style="display:flex;justify-content:space-between;align-items:start"><div><strong>Quattro Formaggi</strong><br><small style="color:#777">Four cheeses, thyme</small><div class="price" style="color:#d43d2a">QAR 52</div></div>
+<span class="qty"><button onclick="chg('Quattro Formaggi',-1)">−</button><strong id="q-QuattroFormaggi">0</strong><button onclick="chg('Quattro Formaggi',1)">+</button></span></div></div>
+<button class="abtn" style="background:#d43d2a" onclick="goTab(2)">Review order · <span id="cartTotal">QAR 0</span></button></div><div class="appscreen" data-scr="2"><h3 style="font-size:24px;font-weight:900">Checkout</h3>
+<div id="cartLines" style="margin:14px 0;color:#444">Your cart is empty — add a pizza from the Menu tab.</div>
+<p style="font-weight:700">Delivery or pickup?</p>
+<div><span class="slot sel">Delivery</span><span class="slot">Pickup</span></div>
+<p style="font-weight:700;margin-top:14px">Your name</p><input id="pfName" placeholder="Full name" style="margin:6px 0">
+<button class="abtn" style="background:#d43d2a" onclick="checkout()">Place order</button>
+<div id="pfDone" style="display:none;text-align:center;padding:20px 0"><div style="font-size:44px">🍕</div><strong>Order confirmed!</strong><p id="pfRef" style="color:#666"></p><p style="font-size:12px;color:#999">Demo concept — sample order, nothing was sent to the kitchen.</p></div></div><div class="appscreen" data-scr="3"><h3 style="font-size:24px;font-weight:900">Visit</h3>
+<div class="acard"><strong>Doha, Qatar</strong><br><small>Demo address placeholder.</small></div>
+<div class="acard"><strong>Hours</strong><br><small>Daily · 11am–12am</small></div>
+<div class="acard"><strong>Still love calling?</strong><br><small>Phone &amp; WhatsApp ordering stay available — the app just makes it faster.</small></div></div></div><div class="tabbar"><button class="on" data-tab="0"><span style="font-size:18px">⌂</span>Home</button><button class="" data-tab="1"><span style="font-size:18px">🍕</span>Menu</button><button class="" data-tab="2"><span style="font-size:18px">🛒</span>Cart</button><button class="" data-tab="3"><span style="font-size:18px">◎</span>Visit</button></div><div class="homebar"></div></div></div></div></div>
+<div class="reveal"><p class="eyebrow">From calls to clicks</p><h2>Every order, captured.</h2>
+<p>Phone and WhatsApp orders get missed at peak hour, misheard, or lost in a chat thread. In the app, customers build the order themselves — sizes, extras, address — and the kitchen gets it clean, every time.</p>
+<ul style="margin:20px 0 0 18px"><li>Cart + checkout with order reference</li><li>Delivery or pickup, chosen up front</li><li>Repeat orders in two taps</li></ul>
+<p style="margin-top:18px"><strong>Try it:</strong> add pizzas in the Menu tab, then check out in Cart.</p></div>
+</div></section>
+<section id="visit"><div class="wrap grid g3">
+<div class="reveal"><h3>Visit</h3><p>Doha, Qatar<br>(demo address placeholder)</p></div>
+<div class="reveal"><h3>Hours</h3><p>Daily · 11am–12am</p></div>
+<div class="reveal"><h3>Order your way</h3><p>App, phone or WhatsApp — the app is simply the fastest.</p></div>
+</div></section>
+<footer><div class="wrap"><p style="font-family:var(--display);font-size:26px">Pizza Fan</p>
+<p style="opacity:.75;margin-top:10px">Demo concept by Muhammad Ammar Amjad — sample data. Prices, menus and availability shown are illustrative only.</p></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+let sel={};
+document.querySelectorAll('.choices').forEach(g=>{g.querySelectorAll('.choice').forEach(c=>c.onclick=()=>{g.querySelectorAll('.choice').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel[g.dataset.k]=c.textContent.trim()})});
+function confirmBooking(prefix){const name=document.getElementById('bk-name').value.trim()||'Guest';const date=document.getElementById('bk-date').value;if(!sel.what||!sel.time||!date){alert('Please choose an option, a date and a time slot.');return}
+const ref=prefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+document.getElementById('bk-form').style.display='none';const s=document.getElementById('bk-success');s.style.display='block';
+s.innerHTML='<div class="tick">✓</div><h3>Request received, '+name+'!</h3><p>'+sel.what+' · '+date+' · '+sel.time+'</p><p><strong>Reference: '+ref+'</strong></p><p style="opacity:.65">Demo concept — this is a sample flow, no real reservation was made.</p>'}
+
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('[data-scr]').forEach(s=>s.classList.toggle('on',s.dataset.scr==b.dataset.tab));document.querySelector('.appbody').scrollTop=0});
+function goTab(i){document.querySelector('[data-tab="'+i+'"]').click()}
+document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>{s.parentElement.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));s.classList.add('sel')});
+
+const PRICES={'Margherita':32,'Pepperoni':45,'BBQ Chicken':48,'Veggie Supreme':42,'Diavola':49,'Quattro Formaggi':52};let cart={};
+function chg(n,d){cart[n]=Math.max(0,(cart[n]||0)+d);document.getElementById('q-'+n.replace(/ /g,'')).textContent=cart[n];render()}
+function total(){return Object.entries(cart).reduce((s,[n,q])=>s+PRICES[n]*q,0)}
+function render(){document.getElementById('cartTotal').textContent='QAR '+total();
+const lines=Object.entries(cart).filter(([,q])=>q>0).map(([n,q])=>q+' × '+n+' — QAR '+(PRICES[n]*q));
+document.getElementById('cartLines').innerHTML=lines.length?lines.join('<br>')+'<br><strong>Total: QAR '+total()+'</strong>':'Your cart is empty — add a pizza from the Menu tab.'}
+function checkout(){if(!total()){alert('Add at least one pizza first.');goTab(1);return}
+const n=document.getElementById('pfName').value.trim()||'Guest';const d=document.getElementById('pfDone');d.style.display='block';
+document.getElementById('pfRef').textContent='Thanks '+n+' · QAR '+total()+' · Ref PF-'+Math.random().toString(36).slice(2,7).toUpperCase();d.scrollIntoView({behavior:'smooth'})}
+</script></body></html>

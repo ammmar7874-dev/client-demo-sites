@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juniper Botanical Spa &amp; Nail Artistry — Phoenix, AZ | Demo Concept</title>
+<meta name="description" content="Demo concept for Juniper Botanical Spa & Nail Artistry in Phoenix — botanical spa rituals, nail artistry and online booking. Sample data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#183128; --juniper:#1e4636; --juniper2:#2c5f4a; --sage:#9db8a4; --mist:#e6ede3;
+  --cream:#f7f2e7; --paper:#fffdf7; --clay:#c47b58; --clay2:#a85f3f; --gold:#c9a45c;
+  --line:rgba(24,49,40,.14); --shadow:0 24px 60px rgba(24,49,40,.16);
+  --r:26px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:600}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.demo-bar{background:var(--ink);color:#e9f0e6;text-align:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:.55rem 1rem}
+.demo-bar b{color:var(--gold)}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(247,242,231,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo-mark{width:44px;height:44px;border-radius:50% 50% 50% 6px;background:var(--juniper);color:#f2e8d5;display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.35rem;transform:rotate(-4deg);transition:.4s}
+.logo:hover .logo-mark{transform:rotate(8deg) scale(1.06);background:var(--clay)}
+.logo strong{font-family:'Fraunces',serif;font-size:1.25rem;display:block;line-height:1}
+.logo span{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--clay2)}
+nav.links{display:flex;gap:1.6rem;font-weight:500;font-size:.95rem}
+nav.links a{position:relative;padding:.2rem 0}
+nav.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--clay);transition:.35s}
+nav.links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--juniper);color:#fff;border:0;cursor:pointer;
+  padding:.85rem 1.5rem;border-radius:999px;font:inherit;font-weight:600;transition:.3s;box-shadow:0 10px 24px rgba(30,70,54,.28)}
+.btn:hover{background:var(--clay);transform:translateY(-3px);box-shadow:0 16px 30px rgba(196,123,88,.35)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{background:transparent;color:var(--juniper);border:1.5px solid var(--juniper);box-shadow:none}
+.btn.ghost:hover{background:var(--juniper);color:#fff}
+.btn.small{padding:.6rem 1.15rem;font-size:.9rem}
+/* hero */
+.hero{position:relative;padding:4.2rem 0 3.4rem;background:
+  radial-gradient(700px 420px at 88% -5%,rgba(157,184,164,.45),transparent 60%),
+  radial-gradient(560px 380px at -8% 90%,rgba(196,123,88,.22),transparent 60%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--juniper2)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--clay);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(196,123,88,.5)}70%{box-shadow:0 0 0 9px rgba(196,123,88,0)}100%{box-shadow:0 0 0 0 rgba(196,123,88,0)}}
+.hero h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:1.1rem 0 1rem}
+.hero h1 em{color:var(--clay);font-style:italic}
+.hero p.lead{font-size:1.13rem;color:#43584e;max-width:34rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.7rem 0 2rem}
+.stats{display:flex;gap:2.2rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.3rem}
+.stats div b{font-family:'Fraunces',serif;font-size:1.7rem;display:block;line-height:1}
+.stats div span{font-size:.82rem;color:#5b6f64}
+.hero-media{position:relative}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
+.arch img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.hero-media:hover .arch img{transform:scale(1.06)}
+.float-card{position:absolute;left:-2.2rem;bottom:2.4rem;background:rgba(255,253,247,.95);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:20px;padding:1rem 1.2rem;box-shadow:var(--shadow);max-width:260px;animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.float-card b{font-family:'Fraunces',serif}
+.float-card p{font-size:.88rem;color:#52665b}
+.stars{color:var(--gold);letter-spacing:.15em}
+.leaf-badge{position:absolute;top:1.4rem;right:-.6rem;background:var(--juniper);color:#f3ead8;border-radius:50%;
+  width:104px;height:104px;display:grid;place-items:center;text-align:center;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:.8rem;transform:rotate(9deg);box-shadow:var(--shadow);transition:.4s}
+.leaf-badge:hover{transform:rotate(-4deg) scale(1.07);background:var(--clay)}
+/* marquee */
+.marquee{background:var(--juniper);color:#e8efe4;overflow:hidden;padding:.85rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:scroll 26s linear infinite;font-family:'Fraunces',serif;font-size:1.05rem;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:4.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.sec-head .kicker{color:var(--clay2);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);margin:.5rem 0 .7rem}
+.sec-head p{color:#4c6055}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}.reveal.d3{transition-delay:.36s}
+/* botanicals */
+.bot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.bot{border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line);transition:.4s}
+.bot:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.bot .ph{height:190px;overflow:hidden}
+.bot img{width:100%;height:100%;object-fit:cover;transition:.8s}
+.bot:hover img{transform:scale(1.1) rotate(1deg)}
+.bot .tx{padding:1.15rem 1.25rem 1.35rem}
+.bot h3{font-size:1.25rem;margin-bottom:.3rem}
+.bot p{font-size:.92rem;color:#52665b}
+.bot .tag{display:inline-block;margin-top:.7rem;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--juniper2);background:var(--mist);padding:.28rem .7rem;border-radius:999px}
+/* services */
+#services{background:var(--ink);color:#edf3ea;border-radius:44px 44px 0 0}
+#services .sec-head p{color:#b9cabd}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#edf3ea;border-radius:999px;
+  padding:.5rem 1.15rem;font:inherit;font-weight:600;cursor:pointer;transition:.3s}
+.chip:hover{border-color:var(--gold);transform:translateY(-2px)}
+.chip.active{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.svc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;transition:.4s}
+.svc:hover{transform:translateY(-7px);background:rgba(255,255,255,.09);border-color:rgba(201,164,92,.55)}
+.svc.hide{display:none}
+.svc .ph{height:170px;overflow:hidden;position:relative}
+.svc img{width:100%;height:100%;object-fit:cover;transition:.8s}
+.svc:hover img{transform:scale(1.09)}
+.svc .dur{position:absolute;top:.8rem;left:.8rem;background:rgba(24,49,40,.85);color:#f3ead8;font-size:.75rem;
+  font-weight:700;padding:.3rem .75rem;border-radius:999px}
+.svc .tx{padding:1.2rem 1.3rem 1.4rem}
+.svc h3{font-size:1.3rem}
+.svc p{font-size:.92rem;color:#b9cabd;margin:.35rem 0 1rem}
+.svc .row{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.price{font-family:'Fraunces',serif;font-size:1.45rem;color:var(--gold)}
+.price small{font-size:.75rem;color:#b9cabd;font-family:'Outfit',sans-serif}
+.book-link{background:var(--clay);color:#fff;border:0;border-radius:999px;padding:.55rem 1.1rem;font:inherit;
+  font-weight:600;cursor:pointer;transition:.3s}
+.book-link:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
+.sample-note{margin-top:1.4rem;font-size:.85rem;color:#9db3a4}
+/* ritual */
+.ritual{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.ritual .ph{border-radius:28px 140px 28px 28px;overflow:hidden;box-shadow:var(--shadow)}
+.ritual .ph img{height:520px;width:100%;object-fit:cover;transition:1s}
+.ritual .ph:hover img{transform:scale(1.05)}
+.steps{display:grid;gap:1rem;margin-top:1.6rem}
+.step{display:flex;gap:1.1rem;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1.1rem 1.25rem;transition:.35s}
+.step:hover{transform:translateX(8px);border-color:var(--sage);box-shadow:0 14px 34px rgba(24,49,40,.12)}
+.step .n{flex:0 0 46px;height:46px;border-radius:50%;background:var(--mist);color:var(--juniper);
+  display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.2rem}
+.step:hover .n{background:var(--clay);color:#fff}
+.step h3{font-size:1.15rem}.step p{font-size:.93rem;color:#52665b}
+/* booking + phone */
+#book{background:linear-gradient(180deg,var(--cream),var(--mist))}
+.book-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.2rem;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:2rem;box-shadow:var(--shadow)}
+.panel h3{font-size:1.6rem;margin-bottom:.4rem}
+.panel .sub{color:#52665b;font-size:.95rem;margin-bottom:1.4rem}
+label{display:block;font-weight:600;font-size:.88rem;margin:.95rem 0 .4rem}
+select,input[type=text],input[type=tel],input[type=date]{width:100%;padding:.85rem 1rem;border:1.5px solid var(--line);
+  border-radius:14px;font:inherit;background:#fff;color:var(--ink);transition:.25s}
+select:focus,input:focus{outline:none;border-color:var(--juniper2);box-shadow:0 0 0 4px rgba(44,95,74,.14)}
+.slots{display:flex;flex-wrap:wrap;gap:.55rem}
+.slot{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:600;cursor:pointer;transition:.25s}
+.slot:hover:not(:disabled){border-color:var(--juniper);transform:translateY(-2px)}
+.slot.sel{background:var(--juniper);color:#fff;border-color:var(--juniper)}
+.slot:disabled{opacity:.38;text-decoration:line-through;cursor:not-allowed}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.confirm{display:none;margin-top:1.4rem;background:var(--mist);border:1.5px dashed var(--juniper2);
+  border-radius:18px;padding:1.2rem 1.3rem;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.confirm.show{display:block}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
+.confirm b.ref{font-family:'Fraunces',serif;font-size:1.3rem;color:var(--juniper)}
+.err{color:#b3402e;font-size:.88rem;min-height:1.2em;margin-top:.6rem;font-weight:600}
+/* iPhone */
+.phone-wrap{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.phone{position:relative;width:min(360px,92vw);aspect-ratio:360/740;background:#101613;border-radius:52px;
+  padding:12px;box-shadow:0 40px 80px rgba(24,49,40,.4),inset 0 0 0 2px #2c3530}
+.phone::before,.phone::after{content:"";position:absolute;background:#2c3530;border-radius:3px}
+.phone::before{right:-3px;top:190px;width:3px;height:96px}            /* power */
+.phone .vol{position:absolute;left:-3px;top:165px;width:3px;height:58px;background:#2c3530;border-radius:3px;
+  box-shadow:0 72px 0 #2c3530}
+.screen{position:relative;height:100%;background:var(--cream);border-radius:42px;overflow:hidden;display:flex;flex-direction:column}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:104px;height:28px;background:#0b0e0c;
+  border-radius:999px;z-index:5;display:flex;align-items:center;justify-content:flex-end;padding-right:10px}
+.island::after{content:"";width:9px;height:9px;border-radius:50%;background:#26332c;box-shadow:inset 0 0 3px #4d6a58}
+.statusbar{display:flex;justify-content:space-between;align-items:center;padding:.75rem 1.6rem .25rem;
+  font-size:.82rem;font-weight:700;z-index:4}
+.statusbar .icons{letter-spacing:.18em;font-size:.68rem}
+.app-scroll{flex:1;overflow-y:auto;padding:.4rem 1.1rem 1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.app-scroll::-webkit-scrollbar{display:none}
+.app-head{padding:.5rem 0 .8rem}
+.app-head small{color:var(--clay2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.66rem}
+.app-head h4{font-family:'Fraunces',serif;font-size:1.55rem;line-height:1.12}
+.app-hero{border-radius:22px;overflow:hidden;position:relative;height:150px;margin-bottom:1rem}
+.app-hero img{width:100%;height:100%;object-fit:cover}
+.app-hero span{position:absolute;left:.9rem;bottom:.8rem;background:rgba(24,49,40,.85);color:#f3ead8;
+  font-size:.72rem;font-weight:700;padding:.35rem .8rem;border-radius:999px}
+.app-sec{font-weight:700;margin:.4rem 0 .65rem;display:flex;justify-content:space-between;align-items:baseline}
+.app-sec small{color:var(--clay2);font-weight:600}
+.treat{display:flex;gap:.85rem;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:.7rem;
+  margin-bottom:.7rem;cursor:pointer;transition:.28s;text-align:left;width:100%;font:inherit;color:inherit}
+.treat:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(24,49,40,.14)}
+.treat.sel{border-color:var(--juniper);background:var(--mist)}
+.treat img{width:64px;height:64px;border-radius:14px;object-fit:cover;flex:0 0 64px}
+.treat b{display:block;font-size:.95rem;line-height:1.25}
+.treat p{font-size:.78rem;color:#5b6f64;line-height:1.4}
+.treat .tp{margin-left:auto;text-align:right;font-family:'Fraunces',serif;color:var(--juniper);white-space:nowrap}
+.treat .tp small{display:block;font-family:'Outfit',sans-serif;font-size:.68rem;color:#7a8a7f}
+.app-page{display:none;animation:pageIn .4s ease}
+.app-page.active{display:block}
+@keyframes pageIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.pills{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:none}
+.pills::-webkit-scrollbar{display:none}
+.pill{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:.5rem .8rem;
+  text-align:center;cursor:pointer;font:inherit;transition:.25s}
+.pill small{display:block;font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:#7a8a7f}
+.pill b{font-family:'Fraunces',serif}
+.pill.sel{background:var(--juniper);color:#fff;border-color:var(--juniper)}
+.pill.sel small{color:#cfe0d2}
+.pill:hover{transform:translateY(-2px)}
+.app-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.app-slots .slot{padding:.55rem .2rem;font-size:.85rem;text-align:center}
+.summary{background:#fff;border:1px dashed var(--sage);border-radius:16px;padding:.9rem 1rem;font-size:.88rem;margin:.9rem 0}
+.summary b{color:var(--juniper)}
+.app-input{width:100%;padding:.8rem .95rem;border:1.5px solid var(--line);border-radius:14px;font:inherit;background:#fff;margin-bottom:.6rem}
+.app-input:focus{outline:none;border-color:var(--juniper2)}
+.app-cta{width:100%;background:var(--juniper);color:#fff;border:0;border-radius:16px;padding:.95rem;
+  font:inherit;font-weight:700;cursor:pointer;transition:.3s}
+.app-cta:hover{background:var(--clay)}
+.app-cta:active{transform:scale(.98)}
+.app-cta.alt{background:transparent;color:var(--juniper);border:1.5px solid var(--juniper);margin-top:.55rem}
+.app-cta.alt:hover{background:var(--juniper);color:#fff}
+.app-note{font-size:.76rem;color:#7a8a7f;text-align:center;margin-top:.6rem}
+.done{text-align:center;padding:1.6rem .4rem}
+.done .ring{width:78px;height:78px;margin:0 auto 1rem;border-radius:50%;background:var(--mist);
+  display:grid;place-items:center;font-size:2rem;color:var(--juniper);animation:pop .6s cubic-bezier(.2,1.6,.4,1)}
+.done h4{font-family:'Fraunces',serif;font-size:1.5rem;margin-bottom:.4rem}
+.done p{font-size:.9rem;color:#52665b}
+.tabbar{display:flex;border-top:1px solid var(--line);background:rgba(255,253,247,.96);padding:.55rem .6rem 1.35rem;position:relative;z-index:4}
+.tab{flex:1;background:none;border:0;font:inherit;font-size:.68rem;font-weight:600;color:#7a8a7f;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:.15rem;transition:.25s}
+.tab .ic{font-size:1.15rem;line-height:1;transition:.25s}
+.tab:hover{color:var(--juniper)} .tab:hover .ic{transform:translateY(-3px)}
+.tab.active{color:var(--juniper)} .tab.active .ic{transform:scale(1.18)}
+.home-bar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:130px;height:5px;
+  border-radius:999px;background:#183128;z-index:6}
+.phone-cap{font-size:.88rem;color:#52665b;text-align:center;max-width:330px}
+/* visit / footer */
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.vcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;transition:.35s}
+.vcard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.vcard .ic{font-size:1.7rem}
+.vcard h3{margin:.5rem 0 .35rem;font-size:1.25rem}
+.vcard p{font-size:.94rem;color:#52665b}
+footer{background:var(--ink);color:#c6d4c8;padding:3rem 0 2.2rem}
+.foot{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+footer h3{color:#fff;font-size:1.6rem}
+footer .fine{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);background:var(--ink);color:#fff;
+  padding:.9rem 1.5rem;border-radius:999px;font-weight:600;box-shadow:var(--shadow);z-index:99;transition:.5s cubic-bezier(.2,1.2,.3,1);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:960px){
+  nav.links{display:none}
+  .hero-grid,.ritual,.book-grid{grid-template-columns:1fr}
+  .bot-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .visit{grid-template-columns:1fr}
+  .float-card{left:.8rem}
+  .ritual .ph img{height:360px}
+}
+@media(max-width:560px){
+  .bot-grid,.svc-grid,.two{grid-template-columns:1fr}
+  .panel{padding:1.4rem}
+  section{padding:3.2rem 0}
+  .stats{gap:1.4rem}
+  .leaf-badge{width:86px;height:86px;font-size:.62rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo concept &middot; Sample data &amp; prices &middot; <b>Not the live business website</b></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Juniper home">
+      <span class="logo-mark">J</span>
+      <span><strong>Juniper</strong><span>Botanical Spa &middot; Phoenix</span></span>
+    </a>
+    <nav class="links">
+      <a href="#botanicals">Botanicals</a><a href="#services">Treatments</a>
+      <a href="#ritual">The Ritual</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="btn small" href="#book">Book a visit</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <span class="eyebrow"><i></i> Phoenix, Arizona &middot; By appointment</span>
+      <h1>A desert garden,<br>for your <em>skin &amp; nails.</em></h1>
+      <p class="lead">Juniper Botanical Spa &amp; Nail Artistry blends Sonoran botanicals — prickly pear, agave, juniper berry — with meticulous nail artistry. Guests rate the studio <strong>4.8–5.0 stars</strong>, and appointments typically book out <strong>2–4 weeks</strong> ahead.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Reserve your ritual &rarr;</a>
+        <a class="btn ghost" href="#services">View treatments</a>
+      </div>
+      <div class="stats">
+        <div><b><span data-count="4.9">0</span>&#9733;</b><span>Guest rating range 4.8–5.0</span></div>
+        <div><b><span data-count="3">0</span> wks</b><span>Typical booking lead time</span></div>
+        <div><b><span data-count="100">0</span>%</b><span>Botanical, small-batch oils</span></div>
+      </div>
+    </div>
+    <div class="hero-media reveal in d1">
+      <div class="arch"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80&auto=format&fit=crop" alt="Calm spa treatment with botanical oils"></div>
+      <div class="leaf-badge">Book 2–4 weeks ahead</div>
+      <div class="float-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <b>No more texting for a slot.</b>
+        <p>See live openings, join the waitlist, and get a confirmation reference in under a minute.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- BOTANICALS -->
+<section id="botanicals">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">From the Sonoran shelf</span>
+      <h2>Plants that already know the desert</h2>
+      <p>Every ritual starts at the blending bar. Sample ingredient stories below show how the studio could tell its botanical story online.</p>
+    </div>
+    <div class="bot-grid">
+      <article class="bot reveal"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?w=900&q=80&auto=format&fit=crop" alt="Green botanical leaves"></div>
+        <div class="tx"><h3>Juniper Berry</h3><p>Warm, resinous and clarifying — the signature scent of the house massage oil.</p><span class="tag">Massage</span></div></article>
+      <article class="bot reveal d1"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=900&q=80&auto=format&fit=crop" alt="Spa towels and orchid"></div>
+        <div class="tx"><h3>Prickly Pear</h3><p>Vitamin-rich seed oil for sun-stressed Phoenix skin, pressed in small batches.</p><span class="tag">Facials</span></div></article>
+      <article class="bot reveal d2"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80&auto=format&fit=crop" alt="Relaxing spa treatment room"></div>
+        <div class="tx"><h3>Agave &amp; Aloe</h3><p>A cooling soak for hands and feet before detailed cuticle and nail work.</p><span class="tag">Nails</span></div></article>
+      <article class="bot reveal d3"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=900&q=80&auto=format&fit=crop" alt="Botanical spa still life"></div>
+        <div class="tx"><h3>Desert Lavender</h3><p>Blended into the closing tea service so the calm follows you home.</p><span class="tag">Ritual</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker" style="color:var(--gold)">Treatments &amp; sample pricing</span>
+      <h2>Choose your ritual</h2>
+      <p>Transparent menu, honest durations, online booking — instead of texting back and forth to find an opening.</p>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Filter treatments">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="spa">Spa &amp; Massage</button>
+      <button class="chip" data-filter="nails">Nail Artistry</button>
+      <button class="chip" data-filter="skin">Skin</button>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+    <p class="sample-note">Sample menu and USD prices for demonstration only — the studio would confirm its real menu before launch.</p>
+  </div>
+</section>
+
+<!-- RITUAL -->
+<section id="ritual">
+  <div class="wrap ritual">
+    <div class="ph reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80&auto=format&fit=crop" alt="Hot stone spa ritual"></div>
+    <div class="reveal d1">
+      <span class="kicker" style="color:var(--clay2);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem">The Juniper ritual</span>
+      <h2 style="font-size:clamp(2rem,4vw,2.9rem);margin:.5rem 0 .7rem">Slow is the whole point</h2>
+      <p style="color:#4c6055">A booked-out calendar is a compliment — and a bottleneck. Online booking with a waitlist turns “text us and hope” into a calm, confirmed plan.</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><div><h3>Blend</h3><p>Pick your botanical oil profile at the blending bar on arrival.</p></div></div>
+        <div class="step"><span class="n">2</span><div><h3>Treat</h3><p>Unhurried, one-guest-at-a-time care — no double-booking, ever.</p></div></div>
+        <div class="step"><span class="n">3</span><div><h3>Steep</h3><p>Desert-lavender tea and a quiet minute before you step back into the sun.</p></div></div>
+        <div class="step"><span class="n">4</span><div><h3>Rebook</h3><p>Reserve your next visit in the app before the good slots disappear.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING + PHONE -->
+<section id="book">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Book online, not by text</span>
+      <h2>Two ways to reserve — try both</h2>
+      <p>The web form and the phone app beside it are fully working demos. Pick a treatment, date and time, or join the waitlist when your favourite slot is gone.</p>
+    </div>
+    <div class="book-grid">
+      <!-- web booking -->
+      <div class="panel reveal">
+        <h3>Reserve on the web</h3>
+        <p class="sub">Demo flow with sample availability. Nothing is sent anywhere.</p>
+        <form id="webForm" novalidate>
+          <label for="wService">Treatment</label>
+          <select id="wService"></select>
+          <div class="two">
+            <div><label for="wDate">Preferred date</label><input type="date" id="wDate"></div>
+            <div><label for="wName">Your name</label><input type="text" id="wName" placeholder="e.g. Alex Morgan" autocomplete="name"></div>
+          </div>
+          <label>Available times <span style="color:#7a8a7f;font-weight:400">(sample)</span></label>
+          <div class="slots" id="wSlots"></div>
+          <label for="wPhone">Mobile for confirmation text</label>
+          <input type="tel" id="wPhone" placeholder="(602) 555-0100" autocomplete="tel">
+          <p class="err" id="wErr" role="alert"></p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem">
+            <button class="btn" type="submit">Confirm booking</button>
+            <button class="btn ghost" type="button" id="wWait">Join waitlist instead</button>
+          </div>
+        </form>
+        <div class="confirm" id="wConfirm" aria-live="polite"></div>
+      </div>
+
+      <!-- iPhone app -->
+      <div class="phone-wrap reveal d1">
+        <div class="phone" aria-label="Interactive demo of the Juniper booking app on an iPhone">
+          <span class="vol"></span>
+          <div class="screen">
+            <div class="island"></div>
+            <div class="statusbar"><span id="clock">9:41</span><span class="icons">&#9679;&#9679;&#9679;&#9675; &#128246; &#9646;&#9646;&#9646;</span></div>
+            <div class="app-scroll" id="appScroll">
+
+              <!-- HOME -->
+              <div class="app-page active" data-page="home">
+                <div class="app-head"><small>Juniper &middot; Phoenix</small><h4>Good day,<br>desert dweller.</h4></div>
+                <div class="app-hero">
+                  <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900&q=80&auto=format&fit=crop" alt="Detailed nail artistry">
+                  <span>&#9733; 4.8–5.0 &middot; Books 2–4 wks out</span>
+                </div>
+                <div class="app-sec">Treatments <small>Sample prices</small></div>
+                <div id="appTreats"></div>
+                <p class="app-note">Tap a treatment to start booking.</p>
+              </div>
+
+              <!-- BOOK -->
+              <div class="app-page" data-page="book">
+                <div class="app-head"><small>Step by step</small><h4>Book your ritual</h4></div>
+                <div class="app-sec">1 &middot; Treatment</div>
+                <div id="appTreats2"></div>
+                <div class="app-sec">2 &middot; Day</div>
+                <div class="pills" id="appDays"></div>
+                <div class="app-sec">3 &middot; Time <small>greyed = taken</small></div>
+                <div class="app-slots" id="appSlots"></div>
+                <div class="summary" id="appSummary"></div>
+                <input class="app-input" id="aName" type="text" placeholder="Your name" autocomplete="name">
+                <input class="app-input" id="aPhone" type="tel" placeholder="Mobile for confirmation" autocomplete="tel">
+                <p class="err" id="aErr" role="alert"></p>
+                <button class="app-cta" id="aConfirm">Confirm booking</button>
+                <button class="app-cta alt" id="aWait">My time is taken — join waitlist</button>
+                <p class="app-note">Demo only. No real appointment is created.</p>
+              </div>
+
+              <!-- DONE -->
+              <div class="app-page" data-page="done">
+                <div class="done">
+                  <div class="ring" id="doneIcon">&#10003;</div>
+                  <h4 id="doneTitle">You&rsquo;re booked in</h4>
+                  <p id="doneText"></p>
+                  <div class="summary" id="doneSummary" style="text-align:left"></div>
+                  <button class="app-cta" id="doneAgain">Book another treatment</button>
+                  <button class="app-cta alt" id="doneHome">Back to home</button>
+                </div>
+              </div>
+
+              <!-- VISIT -->
+              <div class="app-page" data-page="visit">
+                <div class="app-head"><small>Find us</small><h4>Visit Juniper</h4></div>
+                <div class="app-hero"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=900&q=80&auto=format&fit=crop" alt="Bright salon interior"><span>Phoenix, Arizona</span></div>
+                <div class="summary"><b>Hours (sample)</b><br>Tue–Sat &middot; 9:00 AM – 6:00 PM<br>Sun–Mon &middot; Closed for rest</div>
+                <div class="summary"><b>Good to know</b><br>Please arrive 10 minutes early for your oil blending. 24-hour notice helps us offer your slot to the waitlist.</div>
+                <div class="summary"><b>Waitlist</b><br>When a cancellation opens, waitlisted guests get first text — in order.</div>
+                <button class="app-cta" data-goto="book">Book a treatment</button>
+              </div>
+
+            </div>
+            <nav class="tabbar" aria-label="App tabs">
+              <button class="tab active" data-tab="home"><span class="ic">&#127807;</span>Home</button>
+              <button class="tab" data-tab="book"><span class="ic">&#128197;</span>Book</button>
+              <button class="tab" data-tab="visit"><span class="ic">&#128205;</span>Visit</button>
+            </nav>
+            <div class="home-bar"></div>
+          </div>
+        </div>
+        <p class="phone-cap">A working mini app inside the phone — scroll it, tap treatments, pick a day and time, or join the waitlist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Plan your visit</span>
+      <h2>Everything guests ask, answered up front</h2>
+    </div>
+    <div class="visit">
+      <article class="vcard reveal"><div class="ic">&#128205;</div><h3>Phoenix, Arizona</h3><p>Exact address, parking and arrival notes would live here — so guests never need to text for directions.</p></article>
+      <article class="vcard reveal d1"><div class="ic">&#128336;</div><h3>Book 2–4 weeks out</h3><p>Popular weekend nail-artistry slots go first. The waitlist fills cancellations automatically, in order.</p></article>
+      <article class="vcard reveal d2"><div class="ic">&#127807;</div><h3>Botanical &amp; gentle</h3><p>Small-batch oils, careful sanitation, and honest advice on aftercare for desert-dry skin and nails.</p></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h3>Juniper Botanical Spa<br>&amp; Nail Artistry</h3>
+        <p style="margin-top:.6rem;max-width:22rem">Botanical spa rituals and detailed nail artistry in Phoenix, Arizona.</p>
+      </div>
+      <div>
+        <p><strong style="color:#fff">Explore</strong></p>
+        <p><a href="#services">Treatments</a><br><a href="#book">Book online</a><br><a href="#visit">Visit</a></p>
+      </div>
+      <div>
+        <p><strong style="color:#fff">Demo note</strong></p>
+        <p>Sample menu, prices and availability.<br>No real bookings are taken here.</p>
+      </div>
+    </div>
+    <div class="fine">
+      <span>Demo concept by Muhammad Ammar Amjad — sample data</span>
+      <span>Photos: Unsplash</span>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const IMG=id=>"https://images.unsplash.com/"+id+"?w=900&q=80&auto=format&fit=crop";
+const SERVICES=[
+ {id:"juniper-massage",cat:"spa",name:"Juniper Signature Massage",mins:75,price:118,img:"photo-1540555700478-4be289fbecef",desc:"Warm juniper-berry oil, slow deep pressure, hot towels to finish."},
+ {id:"desert-stone",cat:"spa",name:"Desert Stone Ritual",mins:90,price:142,img:"photo-1544161515-4ab6ce6db874",desc:"Heated basalt stones and agave balm for deep, grounded rest."},
+ {id:"botanical-soak",cat:"spa",name:"Botanical Soak & Scrub",mins:60,price:96,img:"photo-1600334129128-685c5582fd35",desc:"Mineral soak, prickly-pear polish and a full-body moisture wrap."},
+ {id:"gel-artistry",cat:"nails",name:"Gel Nail Artistry",mins:90,price:88,img:"photo-1604654894610-df63bc536371",desc:"Hand-painted botanical detail over a structured gel base."},
+ {id:"agave-mani",cat:"nails",name:"Agave Manicure",mins:50,price:58,img:"photo-1519014816548-bf5fe059798b",desc:"Agave-aloe soak, meticulous cuticle care, glossy natural finish."},
+ {id:"prickly-pedi",cat:"nails",name:"Prickly Pear Pedicure",mins:65,price:72,img:"photo-1516975080664-ed2fc6a32937",desc:"Cooling soak, callus care and prickly-pear seed-oil massage."},
+ {id:"desert-facial",cat:"skin",name:"Desert Renewal Facial",mins:70,price:124,img:"photo-1570172619644-dfd03ed5d881",desc:"Gentle enzyme polish and barrier-repair botanicals for sun skin."},
+ {id:"glow-facial",cat:"skin",name:"Juniper Glow Facial",mins:50,price:94,img:"photo-1616394584738-fc6e612e71b9",desc:"Hydrating botanical layers with lymphatic facial massage."},
+ {id:"back-ritual",cat:"skin",name:"Back & Shoulder Ritual",mins:45,price:78,img:"photo-1596178060671-7a80dc8059ea",desc:"Warm compress, exfoliation and focused shoulder release."}
+];
+const TIMES=["9:00 AM","10:30 AM","12:00 PM","1:30 PM","3:00 PM","4:30 PM"];
+const money=n=>"$"+n;
+const ref=()=>"JBS-"+Math.random().toString(36).slice(2,7).toUpperCase();
+let toastT;
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),3400);}
+
+/* marquee */
+const words=["Juniper Berry","Prickly Pear","Agave & Aloe","Nail Artistry","Desert Lavender","Book Online","Join the Waitlist"];
+const seq=words.map(w=>"<span>"+w+" &#10047;</span>").join("");
+$("#marquee").innerHTML=seq+seq;
+
+/* services grid + filter */
+$("#svcGrid").innerHTML=SERVICES.map(s=>
+ `<article class="svc reveal in" data-cat="${s.cat}">
+    <div class="ph"><img loading="lazy" src="${IMG(s.img)}" alt="${s.name}"><span class="dur">${s.mins} min</span></div>
+    <div class="tx"><h3>${s.name}</h3><p>${s.desc}</p>
+    <div class="row"><span class="price">${money(s.price)} <small>sample</small></span>
+    <button class="book-link" data-book="${s.id}">Book</button></div></div>
+  </article>`).join("");
+$$(".chip").forEach(c=>c.addEventListener("click",()=>{
+  $$(".chip").forEach(x=>x.classList.toggle("active",x===c));
+  const f=c.dataset.filter;
+  $$(".svc").forEach(card=>card.classList.toggle("hide",f!=="all"&&card.dataset.cat!==f));
+}));
+
+/* shared selection state */
+const state={service:SERVICES[3],day:null,time:null,webTime:null};
+function fmtDay(d){return d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});}
+
+/* ---------- web booking ---------- */
+const wService=$("#wService"),wDate=$("#wDate"),wSlots=$("#wSlots");
+wService.innerHTML=SERVICES.map(s=>`<option value="${s.id}">${s.name} — ${s.mins} min — ${money(s.price)} (sample)</option>`).join("");
+wService.value=state.service.id;
+const today=new Date(); today.setDate(today.getDate()+14);
+wDate.min=new Date().toISOString().slice(0,10);
+wDate.value=today.toISOString().slice(0,10);
+function renderWebSlots(){
+  const seed=(wDate.value||"").split("").reduce((a,c)=>a+c.charCodeAt(0),0);
+  wSlots.innerHTML=TIMES.map((t,i)=>{
+    const taken=(seed+i*2)%3===0;
+    return `<button type="button" class="slot${state.webTime===t?" sel":""}" data-t="${t}" ${taken?"disabled":""}>${t}${taken?" · taken":""}</button>`;
+  }).join("");
+  wSlots.querySelectorAll(".slot:not(:disabled)").forEach(b=>b.addEventListener("click",()=>{
+    state.webTime=b.dataset.t; renderWebSlots();
+  }));
+}
+renderWebSlots();
+wDate.addEventListener("change",()=>{state.webTime=null;renderWebSlots();});
+wService.addEventListener("change",()=>{selectService(wService.value,false);});
+function webSummary(kind){
+  const s=SERVICES.find(x=>x.id===wService.value);
+  const d=wDate.value?fmtDay(new Date(wDate.value+"T12:00:00")):"your chosen day";
+  const r=ref();
+  const box=$("#wConfirm");
+  box.innerHTML= kind==="wait"
+    ? `<b class="ref">Waitlist joined &#127807;</b><p>${$("#wName").value.trim()}, you are on the waitlist for <strong>${s.name}</strong> on <strong>${d}</strong>. If a slot opens, you would get the first text. Reference <strong>${r}</strong> (demo).</p>`
+    : `<b class="ref">Booked &#10003; ${r}</b><p><strong>${s.name}</strong> (${s.mins} min, ${money(s.price)} sample) on <strong>${d} at ${state.webTime}</strong> for ${$("#wName").value.trim()}. A confirmation text would go to ${$("#wPhone").value.trim()}. Demo only — no real appointment.</p>`;
+  box.classList.add("show");
+  toast(kind==="wait"?"Added to the demo waitlist":"Demo booking confirmed: "+r);
+}
+function validateWeb(needTime){
+  const err=$("#wErr");
+  if(!$("#wName").value.trim()){err.textContent="Please add your name.";return false;}
+  if(needTime&&!state.webTime){err.textContent="Please pick an available time — or join the waitlist.";return false;}
+  if(!$("#wPhone").value.trim()){err.textContent="Please add a mobile number for the confirmation text.";return false;}
+  err.textContent="";return true;
+}
+$("#webForm").addEventListener("submit",e=>{e.preventDefault();if(validateWeb(true))webSummary("book");});
+$("#wWait").addEventListener("click",()=>{if(validateWeb(false))webSummary("wait");});
+$$("[data-book]").forEach(b=>b.addEventListener("click",()=>{
+  selectService(b.dataset.book,true);
+  document.getElementById("book").scrollIntoView({behavior:"smooth"});
+  toast("Selected: "+state.service.name);
+}));
+
+/* ---------- phone app ---------- */
+function treatCard(s){
+  return `<button type="button" class="treat${state.service.id===s.id?" sel":""}" data-treat="${s.id}">
+    <img src="${IMG(s.img)}" alt="">
+    <span><b>${s.name}</b><p>${s.desc}</p></span>
+    <span class="tp">${money(s.price)}<small>${s.mins} min</small></span></button>`;
+}
+function renderTreats(){
+  $("#appTreats").innerHTML=SERVICES.slice(0,5).map(treatCard).join("");
+  $("#appTreats2").innerHTML=SERVICES.map(treatCard).join("");
+  $$("[data-treat]").forEach(b=>b.addEventListener("click",()=>{
+    selectService(b.dataset.treat,false); showPage("book");
+  }));
+}
+function selectService(id,syncWeb){
+  state.service=SERVICES.find(s=>s.id===id)||SERVICES[0];
+  if(syncWeb!==false)wService.value=state.service.id;
+  renderTreats(); renderSummary();
+}
+/* next 14 days, skipping Sundays/Mondays (sample closed days) */
+const days=[];
+for(let i=1;days.length<10&&i<21;i++){
+  const d=new Date(); d.setDate(d.getDate()+i);
+  if(d.getDay()!==0&&d.getDay()!==1)days.push(d);
+}
+state.day=days[3]||days[0];
+function renderDays(){
+  $("#appDays").innerHTML=days.map((d,i)=>
+    `<button type="button" class="pill${state.day&&d.toDateString()===state.day.toDateString()?" sel":""}" data-day="${i}">
+      <small>${d.toLocaleDateString("en-US",{weekday:"short"})}</small>
+      <b>${d.getDate()}</b><small>${d.toLocaleDateString("en-US",{month:"short"})}</small></button>`).join("");
+  $$("[data-day]").forEach(b=>b.addEventListener("click",()=>{
+    state.day=days[+b.dataset.day]; state.time=null; renderDays(); renderAppSlots(); renderSummary();
+  }));
+}
+function renderAppSlots(){
+  const seed=state.day?state.day.getDate():1;
+  $("#appSlots").innerHTML=TIMES.map((t,i)=>{
+    const taken=(seed+i)%3===1;
+    return `<button type="button" class="slot${state.time===t?" sel":""}" data-at="${t}" ${taken?"disabled":""}>${t}</button>`;
+  }).join("");
+  $$("[data-at]:not(:disabled)").forEach(b=>b.addEventListener("click",()=>{
+    state.time=b.dataset.at; renderAppSlots(); renderSummary();
+  }));
+}
+function renderSummary(){
+  const s=state.service;
+  $("#appSummary").innerHTML=`<b>${s.name}</b> &middot; ${s.mins} min &middot; ${money(s.price)} sample<br>`+
+    (state.day?fmtDay(state.day):"Pick a day")+(state.time?" at <b>"+state.time+"</b>":" &middot; pick a time, or join the waitlist");
+}
+function showPage(name){
+  $$(".app-page").forEach(p=>p.classList.toggle("active",p.dataset.page===name));
+  $$(".tab").forEach(t=>t.classList.toggle("active",t.dataset.tab===name||(name==="done"&&t.dataset.tab==="book")));
+  $("#appScroll").scrollTo({top:0,behavior:"smooth"});
+}
+$$(".tab").forEach(t=>t.addEventListener("click",()=>showPage(t.dataset.tab)));
+$$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
+function appDone(kind){
+  const name=$("#aName").value.trim(), phone=$("#aPhone").value.trim(), err=$("#aErr");
+  if(!name){err.textContent="Please add your name.";return;}
+  if(kind==="book"&&!state.time){err.textContent="Pick a time — or join the waitlist below.";return;}
+  if(!phone){err.textContent="Please add a mobile number for confirmation.";return;}
+  err.textContent="";
+  const s=state.service, r=ref();
+  $("#doneIcon").innerHTML=kind==="wait"?"&#127807;":"&#10003;";
+  $("#doneTitle").textContent=kind==="wait"?"You're on the waitlist":"You're booked in";
+  $("#doneText").textContent=kind==="wait"
+    ? "If a cancellation opens, you would receive the first text — no need to keep checking."
+    : "A confirmation text would be sent to "+phone+". Please arrive 10 minutes early for your oil blending.";
+  $("#doneSummary").innerHTML=
+    `<b>${s.name}</b> &middot; ${s.mins} min &middot; ${money(s.price)} sample<br>`+
+    `${fmtDay(state.day)}${kind==="book"?" at <b>"+state.time+"</b>":" &middot; waitlist"}<br>`+
+    `Guest: ${name}<br>Reference: <b>${r}</b> (demo)`;
+  showPage("done");
+  toast(kind==="wait"?"Waitlist joined (demo)":"Booked (demo): "+r);
+}
+$("#aConfirm").addEventListener("click",()=>appDone("book"));
+$("#aWait").addEventListener("click",()=>appDone("wait"));
+$("#doneAgain").addEventListener("click",()=>{state.time=null;renderAppSlots();renderSummary();showPage("book");});
+$("#doneHome").addEventListener("click",()=>showPage("home"));
+renderTreats(); renderDays(); renderAppSlots(); renderSummary();
+
+/* live clock in status bar */
+function tick(){const d=new Date();let h=d.getHours()%12||12;
+  $("#clock").textContent=h+":"+String(d.getMinutes()).padStart(2,"0");}
+tick(); setInterval(tick,30000);
+
+/* scroll reveals + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add("in"); io.unobserve(e.target);
+  e.target.querySelectorAll("[data-count]").forEach(el=>{
+    const target=parseFloat(el.dataset.count), dec=String(el.dataset.count).includes(".");
+    const t0=performance.now();
+    (function step(t){const p=Math.min(1,(t-t0)/1100);
+      el.textContent=dec?(target*p).toFixed(1):Math.round(target*p);
+      if(p<1)requestAnimationFrame(step);})(t0);
+  });
+}),{threshold:.14});
+$$(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

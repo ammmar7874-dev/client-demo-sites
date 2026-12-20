@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Little Lion Cafe — Demo Concept</title><meta name="description" content="Demo concept website for Little Lion Cafe. Sample data only.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#fbf6ec;--ink:#22332e;--acc:#0e6e5c;--soft:#e8f0e4;--display:'Fraunces',serif;--body:'Outfit',sans-serif;--radius:24px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+section{padding:84px 0}.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--acc)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;font-weight:600}
+h2{font-size:clamp(32px,5vw,52px);margin:12px 0 18px}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;transition:.3s;font-size:15px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.22)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.07);transition:.35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 26px 50px rgba(0,0,0,.13)}
+.card .pad{padding:22px}.card img{height:200px;width:100%;object-fit:cover}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+.menurow{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed rgba(0,0,0,.18)}
+.menurow small{display:block;opacity:.65}
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 86%,transparent);border-bottom:1px solid rgba(0,0,0,.07)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+nav .links{display:flex;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}
+@media(max-width:640px){nav .links{display:none}section{padding:56px 0}}
+.book{background:#fff;border-radius:var(--radius);padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.1)}
+.choices{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 22px}
+.choice{border:1.5px solid #ddd;background:#fff;padding:11px 18px;border-radius:999px;cursor:pointer;font-weight:600;transition:.25s}
+.choice:hover{border-color:var(--acc)}.choice.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+label{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+input,select{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:12px;margin:7px 0 18px;font-size:15px;font-family:inherit}
+.success{display:none;text-align:center;padding:30px 10px}.success .tick{font-size:54px}
+footer{background:var(--ink);color:#fff;padding:52px 0;text-align:center}
+.demo-note{background:#fff8e1;border:1px solid #f0d98c;color:#6b5a12;padding:10px 16px;border-radius:12px;font-size:13px;margin:18px 0}
+</style></head><body><nav><div class="wrap"><strong style="font-family:var(--display);font-size:22px">🦁 Little Lion</strong><div class="links"><a href="#story">Story</a><a href="#rituals">Weekly Rituals</a><a href="#menu">Menu</a><a href="#book">Reserve</a><a href="#visit">Visit</a></div></div></nav>
+<header style="padding:70px 0 40px"><div class="wrap grid g2" style="align-items:center">
+<div class="reveal in"><span class="tag">San Diego, California</span>
+<h1 style="font-size:clamp(44px,7vw,76px);margin:18px 0">A neighbourhood café with a lion's heart.</h1>
+<p style="font-size:18px;opacity:.8">Slow mornings, seasonal California cooking and weekly rituals worth planning your week around — Peasant Thursdays and our Friday Take Home Dinner.</p>
+<p style="margin-top:28px"><a class="btn" href="#book">Reserve a table</a> <a class="btn ghost" href="#menu">See the menu</a></p>
+<div class="demo-note">Demo concept — sample menu/prices in USD.</div></div>
+<div class="reveal in"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80&auto=format&fit=crop" alt="Little Lion Cafe interior" style="border-radius:28px;height:520px;width:100%;object-fit:cover;box-shadow:0 30px 60px rgba(0,0,0,.2)"></div>
+</div></header>
+<div style="background:var(--acc);color:#fff;padding:14px 0;overflow:hidden;white-space:nowrap;font-weight:700;letter-spacing:.14em">
+<marquee>PEASANT THURSDAYS ✦ FRIDAY TAKE HOME DINNER ✦ SEASONAL CALIFORNIA COOKING ✦ SAN DIEGO ✦ PEASANT THURSDAYS ✦ FRIDAY TAKE HOME DINNER ✦</marquee></div>
+<section id="story"><div class="wrap grid g2" style="align-items:center">
+<img class="reveal" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1400&q=80&auto=format&fit=crop" alt="Coffee being poured" style="border-radius:24px;height:420px;width:100%;object-fit:cover">
+<div class="reveal"><p class="eyebrow">Our story</p><h2>Small room, big rituals.</h2>
+<p>Little Lion is the kind of café regulars build their week around. Mornings start with carefully pulled espresso and market-driven breakfasts; evenings belong to shared plates, natural wine energy and the two weekly rituals our neighbourhood plans for.</p>
+<p style="margin-top:14px">This demo imagines that warmth online: the week's rituals up front, a menu that changes with the market, and table reservations in under a minute — no phone tag.</p></div></div></section>
+<section id="rituals" style="background:var(--soft)"><div class="wrap"><p class="eyebrow reveal">Every week</p><h2 class="reveal">The rituals</h2>
+<div class="grid g3">
+<div class="card reveal"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=1400&q=80&auto=format&fit=crop" alt="Seasonal bowl"><div class="pad"><span class="tag">Thursdays</span><h3 style="margin:10px 0">Peasant Thursdays</h3><p>A humble, generous set supper inspired by old-world peasant cooking — beans, greens, grains, good bread. Sample price <span class="price">$24</span> per person.</p></div></div>
+<div class="card reveal"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1400&q=80&auto=format&fit=crop" alt="Cafe table"><div class="pad"><span class="tag">Fridays</span><h3 style="margin:10px 0">Friday Take Home Dinner</h3><p>A complete family-style dinner to take home and finish in minutes. Reserve by Thursday noon. Sample price <span class="price">$58</span> for two.</p></div></div>
+<div class="card reveal"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400&q=80&auto=format&fit=crop" alt="Coffee cup"><div class="pad"><span class="tag">Daily</span><h3 style="margin:10px 0">Morning Coffee &amp; Bakes</h3><p>Espresso, filter coffee and whatever came out of the oven. Sample prices from <span class="price">$4.50</span>.</p></div></div>
+</div></div></section>
+<section id="menu"><div class="wrap"><p class="eyebrow reveal">Sample menu</p><h2 class="reveal">From the counter</h2>
+<div class="grid g2"><div class="reveal">
+<div class="menurow"><div>Market Vegetable Scramble<small>seasonal greens, herbs, sourdough</small></div><span class="price">$16</span></div>
+<div class="menurow"><div>Lion Grain Bowl<small>ancient grains, roasted vegetables, tahini</small></div><span class="price">$15</span></div>
+<div class="menurow"><div>Chilaquiles Verde<small>eggs, salsa verde, crema, cotija</small></div><span class="price">$17</span></div>
+<div class="menurow"><div>House Granola &amp; Yogurt<small>market fruit, honey</small></div><span class="price">$12</span></div></div>
+<div class="reveal">
+<div class="menurow"><div>Espresso / Cortado<small>single-origin rotation</small></div><span class="price">$4.50</span></div>
+<div class="menurow"><div>Golden Latte<small>turmeric, ginger, oat milk</small></div><span class="price">$6</span></div>
+<div class="menurow"><div>Peasant Thursday Supper<small>weekly set menu, Thursdays only</small></div><span class="price">$24</span></div>
+<div class="menurow"><div>Friday Take Home Dinner<small>for two, reserve ahead</small></div><span class="price">$58</span></div></div></div>
+<p style="opacity:.6;margin-top:14px">Demo concept — sample menu and prices.</p></div></section>
+<section id="book" style="background:var(--soft)"><div class="wrap grid g2" style="align-items:start">
+<div class="reveal"><p class="eyebrow">Reservations</p><h2>Book the ritual.</h2><p>Choose a seating, pick a time, done. In the live version this connects to the café's real table plan and sends an SMS confirmation.</p></div>
+<div class="book reveal"><h3 style="font-size:28px">Reserve a table</h3>
+<div class="demo-note">Demo concept — sample booking flow. No real reservation is made.</div>
+<div id="bk-form"><label>Seating</label><div class="choices" data-k="what"><button type="button" class="choice">Breakfast (2 guests)</button><button type="button" class="choice">Lunch (2 guests)</button><button type="button" class="choice">Peasant Thursday (2)</button><button type="button" class="choice">Friday Take Home Dinner</button></div>
+<label>Date</label><input type="date" id="bk-date">
+<label>Time</label><div class="choices" data-k="time"><button type="button" class="choice">8:00 AM</button><button type="button" class="choice">9:30 AM</button><button type="button" class="choice">11:00 AM</button><button type="button" class="choice">12:30 PM</button><button type="button" class="choice">5:30 PM</button><button type="button" class="choice">7:00 PM</button></div>
+<label>Your name</label><input id="bk-name" placeholder="Full name">
+<button class="btn" onclick="confirmBooking('LLC')">Confirm reservation</button></div>
+<div class="success" id="bk-success"></div></div>
+</div></section>
+<section id="visit"><div class="wrap grid g3">
+<div class="reveal"><h3>Visit</h3><p>San Diego, California<br>(demo address placeholder)</p></div>
+<div class="reveal"><h3>Hours</h3><p>Mon–Fri 7am–3pm<br>Thu supper from 5:30pm<br>Sat–Sun 8am–3pm</p></div>
+<div class="reveal"><h3>Good to know</h3><p>Walk-ins welcome at the counter. Friday Take Home Dinner is reservation-only.</p></div>
+</div></section>
+<footer><div class="wrap"><p style="font-family:var(--display);font-size:26px">Little Lion Cafe</p>
+<p style="opacity:.75;margin-top:10px">Demo concept by Muhammad Ammar Amjad — sample data. Prices, menus and availability shown are illustrative only.</p></div></footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+let sel={};
+document.querySelectorAll('.choices').forEach(g=>{g.querySelectorAll('.choice').forEach(c=>c.onclick=()=>{g.querySelectorAll('.choice').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');sel[g.dataset.k]=c.textContent.trim()})});
+function confirmBooking(prefix){const name=document.getElementById('bk-name').value.trim()||'Guest';const date=document.getElementById('bk-date').value;if(!sel.what||!sel.time||!date){alert('Please choose an option, a date and a time slot.');return}
+const ref=prefix+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+document.getElementById('bk-form').style.display='none';const s=document.getElementById('bk-success');s.style.display='block';
+s.innerHTML='<div class="tick">✓</div><h3>Request received, '+name+'!</h3><p>'+sel.what+' · '+date+' · '+sel.time+'</p><p><strong>Reference: '+ref+'</strong></p><p style="opacity:.65">Demo concept — this is a sample flow, no real reservation was made.</p>'}
+</script></body></html>
