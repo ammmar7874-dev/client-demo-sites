@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (71)
+## Live demos (97)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -103,3 +103,29 @@ Live apps: [Halal Bites](https://play.google.com/store/apps/details?id=com.halal
 ## License
 
 MIT — see [LICENSE](LICENSE).
+| Ottawa Bike Café | Ottawa, Canada | [ottawa-bike-cafe-ottawa.vercel.app](https://ottawa-bike-cafe-ottawa.vercel.app) | [`ottawa-bike-cafe-ottawa/`](ottawa-bike-cafe-ottawa/index.html) |
+| Anemone Dining | Halifax, Canada | [anemone-dining-halifax.vercel.app](https://anemone-dining-halifax.vercel.app) | [`anemone-dining-halifax/`](anemone-dining-halifax/index.html) |
+| Bella Cuba | Miami Beach, USA | [bella-cuba-miami-beach.vercel.app](https://bella-cuba-miami-beach.vercel.app) | [`bella-cuba-miami-beach/`](bella-cuba-miami-beach/index.html) |
+| Botanical Nail and Skin Studio | New Orleans, USA | [botanical-nail-skin-new-orleans.vercel.app](https://botanical-nail-skin-new-orleans.vercel.app) | [`botanical-nail-skin-new-orleans/`](botanical-nail-skin-new-orleans/index.html) |
+| Cafe Tehran | Ottawa, Canada | [cafe-tehran-ottawa.vercel.app](https://cafe-tehran-ottawa.vercel.app) | [`cafe-tehran-ottawa/`](cafe-tehran-ottawa/index.html) |
+| Jino's Thai Cafe | Leeds, United Kingdom | [jinos-thai-cafe-leeds.vercel.app](https://jinos-thai-cafe-leeds.vercel.app) | [`jinos-thai-cafe-leeds/`](jinos-thai-cafe-leeds/index.html) |
+| The Egg Cafe | Liverpool, United Kingdom | [the-egg-cafe-liverpool.vercel.app](https://the-egg-cafe-liverpool.vercel.app) | [`the-egg-cafe-liverpool/`](the-egg-cafe-liverpool/index.html) |
+| The Art of Tea | Manchester, United Kingdom | [the-art-of-tea-manchester.vercel.app](https://the-art-of-tea-manchester.vercel.app) | [`the-art-of-tea-manchester/`](the-art-of-tea-manchester/index.html) |
+| Güdlift Gym | Manchester, United Kingdom | [gudlift-gym-manchester.vercel.app](https://gudlift-gym-manchester.vercel.app) | [`gudlift-gym-manchester/`](gudlift-gym-manchester/index.html) |
+| Laurel Restaurant | Dublin, Ireland | [laurel-restaurant-dublin.vercel.app](https://laurel-restaurant-dublin.vercel.app) | [`laurel-restaurant-dublin/`](laurel-restaurant-dublin/index.html) |
+| Taberna La Fragua de Vulcano | Madrid, Spain | [taberna-la-fragua-de-vulcano-madrid.vercel.app](https://taberna-la-fragua-de-vulcano-madrid.vercel.app) | [`taberna-la-fragua-de-vulcano-madrid/`](taberna-la-fragua-de-vulcano-madrid/index.html) |
+| Mammò Trastevere | Rome, Italy | [mammo-trastevere-rome.vercel.app](https://mammo-trastevere-rome.vercel.app) | [`mammo-trastevere-rome/`](mammo-trastevere-rome/index.html) |
+| Flawless cph | Copenhagen, Denmark | [flawless-cph-copenhagen.vercel.app](https://flawless-cph-copenhagen.vercel.app) | [`flawless-cph-copenhagen/`](flawless-cph-copenhagen/index.html) |
+| Le Poulbot | Paris, France | [le-poulbot-paris.vercel.app](https://le-poulbot-paris.vercel.app) | [`le-poulbot-paris/`](le-poulbot-paris/index.html) |
+| Crème de la Crème | Vienna, Austria | [creme-de-la-creme-vienna.vercel.app](https://creme-de-la-creme-vienna.vercel.app) | [`creme-de-la-creme-vienna/`](creme-de-la-creme-vienna/index.html) |
+| Ohana Beach Cafe | Cape Town, South Africa | [ohana-beach-cafe-cape-town.vercel.app](https://ohana-beach-cafe-cape-town.vercel.app) | [`ohana-beach-cafe-cape-town/`](ohana-beach-cafe-cape-town/index.html) |
+| Mirae Beauty Lounge | Kuwait City, Kuwait | [mirae-beauty-lounge-kuwait-city.vercel.app](https://mirae-beauty-lounge-kuwait-city.vercel.app) | [`mirae-beauty-lounge-kuwait-city/`](mirae-beauty-lounge-kuwait-city/index.html) |
+| Eden Salon & Spa | Kuwait City, Kuwait | [eden-salon-spa-kuwait-city.vercel.app](https://eden-salon-spa-kuwait-city.vercel.app) | [`eden-salon-spa-kuwait-city/`](eden-salon-spa-kuwait-city/index.html) |
+| Grand Tourist Hotel | Muscat, Oman | [grand-tourist-hotel-muscat.vercel.app](https://grand-tourist-hotel-muscat.vercel.app) | [`grand-tourist-hotel-muscat/`](grand-tourist-hotel-muscat/index.html) |
+| Jesh & Mikh Dental Clinic | Dubai, UAE | [jesh-and-mikh-dental-dubai.vercel.app](https://jesh-and-mikh-dental-dubai.vercel.app) | [`jesh-and-mikh-dental-dubai/`](jesh-and-mikh-dental-dubai/index.html) |
+| St Blaise | Sydney, Australia | [st-blaise-sydney.vercel.app](https://st-blaise-sydney.vercel.app) | [`st-blaise-sydney/`](st-blaise-sydney/index.html) |
+| K Concept Hair & Skin | Melbourne, Australia | [k-concept-melbourne.vercel.app](https://k-concept-melbourne.vercel.app) | [`k-concept-melbourne/`](k-concept-melbourne/index.html) |
+| Ruang Temu Café | Kuala Lumpur, Malaysia | [ruang-temu-kuala-lumpur.vercel.app](https://ruang-temu-kuala-lumpur.vercel.app) | [`ruang-temu-kuala-lumpur/`](ruang-temu-kuala-lumpur/index.html) |
+| Ngói Spa | Ho Chi Minh City, Vietnam | [ngoi-spa-ho-chi-minh-city.vercel.app](https://ngoi-spa-ho-chi-minh-city.vercel.app) | [`ngoi-spa-ho-chi-minh-city/`](ngoi-spa-ho-chi-minh-city/index.html) |
+| The Finishing Touch | Wellington, New Zealand | [the-finishing-touch-wellington.vercel.app](https://the-finishing-touch-wellington.vercel.app) | [`the-finishing-touch-wellington/`](the-finishing-touch-wellington/index.html) |
+| Café Café | Kuala Lumpur, Malaysia | [cafe-cafe-kuala-lumpur.vercel.app](https://cafe-cafe-kuala-lumpur.vercel.app) | [`cafe-cafe-kuala-lumpur/`](cafe-cafe-kuala-lumpur/index.html) |
