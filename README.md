@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (97)
+## Live demos (125)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -88,6 +88,35 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 - Niche sections: menus, treatments & pricing, suites & booking estimates, class schedules, loyalty cards
 - A phone-mockup booking-app section where an app fits the business
 - Mobile-responsive, nothing clipped on small screens
+
+| Ansley Midtown Dental | Atlanta, USA | [ansley-midtown-dental-atlanta.vercel.app](https://ansley-midtown-dental-atlanta.vercel.app) | [`ansley-midtown-dental-atlanta/`](ansley-midtown-dental-atlanta/index.html) |
+| Tiffany Hair Salon Atlanta | Atlanta, USA | [tiffany-hair-salon-atlanta.vercel.app](https://tiffany-hair-salon-atlanta.vercel.app) | [`tiffany-hair-salon-atlanta/`](tiffany-hair-salon-atlanta/index.html) |
+| Kalan Restaurant & Catering Services | Winnipeg, Canada | [kalan-restaurant-winnipeg.vercel.app](https://kalan-restaurant-winnipeg.vercel.app) | [`kalan-restaurant-winnipeg/`](kalan-restaurant-winnipeg/index.html) |
+| Gino's Deli Stop N Buy | San Antonio, Texas, USA | [ginos-deli-stop-n-buy-san-antonio.vercel.app](https://ginos-deli-stop-n-buy-san-antonio.vercel.app) | [`ginos-deli-stop-n-buy-san-antonio/`](ginos-deli-stop-n-buy-san-antonio/index.html) |
+| The Bayou Kitchen | Portland, Maine, USA | [the-bayou-kitchen-portland-maine.vercel.app](https://the-bayou-kitchen-portland-maine.vercel.app) | [`the-bayou-kitchen-portland-maine/`](the-bayou-kitchen-portland-maine/index.html) |
+| Park Guest House | Inverness, Scotland, UK | [park-guest-house-inverness.vercel.app](https://park-guest-house-inverness.vercel.app) | [`park-guest-house-inverness/`](park-guest-house-inverness/index.html) |
+| Birdhouse Tea Bar & Kitchen | Sheffield, England, UK | [birdhouse-tea-sheffield.vercel.app](https://birdhouse-tea-sheffield.vercel.app) | [`birdhouse-tea-sheffield/`](birdhouse-tea-sheffield/index.html) |
+| Calvo Loco Tapas Bar | Exeter, England, UK | [calvo-loco-exeter.vercel.app](https://calvo-loco-exeter.vercel.app) | [`calvo-loco-exeter/`](calvo-loco-exeter/index.html) |
+| The Dispensary Coffee House + Eatery | Newcastle upon Tyne, England, UK | [the-dispensary-newcastle.vercel.app](https://the-dispensary-newcastle.vercel.app) | [`the-dispensary-newcastle/`](the-dispensary-newcastle/index.html) |
+| Old Town Dental Care | Aberdeen, Scotland, UK | [old-town-dental-aberdeen.vercel.app](https://old-town-dental-aberdeen.vercel.app) | [`old-town-dental-aberdeen/`](old-town-dental-aberdeen/index.html) |
+| Linen Hall Cafe | Belfast, Northern Ireland, UK | [linen-hall-cafe-belfast.vercel.app](https://linen-hall-cafe-belfast.vercel.app) | [`linen-hall-cafe-belfast/`](linen-hall-cafe-belfast/index.html) |
+| Gran Delicato | Helsinki, Finland | [gran-delicato-helsinki.vercel.app](https://gran-delicato-helsinki.vercel.app) | [`gran-delicato-helsinki/`](gran-delicato-helsinki/index.html) |
+| Chez Stephy | Brussels (Saint-Gilles), Belgium | [chez-stephy-brussels.vercel.app](https://chez-stephy-brussels.vercel.app) | [`chez-stephy-brussels/`](chez-stephy-brussels/index.html) |
+| Café Loki (Kaffi Loki) | Reykjavik, Iceland | [cafe-loki-reykjavik.vercel.app](https://cafe-loki-reykjavik.vercel.app) | [`cafe-loki-reykjavik/`](cafe-loki-reykjavik/index.html) |
+| Beyrouth Kitchen | Lyon (Vieux Lyon), France | [beyrouth-kitchen-lyon.vercel.app](https://beyrouth-kitchen-lyon.vercel.app) | [`beyrouth-kitchen-lyon/`](beyrouth-kitchen-lyon/index.html) |
+| L'Altro Mondo | Brussels, Belgium | [laltro-mondo-brussels.vercel.app](https://laltro-mondo-brussels.vercel.app) | [`laltro-mondo-brussels/`](laltro-mondo-brussels/index.html) |
+| Cozy Vibes Restaurant & Café | Riyadh, Saudi Arabia | [cozy-vibes-riyadh.vercel.app](https://cozy-vibes-riyadh.vercel.app) | [`cozy-vibes-riyadh/`](cozy-vibes-riyadh/index.html) |
+| Bangkok Town Restaurant | Sharjah, UAE | [bangkok-town-sharjah.vercel.app](https://bangkok-town-sharjah.vercel.app) | [`bangkok-town-sharjah/`](bangkok-town-sharjah/index.html) |
+| Louna Restaurant Medina | Marrakech, Morocco | [louna-restaurant-medina-marrakech.vercel.app](https://louna-restaurant-medina-marrakech.vercel.app) | [`louna-restaurant-medina-marrakech/`](louna-restaurant-medina-marrakech/index.html) |
+| Beauty Clinic Flávia Melo | São Paulo, Brazil | [beauty-clinic-flavia-melo-mooca.vercel.app](https://beauty-clinic-flavia-melo-mooca.vercel.app) | [`beauty-clinic-flavia-melo-mooca/`](beauty-clinic-flavia-melo-mooca/index.html) |
+| O'DENT CLINIC | Lima, Peru | [odent-clinic-miraflores.vercel.app](https://odent-clinic-miraflores.vercel.app) | [`odent-clinic-miraflores/`](odent-clinic-miraflores/index.html) |
+| Tasse Cafe | Dunedin, New Zealand | [tasse-cafe-dunedin.vercel.app](https://tasse-cafe-dunedin.vercel.app) | [`tasse-cafe-dunedin/`](tasse-cafe-dunedin/index.html) |
+| Baking Kedi 貓嘰咕 | Taipei, Taiwan | [baking-kedi-taipei.vercel.app](https://baking-kedi-taipei.vercel.app) | [`baking-kedi-taipei/`](baking-kedi-taipei/index.html) |
+| Sfumato Hair | Hobart, Australia | [sfumato-hair-salon-hobart.vercel.app](https://sfumato-hair-salon-hobart.vercel.app) | [`sfumato-hair-salon-hobart/`](sfumato-hair-salon-hobart/index.html) |
+| Wickedbodz Boxing Gym | Gold Coast (Surfers Paradise), Australia | [wickedbodz-gold-coast.vercel.app](https://wickedbodz-gold-coast.vercel.app) | [`wickedbodz-gold-coast/`](wickedbodz-gold-coast/index.html) |
+| Governor's Cafe | Dunedin, New Zealand | [governors-cafe-dunedin.vercel.app](https://governors-cafe-dunedin.vercel.app) | [`governors-cafe-dunedin/`](governors-cafe-dunedin/index.html) |
+| LC Esthetics | Portland, Maine, USA | [lc-esthetics-portland-maine.vercel.app](https://lc-esthetics-portland-maine.vercel.app) | [`lc-esthetics-portland-maine/`](lc-esthetics-portland-maine/index.html) |
+| Wolf & Co | Cairns, Australia | [wolf-and-co-cairns.vercel.app](https://wolf-and-co-cairns.vercel.app) | [`wolf-and-co-cairns/`](wolf-and-co-cairns/index.html) |
 
 ## Tech
 
