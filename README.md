@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (125)
+## Live demos (153)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -158,3 +158,31 @@ MIT — see [LICENSE](LICENSE).
 | Ngói Spa | Ho Chi Minh City, Vietnam | [ngoi-spa-ho-chi-minh-city.vercel.app](https://ngoi-spa-ho-chi-minh-city.vercel.app) | [`ngoi-spa-ho-chi-minh-city/`](ngoi-spa-ho-chi-minh-city/index.html) |
 | The Finishing Touch | Wellington, New Zealand | [the-finishing-touch-wellington.vercel.app](https://the-finishing-touch-wellington.vercel.app) | [`the-finishing-touch-wellington/`](the-finishing-touch-wellington/index.html) |
 | Café Café | Kuala Lumpur, Malaysia | [cafe-cafe-kuala-lumpur.vercel.app](https://cafe-cafe-kuala-lumpur.vercel.app) | [`cafe-cafe-kuala-lumpur/`](cafe-cafe-kuala-lumpur/index.html) |
+| Astoria Cafe | Charlotte, USA | [astoria-cafe-charlotte.vercel.app](https://astoria-cafe-charlotte.vercel.app) | [`astoria-cafe-charlotte/`](astoria-cafe-charlotte/index.html) |
+| Experience This Hair Salon & Barber Shop | Nashville, USA | [experience-this-hair-nashville.vercel.app](https://experience-this-hair-nashville.vercel.app) | [`experience-this-hair-nashville/`](experience-this-hair-nashville/index.html) |
+| Convivial Cafe and Bakery | Vancouver, Canada | [convivial-cafe-vancouver.vercel.app](https://convivial-cafe-vancouver.vercel.app) | [`convivial-cafe-vancouver/`](convivial-cafe-vancouver/index.html) |
+| Fine Art International Hair & Day Spa | Nashville, USA | [fine-art-hair-nashville.vercel.app](https://fine-art-hair-nashville.vercel.app) | [`fine-art-hair-nashville/`](fine-art-hair-nashville/index.html) |
+| City Limits Bakery & Cafe | Nashville, USA | [city-limits-bakery-nashville.vercel.app](https://city-limits-bakery-nashville.vercel.app) | [`city-limits-bakery-nashville/`](city-limits-bakery-nashville/index.html) |
+| The Street Cafe | Norwich, England, UK | [street-cafe-norwich-demo.vercel.app](https://street-cafe-norwich-demo.vercel.app) | [`street-cafe-norwich-demo/`](street-cafe-norwich-demo/index.html) |
+| Wild Beans | Kinvara, Co. Galway, Ireland | [wild-beans-kinvara.vercel.app](https://wild-beans-kinvara.vercel.app) | [`wild-beans-kinvara/`](wild-beans-kinvara/index.html) |
+| Bracken's Bakery | Cork, Ireland | [brackens-bakery-cork.vercel.app](https://brackens-bakery-cork.vercel.app) | [`brackens-bakery-cork/`](brackens-bakery-cork/index.html) |
+| Jacob's Bakery and Cafe | Brighton, England, UK | [jacobs-bakery-brighton.vercel.app](https://jacobs-bakery-brighton.vercel.app) | [`jacobs-bakery-brighton/`](jacobs-bakery-brighton/index.html) |
+| Phoenix Gym | Norwich, England, UK | [phoenix-gym-norwich.vercel.app](https://phoenix-gym-norwich.vercel.app) | [`phoenix-gym-norwich/`](phoenix-gym-norwich/index.html) |
+| Barna Village Dental | Barna, Co. Galway, Ireland | [barna-village-dental-galway.vercel.app](https://barna-village-dental-galway.vercel.app) | [`barna-village-dental-galway/`](barna-village-dental-galway/index.html) |
+| Milkwood | Pontcanna, Cardiff, Wales, UK | [milkwood-cardiff.vercel.app](https://milkwood-cardiff.vercel.app) | [`milkwood-cardiff/`](milkwood-cardiff/index.html) |
+| RUIVO'S Restaurante & Bar | Matosinhos, Portugal | [ruivos-restaurante-bar-matosinhos.vercel.app](https://ruivos-restaurante-bar-matosinhos.vercel.app) | [`ruivos-restaurante-bar-matosinhos/`](ruivos-restaurante-bar-matosinhos/index.html) |
+| Lagoa Azul | Almada, Portugal | [lagoa-azul-almada.vercel.app](https://lagoa-azul-almada.vercel.app) | [`lagoa-azul-almada/`](lagoa-azul-almada/index.html) |
+| Café Grande | Mödling, Austria | [cafe-grande-modling.vercel.app](https://cafe-grande-modling.vercel.app) | [`cafe-grande-modling/`](cafe-grande-modling/index.html) |
+| Jedermann | Budapest, Hungary | [jedermann-budapest.vercel.app](https://jedermann-budapest.vercel.app) | [`jedermann-budapest/`](jedermann-budapest/index.html) |
+| Balcón Gastrobar | Getafe, Spain | [balcon-gastrobar-getafe.vercel.app](https://balcon-gastrobar-getafe.vercel.app) | [`balcon-gastrobar-getafe/`](balcon-gastrobar-getafe/index.html) |
+| Dolores Restaurante | Bogotá, Colombia | [dolores-bogota.vercel.app](https://dolores-bogota.vercel.app) | [`dolores-bogota/`](dolores-bogota/index.html) |
+| La Chipería | Tigre, Buenos Aires, Argentina | [la-chiperia-tigre.vercel.app](https://la-chiperia-tigre.vercel.app) | [`la-chiperia-tigre/`](la-chiperia-tigre/index.html) |
+| Charly's Bakery | Cape Town, South Africa | [charlys-bakery-cape-town.vercel.app](https://charlys-bakery-cape-town.vercel.app) | [`charlys-bakery-cape-town/`](charlys-bakery-cape-town/index.html) |
+| Hey Dental | JLT, Dubai, UAE | [hey-dental-jlt.vercel.app](https://hey-dental-jlt.vercel.app) | [`hey-dental-jlt/`](hey-dental-jlt/index.html) |
+| Lit & Scott | Stanmore, Sydney, Australia | [lit-and-scott-stanmore.vercel.app](https://lit-and-scott-stanmore.vercel.app) | [`lit-and-scott-stanmore/`](lit-and-scott-stanmore/index.html) |
+| Hair Lounge Leederville | Leederville, Perth, Australia | [hair-lounge-leederville.vercel.app](https://hair-lounge-leederville.vercel.app) | [`hair-lounge-leederville/`](hair-lounge-leederville/index.html) |
+| Fusion Cafe | Ponsonby, Auckland, New Zealand | [fusion-cafe-ponsonby.vercel.app](https://fusion-cafe-ponsonby.vercel.app) | [`fusion-cafe-ponsonby/`](fusion-cafe-ponsonby/index.html) |
+| Taman Hati Studio & Cafe | SS2, Petaling Jaya, Malaysia | [taman-hati-ss2.vercel.app](https://taman-hati-ss2.vercel.app) | [`taman-hati-ss2/`](taman-hati-ss2/index.html) |
+| CORE Yoga & Barre Academy | Kwun Tong, Hong Kong | [core-yoga-kwun-tong.vercel.app](https://core-yoga-kwun-tong.vercel.app) | [`core-yoga-kwun-tong/`](core-yoga-kwun-tong/index.html) |
+| Crema and Cream | Aspley, Brisbane, Australia | [crema-and-cream-aspley.vercel.app](https://crema-and-cream-aspley.vercel.app) | [`crema-and-cream-aspley/`](crema-and-cream-aspley/index.html) |
+| Pine Tree Gallery Spa | Thonglor, Bangkok, Thailand | [pine-tree-gallery-spa.vercel.app](https://pine-tree-gallery-spa.vercel.app) | [`pine-tree-gallery-spa/`](pine-tree-gallery-spa/index.html) |
