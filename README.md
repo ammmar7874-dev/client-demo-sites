@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (153)
+## Live demos (182)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -186,3 +186,32 @@ MIT — see [LICENSE](LICENSE).
 | CORE Yoga & Barre Academy | Kwun Tong, Hong Kong | [core-yoga-kwun-tong.vercel.app](https://core-yoga-kwun-tong.vercel.app) | [`core-yoga-kwun-tong/`](core-yoga-kwun-tong/index.html) |
 | Crema and Cream | Aspley, Brisbane, Australia | [crema-and-cream-aspley.vercel.app](https://crema-and-cream-aspley.vercel.app) | [`crema-and-cream-aspley/`](crema-and-cream-aspley/index.html) |
 | Pine Tree Gallery Spa | Thonglor, Bangkok, Thailand | [pine-tree-gallery-spa.vercel.app](https://pine-tree-gallery-spa.vercel.app) | [`pine-tree-gallery-spa/`](pine-tree-gallery-spa/index.html) |
+| Sweets by Millie | Louisville, KY, USA | [sweets-by-millie-louisville.vercel.app](https://sweets-by-millie-louisville.vercel.app/) | [`sweets-by-millie-louisville/`](sweets-by-millie-louisville/index.html) |
+| Wicked Cakes of Savannah | Savannah, GA, USA | [wicked-cakes-savannah.vercel.app](https://wicked-cakes-savannah.vercel.app/) | [`wicked-cakes-savannah/`](wicked-cakes-savannah/index.html) |
+| Terry Rae Salon | Las Vegas, NV, USA | [terry-rae-salon-las-vegas.vercel.app](https://terry-rae-salon-las-vegas.vercel.app/) | [`terry-rae-salon-las-vegas/`](terry-rae-salon-las-vegas/index.html) |
+| Cafe Weekend | Boston, MA, USA | [cafe-weekend-boston.vercel.app](https://cafe-weekend-boston.vercel.app/) | [`cafe-weekend-boston/`](cafe-weekend-boston/index.html) |
+| A Baker's Wife's Pastry Shop | Minneapolis, MN, USA | [bakers-wife-minneapolis.vercel.app](https://bakers-wife-minneapolis.vercel.app/) | [`bakers-wife-minneapolis/`](bakers-wife-minneapolis/index.html) |
+| Sweet Castle Bakery | Edmonton, AB, Canada | [sweet-castle-bakery-edmonton.vercel.app](https://sweet-castle-bakery-edmonton.vercel.app/) | [`sweet-castle-bakery-edmonton/`](sweet-castle-bakery-edmonton/index.html) |
+| Baxter Baristas | Coventry, England, UK | [sweets-by-millie-louisville.vercel.app/baxter-baristas-coventry](https://sweets-by-millie-louisville.vercel.app/baxter-baristas-coventry/) | [`baxter-baristas-coventry/`](baxter-baristas-coventry/index.html) |
+| Moments Café | Plymouth, England, UK | [sweets-by-millie-louisville.vercel.app/moments-cafe-plymouth](https://sweets-by-millie-louisville.vercel.app/moments-cafe-plymouth/) | [`moments-cafe-plymouth/`](moments-cafe-plymouth/index.html) |
+| Café Elm | Gloucester, England, UK | [sweets-by-millie-louisville.vercel.app/cafe-elm-gloucester](https://sweets-by-millie-louisville.vercel.app/cafe-elm-gloucester/) | [`cafe-elm-gloucester/`](cafe-elm-gloucester/index.html) |
+| The Lounge Hair & Beauty | Milton Keynes, England, UK | [sweets-by-millie-louisville.vercel.app/lounge-hair-beauty-milton-keynes](https://sweets-by-millie-louisville.vercel.app/lounge-hair-beauty-milton-keynes/) | [`lounge-hair-beauty-milton-keynes/`](lounge-hair-beauty-milton-keynes/index.html) |
+| Marlowe's Restaurant | Canterbury, England, UK | [sweets-by-millie-louisville.vercel.app/marlowes-restaurant-canterbury](https://sweets-by-millie-louisville.vercel.app/marlowes-restaurant-canterbury/) | [`marlowes-restaurant-canterbury/`](marlowes-restaurant-canterbury/index.html) |
+| The Old Weavers Restaurant | Canterbury, England, UK | [sweets-by-millie-louisville.vercel.app/old-weavers-canterbury](https://sweets-by-millie-louisville.vercel.app/old-weavers-canterbury/) | [`old-weavers-canterbury/`](old-weavers-canterbury/index.html) |
+| Emilia's Familiencafé | Hamburg, Germany | [emilias-familiencafe-hamburg.vercel.app](https://emilias-familiencafe-hamburg.vercel.app/) | [`emilias-familiencafe-hamburg/`](emilias-familiencafe-hamburg/index.html) |
+| Cucina e Caffe Blau | Barcelona, Spain | [sweets-by-millie-louisville.vercel.app/cucina-blau-barcelona](https://sweets-by-millie-louisville.vercel.app/cucina-blau-barcelona/) | [`cucina-blau-barcelona/`](cucina-blau-barcelona/index.html) |
+| Café Schmitz | Cologne, Germany | [sweets-by-millie-louisville.vercel.app/cafe-schmitz-cologne](https://sweets-by-millie-louisville.vercel.app/cafe-schmitz-cologne/) | [`cafe-schmitz-cologne/`](cafe-schmitz-cologne/index.html) |
+| Ahlströms Konditori | Gothenburg, Sweden | [ahlstroms-konditori-gothenburg.vercel.app](https://ahlstroms-konditori-gothenburg.vercel.app/) | [`ahlstroms-konditori-gothenburg/`](ahlstroms-konditori-gothenburg/index.html) |
+| De 7 Schaken | Antwerp, Belgium | [sweets-by-millie-louisville.vercel.app/de-7-schaken-antwerp](https://sweets-by-millie-louisville.vercel.app/de-7-schaken-antwerp/) | [`de-7-schaken-antwerp/`](de-7-schaken-antwerp/index.html) |
+| Pizzeria Foculus | Ljubljana, Slovenia | [sweets-by-millie-louisville.vercel.app/pizzeria-foculus-ljubljana](https://sweets-by-millie-louisville.vercel.app/pizzeria-foculus-ljubljana/) | [`pizzeria-foculus-ljubljana/`](pizzeria-foculus-ljubljana/index.html) |
+| ONION CAFE & RESTAURANT | Üsküdar, Istanbul, Türkiye | [sweets-by-millie-louisville.vercel.app/onion-cafe-istanbul](https://sweets-by-millie-louisville.vercel.app/onion-cafe-istanbul/) | [`onion-cafe-istanbul/`](onion-cafe-istanbul/index.html) |
+| Tania's Healing Hands | Durban North, South Africa | [sweets-by-millie-louisville.vercel.app/tanias-healing-hands-durban](https://sweets-by-millie-louisville.vercel.app/tanias-healing-hands-durban/) | [`tanias-healing-hands-durban/`](tanias-healing-hands-durban/index.html) |
+| CrossFit Queenswood | Pretoria, South Africa | [sweets-by-millie-louisville.vercel.app/crossfit-queenswood-pretoria](https://sweets-by-millie-louisville.vercel.app/crossfit-queenswood-pretoria/) | [`crossfit-queenswood-pretoria/`](crossfit-queenswood-pretoria/index.html) |
+| Green Bean Cafe | Kampala, Uganda | [sweets-by-millie-louisville.vercel.app/green-bean-cafe-kampala](https://sweets-by-millie-louisville.vercel.app/green-bean-cafe-kampala/) | [`green-bean-cafe-kampala/`](green-bean-cafe-kampala/index.html) |
+| Untitled Cafe | Geelong, Australia | [sweets-by-millie-louisville.vercel.app/untitled-cafe-geelong](https://sweets-by-millie-louisville.vercel.app/untitled-cafe-geelong/) | [`untitled-cafe-geelong/`](untitled-cafe-geelong/index.html) |
+| Artisan Rotorua | Rotorua, New Zealand | [sweets-by-millie-louisville.vercel.app/artisan-rotorua](https://sweets-by-millie-louisville.vercel.app/artisan-rotorua/) | [`artisan-rotorua/`](artisan-rotorua/index.html) |
+| Le Café de Paris | Rotorua, New Zealand | [le-cafe-de-paris-rotorua.vercel.app](https://le-cafe-de-paris-rotorua.vercel.app/) | [`le-cafe-de-paris-rotorua/`](le-cafe-de-paris-rotorua/index.html) |
+| Southside Cafe Bistro | Kuching, Malaysia | [sweets-by-millie-louisville.vercel.app/southside-cafe-kuching](https://sweets-by-millie-louisville.vercel.app/southside-cafe-kuching/) | [`southside-cafe-kuching/`](southside-cafe-kuching/index.html) |
+| Ubud Traditional Spa | Ubud, Bali, Indonesia | [sweets-by-millie-louisville.vercel.app/ubud-traditional-spa](https://sweets-by-millie-louisville.vercel.app/ubud-traditional-spa/) | [`ubud-traditional-spa/`](ubud-traditional-spa/index.html) |
+| Aloha Dental | Johor Bahru, Malaysia | [aloha-dental-johor-bahru.vercel.app](https://aloha-dental-johor-bahru.vercel.app/) | [`aloha-dental-johor-bahru/`](aloha-dental-johor-bahru/index.html) |
+| Moko Beauty Studio | Philadelphia, PA, USA | [sweets-by-millie-louisville.vercel.app/moko-beauty-philadelphia](https://sweets-by-millie-louisville.vercel.app/moko-beauty-philadelphia/) | [`moko-beauty-philadelphia/`](moko-beauty-philadelphia/index.html) |
