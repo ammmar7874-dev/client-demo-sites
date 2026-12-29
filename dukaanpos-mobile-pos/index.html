@@ -120,6 +120,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .shop-row b{font-size:16.5px;display:block}.shop-row small{color:#a9c8b8;font-weight:700;font-size:12.5px}
 .sync{margin-left:auto;display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);padding:7px 12px;border-radius:999px;font-size:12px;font-weight:800;position:relative;z-index:1}
 .sync i{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 1.8s infinite}
+.demo-pill{background:var(--marigold);color:#231a02;font-size:10.5px;font-weight:900;letter-spacing:.12em;padding:4px 9px;border-radius:999px;position:relative;z-index:1}
 .hero-num{position:relative;z-index:1;margin-top:18px}
 .hero-num small{color:#a9c8b8;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
 .hero-num .big{font-family:"JetBrains Mono",monospace;font-weight:800;font-size:43px;letter-spacing:-.03em;line-height:1.12}
@@ -252,6 +253,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .mix-row .fill{height:100%;border-radius:8px;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
 @media(max-width:980px){.hero-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.price-grid{grid-template-columns:1fr}.nav{display:none}}
 @media(max-width:560px){.bento{grid-template-columns:1fr}.b-wide{grid-column:span 1}.hero{padding-top:36px}section{padding:52px 0}.cta{padding:38px 24px}.price-card{padding:28px}.float-chip{display:none}.proof{gap:18px}}
+/* MOBILE: sirf app, landing nahi — installed native app jaisa full-screen */
+@media(max-width:640px){
+html,body{height:100%;overflow:hidden}
+body{background:#f7f4ee}
+.demo-bar,.topbar,.marquee,body>section,body>footer,.try-hint,.float-chip{display:none!important}
+.hero{padding:0;height:100dvh;overflow:visible}
+.hero::before{display:none}
+.hero .wrap{max-width:none;padding:0}
+.hero-grid{display:block;height:100dvh}
+.hero-grid>div:first-child{display:none}
+.phone-zone{display:block;height:100dvh}
+.phone-wrap{height:100%}
+.phone{width:100%;height:100svh;height:100dvh;border-radius:0;padding:0;background:#f7f4ee;box-shadow:none;transition:none}
+.notch{display:none}
+.screen{border-radius:0;height:100%}
+.app-head{padding:calc(env(safe-area-inset-top,0px) + 20px) 20px 20px}
+.app-body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 122px);-webkit-overflow-scrolling:touch}
+.bottomnav{left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px)}
+.cart-bar{bottom:calc(env(safe-area-inset-bottom,0px) + 100px)}
+.sheet{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 28px)}
+.toast{bottom:calc(env(safe-area-inset-bottom,0px) + 186px)}
+}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style></head><body>
 <div class="demo-bar">DEMO — sample data ke sath. <b>Neeche phone asal mein chalta hai</b>, tap karke khud check karein.</div>
@@ -441,7 +464,7 @@ const titles={home:'',sell:'',scan:'',stock:'',report:''};
 $('#appRoot').innerHTML=`
 <header class="app-head"><div class="shop-row">
 <span class="avatar">A</span><span><b>Ahmed General Store</b><small>Lahore · Demo dukaan</small></span>
-<span class="sync"><i></i>Synced</span></div>
+<span class="demo-pill">DEMO</span><span class="sync"><i></i>Synced</span></div>
 <div class="hero-num"><small>Aaj ki sale</small><div class="big" id="heroNum">Rs 0</div><span class="delta">▲ Kal se 12% zyada</span></div></header>
 <main class="app-body" id="appBody">
 <section class="view ${view==='home'?'active':''}">${view==='home'?homeHTML():''}</section>

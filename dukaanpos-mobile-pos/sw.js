@@ -1,5 +1,5 @@
 /* DukaanPOS demo service worker — cache-first for the app shell */
-var CACHE = "dukaanpos-demo-v2";
+var CACHE = "dukaanpos-demo-v3";
 var ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function (event) {
