@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DukaanPOS — Mobile POS for Pakistani Retail | Demo</title>
+<meta name="description" content="DukaanPOS: billing, barcode scanner, stock and reports — sab kuch aap ke mobile par. Demo with sample data.">
+<meta name="theme-color" content="#064e3b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#064e3b;--green2:#047857;--mint:#d1fae5;--amber:#f59e0b;--ink:#0f172a;--muted:#64748b;--bg:#f6f7f4;--card:#fff;--line:#e5e7eb;--red:#dc2626}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.demo-bar{background:#111827;color:#fde68a;text-align:center;font-size:13px;font-weight:600;padding:9px 14px}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(246,247,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.02em}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;display:grid;place-items:center;font-size:19px}
+.logo span{color:var(--green2)}
+.nav{display:flex;gap:22px;font-size:14px;font-weight:600;color:#334155}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;border-radius:14px;padding:13px 20px;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:#22c55e;color:#052e16;box-shadow:0 10px 24px rgba(34,197,94,.35)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.hero{padding:44px 0 30px;background:radial-gradient(900px 480px at 85% -10%,#a7f3d0 0,transparent 55%),radial-gradient(700px 420px at -10% 20%,#fde68a 0,transparent 50%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:start}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:var(--mint);color:var(--green);font-weight:800;font-size:12.5px;padding:7px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.03;letter-spacing:-.035em;font-weight:900;margin:18px 0 16px}
+h1 em{font-style:normal;color:var(--green2)}
+.lead{font-size:18px;line-height:1.6;color:#475569;max-width:560px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:#475569}
+.trust b{color:var(--green2)}
+.hero-photo{margin-top:28px;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(15,23,42,.18);position:relative}
+.hero-photo img{width:100%;height:250px;object-fit:cover}
+.hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(6,78,59,.92);color:#fff;font-size:13px;font-weight:700;padding:9px 13px;border-radius:12px}
+/* ===== iPhone frame ===== */
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.phone{width:min(392px,94vw);background:#111;border-radius:54px;padding:11px;box-shadow:0 40px 80px rgba(15,23,42,.35),inset 0 0 0 2px #333;position:relative}
+.phone:before{content:"";position:absolute;right:-3px;top:150px;width:3px;height:84px;background:#333;border-radius:3px}
+.phone:after{content:"";position:absolute;left:-3px;top:130px;width:3px;height:52px;background:#333;border-radius:3px;box-shadow:0 64px 0 #333}
+.screen-wrap{background:#f8fafc;border-radius:44px;overflow:hidden;height:min(800px,86vh);min-height:620px;display:flex;flex-direction:column;position:relative}
+.notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:104px;height:26px;background:#111;border-radius:999px;z-index:30}
+.statusbar{display:flex;justify-content:space-between;align-items:center;padding:12px 24px 4px;font-size:13px;font-weight:700;z-index:20}
+.statusbar .icons{font-size:11px;letter-spacing:2px}
+.app-head{padding:8px 18px 10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.app-head h2{font-size:19px;letter-spacing:-.02em}
+.app-head p{font-size:12px;color:var(--muted);font-weight:600}
+.sync{display:inline-flex;align-items:center;gap:6px;background:var(--mint);color:var(--green);font-size:11px;font-weight:800;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.sync i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.demo-chip{margin:0 18px 8px;background:#fef3c7;color:#92400e;font-size:11.5px;font-weight:800;text-align:center;padding:7px;border-radius:10px}
+.screens{flex:1;overflow:hidden;position:relative}
+.screen{display:none;height:100%;overflow-y:auto;padding:6px 16px 96px;scrollbar-width:none}
+.screen::-webkit-scrollbar{display:none}
+.screen.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.tabbar{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(17,24,39,.96);border-radius:24px;display:grid;grid-template-columns:repeat(6,1fr);padding:8px 4px;z-index:25;box-shadow:0 16px 34px rgba(0,0,0,.3)}
+.tab{background:none;border:0;color:#94a3b8;font:inherit;font-size:9.5px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;border-radius:16px;cursor:pointer;position:relative}
+.tab .ic{font-size:18px;line-height:1}
+.tab.active{color:#fff;background:rgba(255,255,255,.1)}
+.tab .badge{position:absolute;top:0;right:8px;background:var(--amber);color:#111;font-size:9px;font-weight:900;min-width:16px;height:16px;border-radius:999px;display:grid;place-items:center;padding:0 4px}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:8px 0 14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px}
+.stat.hero-stat{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border:0;grid-column:span 2}
+.stat small{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;opacity:.75}
+.stat b{display:block;font-size:23px;letter-spacing:-.02em;margin-top:4px}
+.stat span{font-size:12px;font-weight:600;opacity:.8}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.panel h3{font-size:15px;margin-bottom:4px}
+.panel .sub{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:12px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:110px;padding-top:8px}
+.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.bar{width:100%;max-width:30px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#34d399,var(--green2));min-height:5px;transition:height .5s ease}
+.bar.today{background:linear-gradient(180deg,#fbbf24,var(--amber))}
+.bar-col label{font-size:10px;font-weight:800;color:var(--muted)}
+.row-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f1f5f9;font-size:13.5px}
+.row-item:last-child{border-bottom:0}
+.row-item b{font-size:13.5px}
+.row-item small{display:block;color:var(--muted);font-weight:600;font-size:11.5px}
+.pill{font-size:10.5px;font-weight:900;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.pill.low{background:#fee2e2;color:var(--red)}
+.pill.ok{background:var(--mint);color:var(--green)}
+.search{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;font:inherit;font-size:14px;outline:none}
+.search:focus{border-color:var(--green2)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;color:#475569}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff}
+.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:18px;padding:11px;cursor:pointer;text-align:left;font:inherit;transition:transform .12s,border-color .12s;width:100%}
+.prod:active{transform:scale(.97);border-color:var(--green2)}
+.prod img{width:100%;height:64px;object-fit:cover;border-radius:12px;margin-bottom:9px}
+.prod b{font-size:13px;line-height:1.3;display:block;min-height:34px}
+.prod .bc{font-family:"JetBrains Mono",monospace;font-size:10px;color:var(--muted)}
+.prod .pr{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.prod .pr b{font-size:14.5px;color:var(--green);min-height:0}
+.prod .stk{font-size:10.5px;font-weight:800;color:var(--muted)}
+.prod .stk.low{color:var(--red)}
+.cart-bar{position:absolute;left:14px;right:14px;bottom:86px;background:var(--green);color:#fff;border-radius:18px;padding:14px 16px;display:none;justify-content:space-between;align-items:center;z-index:24;box-shadow:0 16px 32px rgba(6,78,59,.4);cursor:pointer;border:0;font:inherit;width:calc(100% - 28px)}
+.cart-bar.show{display:flex}
+.cart-bar b{font-size:15px}
+.cart-bar span{font-size:12px;opacity:.85;font-weight:700;display:block;text-align:left}
+.drawer{position:absolute;inset:0;background:rgba(15,23,42,.55);z-index:40;display:none;align-items:flex-end}
+.drawer.open{display:flex}
+.drawer-sheet{background:#fff;width:100%;max-height:88%;overflow-y:auto;border-radius:28px 28px 0 0;padding:20px 18px 26px;animation:up .28s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.drawer-sheet h3{font-size:18px;margin-bottom:4px}
+.grab{width:44px;height:5px;background:#e2e8f0;border-radius:99px;margin:0 auto 14px}
+.cart-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #f1f5f9}
+.cart-row .info{flex:1;min-width:0}
+.cart-row b{font-size:13.5px;display:block}
+.cart-row small{color:var(--muted);font-weight:600;font-size:11.5px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:28px;height:28px;border-radius:9px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:900;cursor:pointer}
+.qty b{min-width:18px;text-align:center}
+.totals{margin:14px 0;font-size:14px}
+.totals div{display:flex;justify-content:space-between;padding:5px 0;font-weight:600;color:#475569}
+.totals .grand{font-size:18px;font-weight:900;color:var(--ink);border-top:1.5px dashed var(--line);margin-top:6px;padding-top:11px}
+.field{margin:11px 0}
+.field label{font-size:12px;font-weight:800;color:#475569;display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.field input,.field select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;font-size:14px;background:#fff;outline:none}
+.field input:focus,.field select:focus{border-color:var(--green2)}
+.switch-row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;font-weight:700;font-size:14px}
+.switch{width:50px;height:29px;border-radius:999px;background:#cbd5e1;border:0;position:relative;cursor:pointer;flex:0 0 auto}
+.switch:after{content:"";position:absolute;top:3px;left:3px;width:23px;height:23px;background:#fff;border-radius:50%;transition:left .2s;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.switch.on{background:var(--green2)}
+.switch.on:after{left:24px}
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:8px 0 14px}
+.pay{border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:12px;font:inherit;font-weight:800;font-size:13.5px;cursor:pointer;text-align:left}
+.pay small{display:block;font-weight:600;color:var(--muted);font-size:11px;margin-top:2px}
+.pay.active{border-color:var(--green2);background:#ecfdf5;color:var(--green)}
+.big-btn{width:100%;background:var(--green);color:#fff;border:0;border-radius:16px;padding:16px;font:inherit;font-size:16px;font-weight:900;cursor:pointer}
+.big-btn:active{transform:scale(.985)}
+.big-btn.amber{background:var(--amber);color:#451a03}
+.ghost-btn{width:100%;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer;margin-top:10px}
+.scan-box{position:relative;border-radius:24px;overflow:hidden;background:#0b1220;height:330px;margin:8px 0 14px}
+.scan-box img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.scan-frame{position:absolute;inset:52px 34px;border:2px solid rgba(255,255,255,.25);border-radius:20px}
+.corner{position:absolute;width:34px;height:34px;border:4px solid #34d399}
+.c-tl{top:-2px;left:-2px;border-right:0;border-bottom:0;border-radius:18px 0 0 0}
+.c-tr{top:-2px;right:-2px;border-left:0;border-bottom:0;border-radius:0 18px 0 0}
+.c-bl{bottom:-2px;left:-2px;border-right:0;border-top:0;border-radius:0 0 0 18px}
+.c-br{bottom:-2px;right:-2px;border-left:0;border-top:0;border-radius:0 0 18px 0}
+.laser{position:absolute;left:40px;right:40px;height:3px;background:#f43f5e;border-radius:99px;box-shadow:0 0 18px 4px rgba(244,63,94,.8);animation:laser 2.2s ease-in-out infinite alternate}
+@keyframes laser{from{top:66px}to{top:262px}}
+.scan-hint{position:absolute;left:0;right:0;bottom:16px;text-align:center;color:#fff;font-size:12.5px;font-weight:700;text-shadow:0 2px 8px #000}
+.beep{position:absolute;inset:0;background:rgba(52,211,153,.35);opacity:0;pointer-events:none;display:grid;place-items:center}
+.beep.show{animation:beepA .7s ease}
+.beep span{background:#052e16;color:#6ee7b7;font-weight:900;padding:12px 20px;border-radius:14px;font-size:16px}
+@keyframes beepA{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.receipt{background:#fff;border-radius:6px;padding:22px 18px;font-family:"JetBrains Mono",monospace;font-size:12.5px;box-shadow:0 14px 34px rgba(15,23,42,.14);position:relative;margin:10px 2px 16px}
+.receipt:before,.receipt:after{content:"";position:absolute;left:0;right:0;height:10px;background:radial-gradient(circle at 8px -3px,transparent 7px,#fff 7.5px);background-size:16px 10px}
+.receipt:before{top:-9px;transform:rotate(180deg)}
+.receipt:after{bottom:-9px}
+.receipt h3{text-align:center;font-size:17px}
+.receipt .c{text-align:center;color:#475569}
+.receipt hr{border:0;border-top:1.5px dashed #cbd5e1;margin:12px 0}
+.receipt .r{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.receipt .r.grand{font-size:15px;font-weight:700}
+.barcode{text-align:center;font-size:30px;letter-spacing:3px;margin-top:10px}
+.mix-bar{height:10px;background:#f1f5f9;border-radius:99px;overflow:hidden;margin:5px 0 12px}
+.mix-fill{height:100%;border-radius:99px;background:var(--green2)}
+.mix-label{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
+.toast{position:absolute;left:50%;bottom:96px;transform:translate(-50%,16px);background:#111827;color:#fff;font-size:13px;font-weight:700;padding:12px 18px;border-radius:14px;z-index:60;opacity:0;pointer-events:none;transition:.3s;max-width:88%;text-align:center;box-shadow:0 16px 32px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.phone-note{font-size:13px;color:var(--muted);font-weight:600;text-align:center;max-width:360px}
+section{padding:64px 0}
+.sec-head{max-width:680px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-height:1.12;margin:14px 0 12px}
+.sec-head p{color:#475569;font-size:16.5px;line-height:1.6}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.feat img{width:100%;height:160px;object-fit:cover}
+.feat .pad{padding:20px}
+.feat h3{font-size:17px;margin-bottom:8px}
+.feat p{color:#475569;font-size:14.5px;line-height:1.6}
+.feat ul{list-style:none;margin-top:12px;font-size:13.5px;font-weight:600;color:#334155}
+.feat li{padding:4px 0}
+.feat li:before{content:"✓ ";color:var(--green2);font-weight:900}
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.who div{background:var(--green);color:#fff;border-radius:20px;padding:22px}
+.who b{font-size:17px;display:block;margin-bottom:6px}
+.who p{font-size:13.5px;opacity:.85;line-height:1.55}
+.pricing{background:#0b1220;color:#fff;border-radius:36px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.pricing h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-height:1.12;margin-bottom:14px}
+.pricing p{color:#cbd5e1;line-height:1.65}
+.price-card{background:#fff;color:var(--ink);border-radius:26px;padding:28px}
+.price-card small{font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-size:11.5px}
+.price{font-size:40px;font-weight:900;letter-spacing:-.03em;margin:6px 0}
+.price span{font-size:15px;color:var(--muted);font-weight:700}
+.price-card ul{list-style:none;margin:18px 0;font-size:14.5px;font-weight:600}
+.price-card li{padding:6px 0;border-bottom:1px solid #f1f5f9}
+.price-card li:before{content:"✓ ";color:var(--green2);font-weight:900}
+.fine{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-size:16px}
+.faq p{color:#475569;line-height:1.65;margin-top:10px;font-size:15px}
+.final-cta{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-radius:36px;padding:52px 36px;text-align:center}
+.final-cta h2{font-size:clamp(28px,4.4vw,42px);letter-spacing:-.03em;margin-bottom:14px}
+.final-cta p{opacity:.9;max-width:560px;margin:0 auto 26px;line-height:1.65}
+footer{padding:34px 0 44px;color:var(--muted);font-size:13.5px;font-weight:600}
+.foot-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr}
+  .who{grid-template-columns:1fr 1fr}
+  .pricing{grid-template-columns:1fr;padding:32px 22px}
+  .nav{display:none}
+  section{padding:44px 0}
+}
+@media(max-width:480px){
+  .who{grid-template-columns:1fr}
+  .hero{padding-top:28px}
+  .screen-wrap{min-height:600px}
+  .topbar .btn{padding:10px 14px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo — sample data. Yeh demo hai, asal dukaan ka data nahi. Prices aur products sirf misaal ke liye hain.</div>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="#"><span class="logo-mark">▦</span>Dukaan<span>POS</span></a>
+    <nav class="nav">
+      <a href="#demo">Live Demo</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">Sawal Jawab</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/923165915989?text=Assalamualaikum!%20Mujhe%20DukaanPOS%20demo%20dekhna%20hai." target="_blank" rel="noopener">WhatsApp par baat karein</a>
+  </div>
+</header>
+
+<div class="hero" id="demo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">📱 Mobile POS · Scanner mobile mein</span>
+      <h1>Aap ki dukaan ka <em>poora system</em>, sirf mobile par.</h1>
+      <p class="lead">Billing, barcode scanner, stock aur roz ki report — kiryana, pharmacy, garments ya electronics, sab ke liye. Mehnga computer aur alag scanner khareedne ki zaroorat nahi. Neeche wala phone asal mein chalta hai — tap kar ke khud try karein.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/923165915989?text=Assalamualaikum!%20Mujhe%20DukaanPOS%20demo%20dekhna%20hai." target="_blank" rel="noopener">💬 WhatsApp par demo mangein</a>
+        <a class="btn btn-ghost" href="#pricing">Price dekhein</a>
+      </div>
+      <div class="trust">
+        <span><b>✓</b> Cash · JazzCash · Easypaisa · Card</span>
+        <span><b>✓</b> GST bill</span>
+        <span><b>✓</b> Low-stock alert</span>
+        <span><b>✓</b> Roz ki report</span>
+      </div>
+      <figure class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1100&q=80" alt="Pakistani style grocery / kiryana store shelves">
+        <figcaption>Kiryana se electronics tak — har dukaan ke liye</figcaption>
+      </figure>
+    </div>
+
+    <div class="phone-col">
+      <div class="phone" aria-label="DukaanPOS live demo app">
+        <div class="screen-wrap">
+          <div class="notch"></div>
+          <div class="statusbar"><span id="clock">--:--</span><span class="icons">▂▄▆ ▰▰▰</span></div>
+          <div class="app-head">
+            <div><h2 id="shopNameHead">Ahmed Kiryana Store</h2><p id="shopMetaHead">Johar Town, Lahore</p></div>
+            <span class="sync"><i></i>Synced</span>
+          </div>
+          <div class="demo-chip">DEMO — SAMPLE DATA · Asal data nahi hai</div>
+
+          <div class="screens">
+            <!-- DASHBOARD -->
+            <div class="screen active" id="scr-dashboard">
+              <div class="stat-grid">
+                <div class="stat hero-stat"><small>Aaj ki sale (Today)</small><b id="statSales">PKR 0</b><span id="statSalesSub">0 bills aaj</span></div>
+                <div class="stat"><small>Orders</small><b id="statOrders">0</b><span>aaj ke bills</span></div>
+                <div class="stat"><small>Avg. bill</small><b id="statAvg">PKR 0</b><span>per customer</span></div>
+                <div class="stat"><small>Low stock</small><b id="statLow" style="color:var(--red)">0</b><span>items khatam honay walay</span></div>
+                <div class="stat"><small>Total products</small><b id="statProducts">0</b><span>stock mein</span></div>
+              </div>
+              <div class="panel">
+                <h3>Pichlay 7 din ki sale</h3><p class="sub">Sample data — aaj ki sale checkout ke baad khud update hoti hai</p>
+                <div class="bars" id="dashBars"></div>
+              </div>
+              <div class="panel">
+                <h3>⚠ Low stock — jald mangwayein</h3><p class="sub">5 ya us se kam bachi hui items</p>
+                <div id="dashLowList"></div>
+              </div>
+              <button class="big-btn" onclick="goTab('pos')">🧾 Naya bill banayein →</button>
+            </div>
+
+            <!-- POS -->
+            <div class="screen" id="scr-pos">
+              <input class="search" id="posSearch" type="search" placeholder="🔍 Product search karein… (e.g. Tapal, Panadol)">
+              <div class="chips" id="catChips"></div>
+              <div class="prod-grid" id="prodGrid"></div>
+              <p style="text-align:center;color:var(--muted);font-size:12px;font-weight:600;margin-top:16px">Product par tap karein — cart mein add ho jayega</p>
+            </div>
+
+            <!-- SCANNER -->
+            <div class="screen" id="scr-scan">
+              <div class="scan-box">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Store shelf being scanned">
+                <div class="scan-frame"><span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span></div>
+                <div class="laser"></div>
+                <div class="beep" id="beepFx"><span>♪ BEEP!</span></div>
+                <div class="scan-hint">Barcode ko frame ke andar rakhein</div>
+              </div>
+              <div class="panel">
+                <h3>Camera scanner — mobile hi scanner hai</h3>
+                <p class="sub">Asal app mein phone ka camera barcode parhta hai. Is demo mein button dabayein, har dafa ek product scan ho kar cart mein add hoga.</p>
+                <div id="lastScan" style="font-size:13.5px;font-weight:700;color:var(--green);min-height:20px;margin-bottom:12px">Abhi kuch scan nahi hua</div>
+                <button class="big-btn amber" onclick="simulateScan()">📷 Simulate Scan</button>
+                <button class="ghost-btn" onclick="openCart()">🛒 Cart dekhein (<span id="scanCartCount">0</span> items)</button>
+              </div>
+            </div>
+
+            <!-- INVENTORY -->
+            <div class="screen" id="scr-stock">
+              <input class="search" id="stockSearch" type="search" placeholder="🔍 Stock search karein…">
+              <div style="height:12px"></div>
+              <div class="panel" style="padding:6px 16px"><div id="stockList"></div></div>
+              <div class="panel">
+                <h3>➕ Naya product add karein</h3><p class="sub">Add karte hi POS aur dashboard mein nazar ayega</p>
+                <div class="field"><label>Product name</label><input id="newName" placeholder="e.g. Ahmed Foods Atta 10kg"></div>
+                <div class="field"><label>Category</label>
+                  <select id="newCat"><option value="kiryana">Kiryana</option><option value="pharmacy">Pharmacy</option><option value="garments">Garments</option><option value="electronics">Electronics</option></select></div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+                  <div class="field"><label>Price (PKR)</label><input id="newPrice" type="number" min="1" placeholder="500"></div>
+                  <div class="field"><label>Stock qty</label><input id="newStock" type="number" min="0" placeholder="20"></div>
+                </div>
+                <button class="big-btn" onclick="addProduct()">Product add karein</button>
+              </div>
+            </div>
+
+            <!-- REPORTS -->
+            <div class="screen" id="scr-reports">
+              <div class="panel">
+                <h3>7 din ki sale report</h3><p class="sub">Sample data + aap ke demo bills</p>
+                <div class="bars" id="reportBars" style="height:140px"></div>
+                <div class="row-item"><span><b>7 din total</b></span><b id="reportTotal">PKR 0</b></div>
+                <div class="row-item"><span><b>Sab se best din</b></span><b id="reportBest">—</b></div>
+              </div>
+              <div class="panel">
+                <h3>🏆 Top products</h3><p class="sub">Sab se zyada bikne walay (demo sales shamil)</p>
+                <div id="topProducts"></div>
+              </div>
+              <div class="panel">
+                <h3>Payment mix</h3><p class="sub">Paisa kis tareeqay se aya</p>
+                <div id="payMix"></div>
+              </div>
+            </div>
+
+            <!-- SETTINGS -->
+            <div class="screen" id="scr-settings">
+              <div class="panel">
+                <h3>🏪 Shop profile</h3><p class="sub">Yeh naam bill (receipt) par print hota hai</p>
+                <div class="field"><label>Shop name</label><input id="setShop" value="Ahmed Kiryana Store"></div>
+                <div class="field"><label>Owner name</label><input id="setOwner" value="Ahmed Raza"></div>
+                <div class="field"><label>City / Area</label><input id="setCity" value="Johar Town, Lahore"></div>
+                <div class="field"><label>Phone / WhatsApp</label><input id="setPhone" value="0300 1234567"></div>
+                <div class="switch-row"><span>GST bill par lagayein (18%)</span><button class="switch on" id="setGst" onclick="toggleSettingGst(this)" aria-label="Toggle GST default"></button></div>
+                <button class="big-btn" onclick="saveSettings()">Save karein</button>
+              </div>
+              <div class="panel">
+                <h3>Demo data</h3><p class="sub">Demo aap ke phone/browser mein save hota hai (localStorage). Asal app mein data cloud par sync hota hai.</p>
+                <button class="ghost-btn" style="margin-top:0" onclick="resetDemo()">↺ Demo reset karein</button>
+              </div>
+              <p style="text-align:center;font-size:12px;color:var(--muted);font-weight:600">DukaanPOS Demo v1.0 · Sample data</p>
+            </div>
+
+            <!-- RECEIPT -->
+            <div class="screen" id="scr-receipt">
+              <div style="text-align:center;padding:8px 0 4px"><div style="font-size:44px">✅</div><h3 style="font-size:19px">Bill ban gaya!</h3><p style="color:var(--muted);font-size:13px;font-weight:600">Stock update ho gaya · Sale dashboard mein add ho gayi</p></div>
+              <div class="receipt" id="receiptBox"></div>
+              <button class="big-btn" onclick="goTab('pos')">🧾 Naya bill</button>
+              <a class="ghost-btn" style="display:block;text-align:center" id="receiptWa" href="https://wa.me/923165915989" target="_blank" rel="noopener">💬 Receipt WhatsApp par bhejein (demo)</a>
+              <button class="ghost-btn" onclick="window.print()">🖨 Print karein</button>
+            </div>
+          </div>
+
+          <button class="cart-bar" id="cartBar" onclick="openCart()">
+            <span><b id="cartBarCount">0 items</b><span>Cart dekhein →</span></span>
+            <b id="cartBarTotal">PKR 0</b>
+          </button>
+
+          <nav class="tabbar" id="tabbar">
+            <button class="tab active" data-tab="dashboard" onclick="goTab('dashboard')"><span class="ic">🏠</span>Home</button>
+            <button class="tab" data-tab="pos" onclick="goTab('pos')"><span class="ic">🧾</span>Billing</button>
+            <button class="tab" data-tab="scan" onclick="goTab('scan')"><span class="ic">📷</span>Scanner</button>
+            <button class="tab" data-tab="stock" onclick="goTab('stock')"><span class="ic">📦</span>Stock<span class="badge" id="lowBadge" style="display:none">0</span></button>
+            <button class="tab" data-tab="reports" onclick="goTab('reports')"><span class="ic">📊</span>Reports</button>
+            <button class="tab" data-tab="settings" onclick="goTab('settings')"><span class="ic">⚙️</span>Settings</button>
+          </nav>
+
+          <!-- CART DRAWER -->
+          <div class="drawer" id="cartDrawer" onclick="if(event.target===this)closeCart()">
+            <div class="drawer-sheet">
+              <div class="grab"></div>
+              <h3>🛒 Cart / Bill</h3>
+              <p style="color:var(--muted);font-size:12.5px;font-weight:600;margin-bottom:8px">Qty badlein, discount dein, payment chunein</p>
+              <div id="cartItems"></div>
+              <div class="field"><label>Discount (%)</label><input id="discountPct" type="number" min="0" max="100" value="0" oninput="renderCart()"></div>
+              <div class="switch-row"><span>GST lagayein (18%)</span><button class="switch on" id="gstSwitch" onclick="this.classList.toggle('on');renderCart()" aria-label="Toggle GST"></button></div>
+              <div class="totals" id="cartTotals"></div>
+              <label style="font-size:12px;font-weight:800;color:#475569;text-transform:uppercase;letter-spacing:.05em">Payment method</label>
+              <div class="pay-grid" id="payGrid">
+                <button class="pay active" data-pay="Cash" onclick="pickPay(this)">💵 Cash<small>Naqad</small></button>
+                <button class="pay" data-pay="JazzCash" onclick="pickPay(this)">📱 JazzCash<small>Mobile wallet</small></button>
+                <button class="pay" data-pay="Easypaisa" onclick="pickPay(this)">📲 Easypaisa<small>Mobile wallet</small></button>
+                <button class="pay" data-pay="Card" onclick="pickPay(this)">💳 Card<small>Debit / Credit</small></button>
+              </div>
+              <button class="big-btn" onclick="checkout()">✅ Checkout — Bill banayein</button>
+              <button class="ghost-btn" onclick="closeCart()">Wapas jayein</button>
+            </div>
+          </div>
+
+          <div class="toast" id="toast"></div>
+        </div>
+      </div>
+      <p class="phone-note">👆 Yeh phone sirf tasveer nahi — Billing, Scanner, Stock, Reports sab tap kar ke chalayein. Bill banayein, dashboard khud update hoga.</p>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Features</span>
+      <h2>Jo kaam roz hota hai, wohi asaan kar diya</h2>
+      <p>Register aur calculator ka zamana gaya. DukaanPOS aap ke mojooda Android phone par chalta hai — naya computer, mehnga scanner, kuch nahi chahiye.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="Customer paying at checkout">
+        <div class="pad"><h3>🧾 Tez billing, har payment</h3>
+        <p>Product tap karein ya barcode scan karein, bill tayyar. Discount aur GST khud hisaab ho jata hai.</p>
+        <ul><li>Cash, JazzCash, Easypaisa, Card</li><li>Discount + GST (18%) toggle</li><li>Print-style receipt, invoice number ke saath</li></ul></div>
+      </article>
+      <article class="feat">
+        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Grocery store shelves">
+        <div class="pad"><h3>📦 Stock kabhi khatam na ho</h3>
+        <p>Har sale par stock khud kam hota hai. Jo item khatam honay wali hai, pehle hi pata chal jata hai.</p>
+        <ul><li>Sale par auto stock minus</li><li>Low-stock alert (5 ya kam)</li><li>Naya product seconds mein add</li></ul></div>
+      </article>
+      <article class="feat">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="Garments retail store">
+        <div class="pad"><h3>📊 Roz ki report, saaf hisaab</h3>
+        <p>Din ke akhir mein register milane ki tension khatam. Sale, best products aur payment mix ek nazar mein.</p>
+        <ul><li>7 din ki sale chart</li><li>Top bikne walay products</li><li>Cash vs wallet vs card hisaab</li></ul></div>
+      </article>
+    </div>
+    <div style="height:18px"></div>
+    <div class="who">
+      <div><b>🛒 Kiryana / General Store</b><p>Atta, chawal, chai, doodh — roz ki tez billing aur stock alert.</p></div>
+      <div><b>💊 Pharmacy</b><p>Dawai ki price aur stock saaf record, expiry wali items par nazar.</p></div>
+      <div><b>👕 Garments</b><p>Kurta, lawn, jeans — size/price ke saath bill aur discount hisaab.</p></div>
+      <div><b>🔌 Electronics</b><p>Earbuds, charger, bulb — mehngi item ka record aur warranty bill.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="padding-top:0">
+  <div class="wrap">
+    <div class="pricing">
+      <div>
+        <span class="eyebrow">Pricing — saaf aur seedhi</span>
+        <h2>Koi chhupa charge nahi.<br>Jo likha hai, wohi hai.</h2>
+        <p>Ek dafa setup, phir mahina ki chhoti si fee. Setup mein aap ke products system mein daalna, staff ko sikhana aur pehla bill banwa kar dena shamil hai. Final price aap ki dukaan ke size aur zaroorat par depend karti hai — WhatsApp par baat kar ke confirm karein, koi majboori nahi.</p>
+        <div style="height:22px"></div>
+        <a class="btn btn-wa" href="https://wa.me/923165915989?text=Assalamualaikum!%20DukaanPOS%20ki%20price%20aur%20setup%20ki%20detail%20chahiye." target="_blank" rel="noopener">💬 WhatsApp par price confirm karein</a>
+      </div>
+      <div class="price-card">
+        <small>Starting from</small>
+        <div class="price">PKR 25,000 <span>one-time setup</span></div>
+        <div style="font-weight:800;color:var(--green2)">+ PKR 2,500 / month</div>
+        <ul>
+          <li>Mobile POS app (billing + scanner)</li>
+          <li>Stock aur low-stock alerts</li>
+          <li>Roz / haftay ki reports</li>
+          <li>Products setup + staff training</li>
+          <li>WhatsApp support</li>
+        </ul>
+        <a class="btn btn-dark" style="width:100%" href="https://wa.me/923165915989?text=Assalamualaikum!%20DukaanPOS%20lagwana%20hai.%20Detail%20bata%20dein." target="_blank" rel="noopener">Abhi baat karein →</a>
+        <p class="fine">Note: Yeh starting price hai. Badi dukaan, zyada counters ya khaas features par price mukhtalif ho sakti hai. Koi fake discount ya jhooti offer nahi — jo hai, saaf likha hai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Sawal Jawab · FAQ</span>
+      <h2>Aksar poochay janay walay sawal</h2>
+    </div>
+    <details><summary>Kya mujhe computer ya alag scanner khareedna parega?</summary><p>Nahi. DukaanPOS aap ke Android mobile par chalta hai aur mobile ka camera hi barcode scanner ban jata hai. Agar aap ke paas pehle se printer hai to receipt us par bhi nikal sakta hai, warna WhatsApp par receipt bhej sakte hain.</p></details>
+    <details><summary>JazzCash aur Easypaisa chalega?</summary><p>Ji haan. Bill banate waqt Cash, JazzCash, Easypaisa ya Card — jo payment aye, woh select karein. Report mein saaf pata chalta hai ke kitna paisa kis tareeqay se aya, taake din ke akhir mein hisaab milana asaan ho.</p></details>
+    <details><summary>Meri dukaan kiryana nahi, pharmacy / garments hai — chalega?</summary><p>Ji, bilkul. Demo mein hi chaar categories hain: kiryana, pharmacy, garments aur electronics. Setup ke waqt aap ke apne products, prices aur categories daal di jati hain.</p></details>
+    <details><summary>Internet na ho to kya hoga?</summary><p>Asal app is tarah banayi jati hai ke billing chalti rahe aur data baad mein sync ho jaye. Is web demo mein data aap ke browser mein save hota hai, is liye page band kar ke dobara kholein to bhi demo bills yaad rehte hain.</p></details>
+    <details><summary>Price final hai ya baad mein barhegi?</summary><p>Upar di gayi price starting price hai: setup PKR 25,000 one-time aur PKR 2,500/month se shuru. Aap ki dukaan ki zaroorat dekh kar final price pehle hi WhatsApp par saaf bata di jati hai — kaam shuru honay ke baad koi chhupa charge nahi lagta.</p></details>
+    <details><summary>Demo mein jo products aur prices hain, woh asal hain?</summary><p>Nahi — yeh sirf sample data hai taake aap system chala kar dekh saken. Asal setup mein aap ki dukaan ke asal products aur aap ki apni prices daali jati hain.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2>Pehle demo chalayein,<br>phir faisla karein.</h2>
+      <p>Upar wala phone asal mein chalta hai — bill banayein, scan karein, report dekhein. Pasand aye to WhatsApp par message karein, hum aap ki dukaan ke hisaab se setup kar dein ge.</p>
+      <a class="btn btn-wa" href="https://wa.me/923165915989?text=Assalamualaikum!%20Maine%20DukaanPOS%20demo%20chalaya%20hai.%20Meri%20dukaan%20ke%20liye%20detail%20chahiye." target="_blank" rel="noopener">💬 WhatsApp: 0316 5915989</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <span><b>DukaanPOS</b> · Mobile POS for Pakistani retail · Demo — sample data</span>
+    <span>Banaya gaya: Ammar Amjad, Flutter Developer, Lahore</span>
+  </div>
+</footer>
+
+<script>
+"use strict";
+/* ============ DukaanPOS demo — sample data, localStorage persistence ============ */
+var CAT = {
+  kiryana:    {label:"Kiryana",     img:"https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=70"},
+  pharmacy:   {label:"Pharmacy",    img:"https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=500&q=70"},
+  garments:   {label:"Garments",    img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=500&q=70"},
+  electronics:{label:"Electronics", img:"https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=500&q=70"}
+};
+function seedProducts(){
+  var rows = [
+    ["Tapal Danedar 950g","kiryana",1450,18,"896400100101"],
+    ["Olpers Milk 1L","kiryana",290,32,"896400100102"],
+    ["Shan Biryani Masala 50g","kiryana",120,45,"896400100103"],
+    ["National Ketchup 800g","kiryana",420,14,"896400100104"],
+    ["Dalda Cooking Oil 5L","kiryana",2850,7,"896400100105"],
+    ["Cheeni (Sugar) 1kg","kiryana",180,60,"896400100106"],
+    ["Basmati Rice 5kg","kiryana",2150,9,"896400100107"],
+    ["Surf Excel 1kg","kiryana",980,4,"896400100108"],
+    ["Panadol Extra (20 tabs)","pharmacy",180,40,"896400200201"],
+    ["Brufen 400mg (30 tabs)","pharmacy",220,25,"896400200202"],
+    ["ORS Sachet","pharmacy",60,80,"896400200203"],
+    ["Disprin (100 tabs)","pharmacy",150,3,"896400200204"],
+    ["Vitamin C 1000mg","pharmacy",650,12,"896400200205"],
+    ["Hand Sanitizer 250ml","pharmacy",250,20,"896400200206"],
+    ["Men's Kurta Cotton","garments",3499,11,"896400300301"],
+    ["Ladies Lawn 3-Piece","garments",4999,6,"896400300302"],
+    ["Kids T-Shirt","garments",1299,22,"896400300303"],
+    ["Jeans Slim Fit","garments",2999,8,"896400300304"],
+    ["Dupatta Chiffon","garments",899,5,"896400300305"],
+    ["Wireless Earbuds","electronics",4499,13,"896400400401"],
+    ["USB-C Cable 1m","electronics",699,35,"896400400402"],
+    ["Power Bank 10000mAh","electronics",3499,4,"896400400403"],
+    ["LED Bulb 12W","electronics",450,48,"896400400404"],
+    ["Mobile Charger 25W","electronics",1899,16,"896400400405"]
+  ];
+  return rows.map(function(r,i){return {id:i+1,name:r[0],cat:r[1],price:r[2],stock:r[3],barcode:r[4],sold:[42,65,38,21,17,58,24,19,73,31,49,26,12,15,9,7,14,8,11,16,28,10,33,18][i]||0};});
+}
+function seedState(){
+  return {
+    products: seedProducts(),
+    cart: {},                 /* productId -> qty */
+    week: [38200,41500,36900,44800,52300,61100,0], /* last = today, grows with demo bills */
+    todayBase: 27450, todayOrdersBase: 63,
+    demoSales: 0, demoOrders: 0,
+    invoiceSeq: 1042,
+    payments: {Cash:142300, JazzCash:48600, Easypaisa:39700, Card:31200},
+    shop: {name:"Ahmed Kiryana Store", owner:"Ahmed Raza", city:"Johar Town, Lahore", phone:"0300 1234567", gstDefault:true},
+    scanIdx: 0
+  };
+}
+var KEY = "dukaanpos_demo_v1";
+var S;
+try { S = JSON.parse(localStorage.getItem(KEY)) || seedState(); if(!S.products) S = seedState(); }
+catch(e){ S = seedState(); }
+var activeCat = "all", payMethod = "Cash", currentTab = "dashboard";
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
+function pkr(n){ return "PKR " + Math.round(n).toLocaleString("en-PK"); }
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function byId(id){ return S.products.find(function(p){return p.id===id;}); }
+function todaySales(){ return S.todayBase + S.demoSales; }
+function todayOrders(){ return S.todayOrdersBase + S.demoOrders; }
+function lowStock(){ return S.products.filter(function(p){return p.stock<=5;}); }
+function cartCount(){ return Object.values(S.cart).reduce(function(a,b){return a+b;},0); }
+function cartSubtotal(){ return Object.keys(S.cart).reduce(function(sum,id){var p=byId(+id);return p?sum+p.price*S.cart[id]:sum;},0); }
+
+var toastTimer;
+function toast(msg){
+  var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2400);
+}
+
+/* ---- clock ---- */
+function tickClock(){
+  var d=new Date(), h=d.getHours(), m=("0"+d.getMinutes()).slice(-2);
+  var ap=h>=12?"PM":"AM"; h=h%12||12;
+  document.getElementById("clock").textContent=h+":"+m+" "+ap;
+}
+setInterval(tickClock,1000); tickClock();
+
+/* ---- tabs ---- */
+function goTab(tab){
+  currentTab=tab;
+  document.querySelectorAll(".screen").forEach(function(s){s.classList.remove("active");});
+  document.getElementById("scr-"+tab).classList.add("active");
+  document.querySelectorAll(".tab").forEach(function(t){t.classList.toggle("active",t.dataset.tab===tab);});
+  updateCartBar();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+/* ---- render: dashboard + reports ---- */
+function weekData(){ var w=S.week.slice(); w[6]=todaySales(); return w; }
+function renderBars(elId){
+  var w=weekData(), max=Math.max.apply(null,w.concat([1]));
+  var days=["Jum","Haf","Itw","Pir","Man","Budh","Aaj"];
+  document.getElementById(elId).innerHTML=w.map(function(v,i){
+    return '<div class="bar-col"><div class="bar'+(i===6?" today":"")+'" style="height:'+Math.max(4,Math.round(v/max*82))+'px" title="'+pkr(v)+'"></div><label>'+days[i]+'</label></div>';
+  }).join("");
+}
+function renderDashboard(){
+  document.getElementById("statSales").textContent=pkr(todaySales());
+  document.getElementById("statSalesSub").textContent=todayOrders()+" bills aaj · demo bills: "+S.demoOrders;
+  document.getElementById("statOrders").textContent=todayOrders();
+  document.getElementById("statAvg").textContent=pkr(todayOrders()?todaySales()/todayOrders():0);
+  document.getElementById("statLow").textContent=lowStock().length;
+  document.getElementById("statProducts").textContent=S.products.length;
+  var badge=document.getElementById("lowBadge");
+  badge.style.display=lowStock().length?"grid":"none"; badge.textContent=lowStock().length;
+  renderBars("dashBars");
+  var low=lowStock().slice().sort(function(a,b){return a.stock-b.stock;});
+  document.getElementById("dashLowList").innerHTML = low.length ? low.map(function(p){
+    return '<div class="row-item"><span><b>'+esc(p.name)+'</b><small>'+CAT[p.cat].label+' · '+pkr(p.price)+'</small></span><span class="pill low">Sirf '+p.stock+' bache</span></div>';
+  }).join("") : '<p style="font-size:13px;color:var(--muted);font-weight:600">Sab stock theek hai 👍</p>';
+  document.getElementById("shopNameHead").textContent=S.shop.name;
+  document.getElementById("shopMetaHead").textContent=S.shop.city;
+}
+function renderReports(){
+  renderBars("reportBars");
+  var w=weekData(), total=w.reduce(function(a,b){return a+b;},0);
+  document.getElementById("reportTotal").textContent=pkr(total);
+  var days=["Jumerat","Hafta","Itwar","Peer","Mangal","Budh","Aaj"];
+  document.getElementById("reportBest").textContent=days[w.indexOf(Math.max.apply(null,w))];
+  var top=S.products.slice().sort(function(a,b){return b.sold-a.sold;}).slice(0,5);
+  document.getElementById("topProducts").innerHTML=top.map(function(p,i){
+    return '<div class="row-item"><span><b>'+(i+1)+'. '+esc(p.name)+'</b><small>'+CAT[p.cat].label+'</small></span><span class="pill ok">'+p.sold+' sold</span></div>';
+  }).join("");
+  var pm=S.payments, ptotal=Object.values(pm).reduce(function(a,b){return a+b;},0)||1;
+  var colors={Cash:"#047857",JazzCash:"#dc2626",Easypaisa:"#16a34a",Card:"#2563eb"};
+  document.getElementById("payMix").innerHTML=Object.keys(pm).map(function(k){
+    var pct=Math.round(pm[k]/ptotal*100);
+    return '<div class="mix-label"><span>'+k+'</span><span>'+pkr(pm[k])+' · '+pct+'%</span></div><div class="mix-bar"><div class="mix-fill" style="width:'+pct+'%;background:'+colors[k]+'"></div></div>';
+  }).join("");
+}
+
+/* ---- render: POS ---- */
+function renderChips(){
+  var cats=[["all","Sab (All)"]].concat(Object.keys(CAT).map(function(k){return [k,CAT[k].label];}));
+  document.getElementById("catChips").innerHTML=cats.map(function(c){
+    return '<button class="chip'+(activeCat===c[0]?" active":"")+'" onclick="setCat(\''+c[0]+'\')">'+c[1]+'</button>';
+  }).join("");
+}
+function setCat(c){ activeCat=c; renderChips(); renderProducts(); }
+function renderProducts(){
+  var q=(document.getElementById("posSearch").value||"").toLowerCase();
+  var list=S.products.filter(function(p){
+    return (activeCat==="all"||p.cat===activeCat) && (p.name.toLowerCase().indexOf(q)>-1 || p.barcode.indexOf(q)>-1);
+  });
+  document.getElementById("prodGrid").innerHTML = list.length ? list.map(function(p){
+    return '<button class="prod" onclick="addToCart('+p.id+')"><img src="'+CAT[p.cat].img+'" alt="'+esc(CAT[p.cat].label)+'" loading="lazy"><b>'+esc(p.name)+'</b><span class="bc">▦ '+p.barcode+'</span><span class="pr"><b>'+pkr(p.price)+'</b><span class="stk'+(p.stock<=5?" low":"")+'">'+(p.stock<=0?"Khatam!":"Stock "+p.stock)+'</span></span></button>';
+  }).join("") : '<p style="grid-column:span 2;text-align:center;color:var(--muted);font-weight:600;padding:24px 0">Koi product nahi mila</p>';
+}
+function addToCart(id, silent){
+  var p=byId(id); if(!p) return;
+  if(p.stock<=0){ toast("⚠ "+p.name+" stock mein khatam hai"); return; }
+  if((S.cart[id]||0)>=p.stock){ toast("⚠ Stock sirf "+p.stock+" hai"); return; }
+  S.cart[id]=(S.cart[id]||0)+1; save(); updateCartBar();
+  if(!silent) toast("✓ "+p.name+" cart mein add");
+}
+function updateCartBar(){
+  var n=cartCount(), bar=document.getElementById("cartBar");
+  bar.classList.toggle("show", n>0 && (currentTab==="pos"||currentTab==="scan"));
+  document.getElementById("cartBarCount").textContent=n+(n===1?" item":" items");
+  document.getElementById("cartBarTotal").textContent=pkr(cartSubtotal());
+  document.getElementById("scanCartCount").textContent=n;
+}
+
+/* ---- cart drawer ---- */
+function openCart(){ renderCart(); document.getElementById("cartDrawer").classList.add("open"); }
+function closeCart(){ document.getElementById("cartDrawer").classList.remove("open"); }
+function changeQty(id,delta){
+  var p=byId(id); if(!p) return;
+  var q=(S.cart[id]||0)+delta;
+  if(q>p.stock){ toast("⚠ Stock sirf "+p.stock+" hai"); return; }
+  if(q<=0) delete S.cart[id]; else S.cart[id]=q;
+  save(); renderCart(); updateCartBar();
+}
+function pickPay(btn){
+  payMethod=btn.dataset.pay;
+  document.querySelectorAll(".pay").forEach(function(b){b.classList.toggle("active",b===btn);});
+}
+function cartMath(){
+  var sub=cartSubtotal();
+  var pct=Math.min(100,Math.max(0,parseFloat(document.getElementById("discountPct").value)||0));
+  var disc=sub*pct/100;
+  var gstOn=document.getElementById("gstSwitch").classList.contains("on");
+  var gst=gstOn?(sub-disc)*0.18:0;
+  return {sub:sub,pct:pct,disc:disc,gst:gst,gstOn:gstOn,total:sub-disc+gst};
+}
+function renderCart(){
+  var ids=Object.keys(S.cart);
+  document.getElementById("cartItems").innerHTML = ids.length ? ids.map(function(id){
+    var p=byId(+id);
+    return '<div class="cart-row"><div class="info"><b>'+esc(p.name)+'</b><small>'+pkr(p.price)+' × '+S.cart[id]+' = '+pkr(p.price*S.cart[id])+'</small></div><div class="qty"><button onclick="changeQty('+p.id+',-1)">−</button><b>'+S.cart[id]+'</b><button onclick="changeQty('+p.id+',1)">+</button></div></div>';
+  }).join("") : '<p style="text-align:center;color:var(--muted);font-weight:600;padding:22px 0">Cart khaali hai — pehle product add karein</p>';
+  var m=cartMath();
+  document.getElementById("cartTotals").innerHTML=
+    '<div><span>Subtotal</span><span>'+pkr(m.sub)+'</span></div>'+
+    '<div><span>Discount ('+m.pct+'%)</span><span>− '+pkr(m.disc)+'</span></div>'+
+    '<div><span>GST (18%)'+(m.gstOn?"":" — off")+'</span><span>'+pkr(m.gst)+'</span></div>'+
+    '<div class="grand"><span>Total</span><span>'+pkr(m.total)+'</span></div>';
+}
+
+/* ---- checkout + receipt ---- */
+function checkout(){
+  var ids=Object.keys(S.cart);
+  if(!ids.length){ toast("⚠ Cart khaali hai"); return; }
+  var m=cartMath();
+  var inv="INV-"+(S.invoiceSeq++);
+  var lines=ids.map(function(id){ var p=byId(+id); return {name:p.name,qty:S.cart[id],price:p.price,amount:p.price*S.cart[id]}; });
+  ids.forEach(function(id){ var p=byId(+id); p.stock=Math.max(0,p.stock-S.cart[id]); p.sold+=S.cart[id]; });
+  S.demoSales+=m.total; S.demoOrders+=1;
+  S.payments[payMethod]=(S.payments[payMethod]||0)+m.total;
+  S.cart={}; save();
+  var now=new Date();
+  var dateStr=now.toLocaleDateString("en-PK",{day:"2-digit",month:"short",year:"numeric"})+" · "+now.toLocaleTimeString("en-PK",{hour:"numeric",minute:"2-digit"});
+  document.getElementById("receiptBox").innerHTML=
+    '<h3>'+esc(S.shop.name)+'</h3><p class="c">'+esc(S.shop.city)+'<br>'+esc(S.shop.phone)+'</p><hr>'+
+    '<div class="r"><span>Invoice</span><b>'+inv+'</b></div><div class="r"><span>Date</span><span>'+dateStr+'</span></div><div class="r"><span>Payment</span><b>'+payMethod+'</b></div><hr>'+
+    lines.map(function(l){return '<div class="r"><span>'+esc(l.name)+'<br><small>'+l.qty+' × '+pkr(l.price)+'</small></span><span>'+pkr(l.amount)+'</span></div>';}).join("")+
+    '<hr><div class="r"><span>Subtotal</span><span>'+pkr(m.sub)+'</span></div>'+
+    (m.disc?'<div class="r"><span>Discount '+m.pct+'%</span><span>− '+pkr(m.disc)+'</span></div>':"")+
+    (m.gstOn?'<div class="r"><span>GST 18%</span><span>'+pkr(m.gst)+'</span></div>':"")+
+    '<div class="r grand"><span>TOTAL</span><span>'+pkr(m.total)+'</span></div><hr>'+
+    '<p class="c">Shukriya! Phir zaroor aayein 🙏<br><small>Demo receipt — sample data</small></p><div class="barcode">▦▥▦▥▦▥▦</div>';
+  document.getElementById("receiptWa").href="https://wa.me/923165915989?text="+encodeURIComponent("Assalamualaikum! Mera demo bill "+inv+" total "+pkr(m.total)+" ("+payMethod+") ban gaya hai. DukaanPOS ki detail chahiye.");
+  closeCart(); renderAll(); goTab("receipt");
+  toast("✅ "+inv+" · "+pkr(m.total)+" · "+payMethod);
+}
+
+/* ---- scanner ---- */
+function simulateScan(){
+  var inStock=S.products.filter(function(p){return p.stock>0;});
+  if(!inStock.length){ toast("⚠ Sab stock khatam hai"); return; }
+  var p=inStock[S.scanIdx % inStock.length]; S.scanIdx++;
+  var fx=document.getElementById("beepFx");
+  fx.classList.remove("show"); void fx.offsetWidth; fx.classList.add("show");
+  if(navigator.vibrate) navigator.vibrate(60);
+  addToCart(p.id,true); save();
+  document.getElementById("lastScan").textContent="♪ Beep! "+p.name+" — "+pkr(p.price)+" · Barcode "+p.barcode+" · Cart mein add ✓";
+  toast("📷 Scan: "+p.name);
+  updateCartBar();
+}
+
+/* ---- inventory ---- */
+function renderStock(){
+  var q=(document.getElementById("stockSearch").value||"").toLowerCase();
+  var list=S.products.filter(function(p){return p.name.toLowerCase().indexOf(q)>-1;});
+  document.getElementById("stockList").innerHTML=list.map(function(p){
+    return '<div class="row-item"><span style="flex:1;min-width:0"><b>'+esc(p.name)+'</b><small>'+CAT[p.cat].label+' · '+pkr(p.price)+' · ▦ '+p.barcode+'</small></span>'+
+      (p.stock<=5?'<span class="pill low">Low</span>':"")+
+      '<span class="qty"><button onclick="adjustStock('+p.id+',-1)">−</button><b>'+p.stock+'</b><button onclick="adjustStock('+p.id+',1)">+</button></span></div>';
+  }).join("") || '<p style="padding:16px 0;color:var(--muted);font-weight:600;font-size:13px">Koi product nahi mila</p>';
+}
+function adjustStock(id,delta){
+  var p=byId(id); if(!p) return;
+  p.stock=Math.max(0,p.stock+delta); save(); renderAll();
+}
+function addProduct(){
+  var name=document.getElementById("newName").value.trim();
+  var price=parseFloat(document.getElementById("newPrice").value);
+  var stock=parseInt(document.getElementById("newStock").value,10);
+  var cat=document.getElementById("newCat").value;
+  if(!name||!(price>0)||isNaN(stock)||stock<0){ toast("⚠ Name, price aur stock sahi likhein"); return; }
+  var newId=Math.max.apply(null,S.products.map(function(p){return p.id;}).concat([0]))+1;
+  S.products.unshift({id:newId,name:name,cat:cat,price:price,stock:stock,barcode:"896400"+String(900000+newId),sold:0});
+  document.getElementById("newName").value="";document.getElementById("newPrice").value="";document.getElementById("newStock").value="";
+  save(); renderAll(); toast("✓ "+name+" add ho gaya");
+}
+
+/* ---- settings ---- */
+function toggleSettingGst(btn){ btn.classList.toggle("on"); }
+function saveSettings(){
+  S.shop.name=document.getElementById("setShop").value.trim()||S.shop.name;
+  S.shop.owner=document.getElementById("setOwner").value.trim();
+  S.shop.city=document.getElementById("setCity").value.trim();
+  S.shop.phone=document.getElementById("setPhone").value.trim();
+  S.shop.gstDefault=document.getElementById("setGst").classList.contains("on");
+  document.getElementById("gstSwitch").classList.toggle("on",S.shop.gstDefault);
+  save(); renderDashboard(); toast("✓ Shop profile save ho gaya");
+}
+function resetDemo(){
+  S=seedState(); save(); fillSettings(); renderAll(); goTab("dashboard");
+  toast("↺ Demo reset — fresh sample data");
+}
+function fillSettings(){
+  document.getElementById("setShop").value=S.shop.name;
+  document.getElementById("setOwner").value=S.shop.owner;
+  document.getElementById("setCity").value=S.shop.city;
+  document.getElementById("setPhone").value=S.shop.phone;
+  document.getElementById("setGst").classList.toggle("on",!!S.shop.gstDefault);
+  document.getElementById("gstSwitch").classList.toggle("on",!!S.shop.gstDefault);
+}
+
+function renderAll(){ renderDashboard(); renderChips(); renderProducts(); renderStock(); renderReports(); updateCartBar(); }
+document.getElementById("posSearch").addEventListener("input",renderProducts);
+document.getElementById("stockSearch").addEventListener("input",renderStock);
+fillSettings(); renderAll();
+
+/* ---- PWA service worker ---- */
+if("serviceWorker" in navigator && location.protocol.indexOf("http")===0){
+  navigator.serviceWorker.register("sw.js").catch(function(){});
+}
+</script>
+</body>
+</html>
