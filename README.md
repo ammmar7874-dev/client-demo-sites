@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (340)
+## Live demos (372)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -373,3 +373,35 @@ MIT — see [LICENSE](LICENSE).
 | Coffee Affair | Inverness | [ammmar7874-dev.github.io/client-demo-sites/coffee-affair-inverness](https://ammmar7874-dev.github.io/client-demo-sites/coffee-affair-inverness/) | [`coffee-affair-inverness/`](coffee-affair-inverness/index.html) |
 | Chutnej | Prague, Czechia | [ammmar7874-dev.github.io/client-demo-sites/chutnej-prague](https://ammmar7874-dev.github.io/client-demo-sites/chutnej-prague/) | [`chutnej-prague/`](chutnej-prague/index.html) |
 | Funki Hair | Johannesburg, South Africa | [ammmar7874-dev.github.io/client-demo-sites/funki-hair-johannesburg](https://ammmar7874-dev.github.io/client-demo-sites/funki-hair-johannesburg/) | [`funki-hair-johannesburg/`](funki-hair-johannesburg/index.html) |
+| Ivy Lane Dentistry | Terrell Hills, TX | [ivy-lane-dentistry-terrell-hills](https://ammmar7874-dev.github.io/client-demo-sites/ivy-lane-dentistry-terrell-hills/) | [`ivy-lane-dentistry-terrell-hills/`](ivy-lane-dentistry-terrell-hills/index.html) |
+| The Vallance Dental Centre | Manchester, England | [the-vallance-dental-centre-manchester](https://ammmar7874-dev.github.io/client-demo-sites/the-vallance-dental-centre-manchester/) | [`the-vallance-dental-centre-manchester/`](the-vallance-dental-centre-manchester/index.html) |
+| Corona Dental | Barcelona, Spain | [corona-dental-barcelona](https://ammmar7874-dev.github.io/client-demo-sites/corona-dental-barcelona/) | [`corona-dental-barcelona/`](corona-dental-barcelona/index.html) |
+| Maison & Co. Realty | Sydney, Australia | [maison-co-realty-sydney](https://ammmar7874-dev.github.io/client-demo-sites/maison-co-realty-sydney/) | [`maison-co-realty-sydney/`](maison-co-realty-sydney/index.html) |
+| Bloor West Medspa | Toronto, ON, Canada | [bloor-west-medspa-toronto](https://ammmar7874-dev.github.io/client-demo-sites/bloor-west-medspa-toronto/) | [`bloor-west-medspa-toronto/`](bloor-west-medspa-toronto/index.html) |
+| Simply Be Beautiful | Belfast, Northern Ireland | [simply-be-beautiful-belfast](https://ammmar7874-dev.github.io/client-demo-sites/simply-be-beautiful-belfast/) | [`simply-be-beautiful-belfast/`](simply-be-beautiful-belfast/index.html) |
+| The Modern Spaces | Lisbon, Portugal | [the-modern-spaces-lisbon](https://ammmar7874-dev.github.io/client-demo-sites/the-modern-spaces-lisbon/) | [`the-modern-spaces-lisbon/`](the-modern-spaces-lisbon/index.html) |
+| Livelihood Legal | Toronto, Canada | [livelihood-legal-toronto](https://ammmar7874-dev.github.io/client-demo-sites/livelihood-legal-toronto/) | [`livelihood-legal-toronto/`](livelihood-legal-toronto/index.html) |
+| Craig Franklin Chambers, Attorney | Littleton, CO | [craig-franklin-chambers-attorney-littleton](https://ammmar7874-dev.github.io/client-demo-sites/craig-franklin-chambers-attorney-littleton/) | [`craig-franklin-chambers-attorney-littleton/`](craig-franklin-chambers-attorney-littleton/index.html) |
+| Humphreys & Co. | Bristol, England | [humphreys-co-bristol](https://ammmar7874-dev.github.io/client-demo-sites/humphreys-co-bristol/) | [`humphreys-co-bristol/`](humphreys-co-bristol/index.html) |
+| IF Boutique Hotel | Amsterdam, Netherlands | [if-boutique-hotel-amsterdam](https://ammmar7874-dev.github.io/client-demo-sites/if-boutique-hotel-amsterdam/) | [`if-boutique-hotel-amsterdam/`](if-boutique-hotel-amsterdam/index.html) |
+| Skin HQ | Hong Kong, Hong Kong | [skin-hq-hong-kong](https://ammmar7874-dev.github.io/client-demo-sites/skin-hq-hong-kong/) | [`skin-hq-hong-kong/`](skin-hq-hong-kong/index.html) |
+| Abigail's Hotel | Victoria, BC, Canada | [abigails-hotel-victoria](https://ammmar7874-dev.github.io/client-demo-sites/abigails-hotel-victoria/) | [`abigails-hotel-victoria/`](abigails-hotel-victoria/index.html) |
+| James Douglas | Cardiff, Wales | [james-douglas-cardiff](https://ammmar7874-dev.github.io/client-demo-sites/james-douglas-cardiff/) | [`james-douglas-cardiff/`](james-douglas-cardiff/index.html) |
+| ELP Arbuthnott McClanachan | Edinburgh, United Kingdom | [elp-arbuthnott-mcclanachan-edinburgh](https://ammmar7874-dev.github.io/client-demo-sites/elp-arbuthnott-mcclanachan-edinburgh/) | [`elp-arbuthnott-mcclanachan-edinburgh/`](elp-arbuthnott-mcclanachan-edinburgh/index.html) |
+| MID Dental Clinic | Dubai, United Arab Emirates | [mid-dental-clinic-dubai](https://ammmar7874-dev.github.io/client-demo-sites/mid-dental-clinic-dubai/) | [`mid-dental-clinic-dubai/`](mid-dental-clinic-dubai/index.html) |
+| Oliver Realty | Tucson, AZ | [oliver-realty-tucson](https://ammmar7874-dev.github.io/client-demo-sites/oliver-realty-tucson/) | [`oliver-realty-tucson/`](oliver-realty-tucson/index.html) |
+| Light Hearted Heavy Lifting | Glasgow, Scotland | [light-hearted-heavy-lifting-glasgow](https://ammmar7874-dev.github.io/client-demo-sites/light-hearted-heavy-lifting-glasgow/) | [`light-hearted-heavy-lifting-glasgow/`](light-hearted-heavy-lifting-glasgow/index.html) |
+| Spree Intense Fitness | Berlin, Germany | [spree-intense-fitness-berlin](https://ammmar7874-dev.github.io/client-demo-sites/spree-intense-fitness-berlin/) | [`spree-intense-fitness-berlin/`](spree-intense-fitness-berlin/index.html) |
+| Stay of Queenstown | Queenstown, New Zealand | [stay-of-queenstown-queenstown](https://ammmar7874-dev.github.io/client-demo-sites/stay-of-queenstown-queenstown/) | [`stay-of-queenstown-queenstown/`](stay-of-queenstown-queenstown/index.html) |
+| Custom Fit | San Francisco, CA | [custom-fit-san-francisco](https://ammmar7874-dev.github.io/client-demo-sites/custom-fit-san-francisco/) | [`custom-fit-san-francisco/`](custom-fit-san-francisco/index.html) |
+| Old Weir Lodge | Killarney, Ireland | [old-weir-lodge-killarney](https://ammmar7874-dev.github.io/client-demo-sites/old-weir-lodge-killarney/) | [`old-weir-lodge-killarney/`](old-weir-lodge-killarney/index.html) |
+| Inito | Frederiksberg, Denmark | [inito-frederiksberg](https://ammmar7874-dev.github.io/client-demo-sites/inito-frederiksberg/) | [`inito-frederiksberg/`](inito-frederiksberg/index.html) |
+| Body Action Gym | Johannesburg, South Africa | [body-action-gym-johannesburg](https://ammmar7874-dev.github.io/client-demo-sites/body-action-gym-johannesburg/) | [`body-action-gym-johannesburg/`](body-action-gym-johannesburg/index.html) |
+| The Village Dentist | Toronto, ON, Canada | [the-village-dentist-toronto](https://ammmar7874-dev.github.io/client-demo-sites/the-village-dentist-toronto/) | [`the-village-dentist-toronto/`](the-village-dentist-toronto/index.html) |
+| Charles C Daly & Co | Cobh, Ireland | [charles-c-daly-co-cobh](https://ammmar7874-dev.github.io/client-demo-sites/charles-c-daly-co-cobh/) | [`charles-c-daly-co-cobh/`](charles-c-daly-co-cobh/index.html) |
+| Henriette Stadthotel Vienna | Vienna, Austria | [henriette-stadthotel-vienna-vienna](https://ammmar7874-dev.github.io/client-demo-sites/henriette-stadthotel-vienna-vienna/) | [`henriette-stadthotel-vienna-vienna/`](henriette-stadthotel-vienna-vienna/index.html) |
+| Harmony Aesthetics Clinic | Singapore, Singapore | [harmony-aesthetics-clinic-singapore](https://ammmar7874-dev.github.io/client-demo-sites/harmony-aesthetics-clinic-singapore/) | [`harmony-aesthetics-clinic-singapore/`](harmony-aesthetics-clinic-singapore/index.html) |
+| Inject SkinCare | Prescott, AZ | [inject-skincare-prescott](https://ammmar7874-dev.github.io/client-demo-sites/inject-skincare-prescott/) | [`inject-skincare-prescott/`](inject-skincare-prescott/index.html) |
+| Villette Aesthetic SkinCenter | Leeds, England | [villette-aesthetic-skincenter-leeds](https://ammmar7874-dev.github.io/client-demo-sites/villette-aesthetic-skincenter-leeds/) | [`villette-aesthetic-skincenter-leeds/`](villette-aesthetic-skincenter-leeds/index.html) |
+| Bath Stone Property | Bath, United Kingdom | [bath-stone-property-bath](https://ammmar7874-dev.github.io/client-demo-sites/bath-stone-property-bath/) | [`bath-stone-property-bath/`](bath-stone-property-bath/index.html) |
+| Smile Dental & Cosmetic Clinic | Riyadh, Saudi Arabia | [smile-dental-cosmetic-clinic-riyadh](https://ammmar7874-dev.github.io/client-demo-sites/smile-dental-cosmetic-clinic-riyadh/) | [`smile-dental-cosmetic-clinic-riyadh/`](smile-dental-cosmetic-clinic-riyadh/index.html) |
