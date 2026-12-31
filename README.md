@@ -4,7 +4,7 @@ Tailored demo website concepts designed and built by **Muhammad Ammar Amjad** fo
 
 > **Honest note:** these are demo concepts. Menus, prices, treatments and other details inside them are sample/demo data, clearly labelled as such on each site — not the businesses' real data, and no fake reviews or claims are used.
 
-## Live demos (372)
+## Live demos (398)
 
 | Business | City | Live demo | Source |
 |---|---|---|---|
@@ -405,3 +405,29 @@ MIT — see [LICENSE](LICENSE).
 | Villette Aesthetic SkinCenter | Leeds, England | [villette-aesthetic-skincenter-leeds](https://ammmar7874-dev.github.io/client-demo-sites/villette-aesthetic-skincenter-leeds/) | [`villette-aesthetic-skincenter-leeds/`](villette-aesthetic-skincenter-leeds/index.html) |
 | Bath Stone Property | Bath, United Kingdom | [bath-stone-property-bath](https://ammmar7874-dev.github.io/client-demo-sites/bath-stone-property-bath/) | [`bath-stone-property-bath/`](bath-stone-property-bath/index.html) |
 | Smile Dental & Cosmetic Clinic | Riyadh, Saudi Arabia | [smile-dental-cosmetic-clinic-riyadh](https://ammmar7874-dev.github.io/client-demo-sites/smile-dental-cosmetic-clinic-riyadh/) | [`smile-dental-cosmetic-clinic-riyadh/`](smile-dental-cosmetic-clinic-riyadh/index.html) |
+| Delaware Family Dental | Delaware, OH/USA | [delaware-family-dental-delaware](https://ammmar7874-dev.github.io/client-demo-sites/delaware-family-dental-delaware/) | [`delaware-family-dental-delaware/`](delaware-family-dental-delaware/index.html) |
+| Dermaskin | Bristol, England | [dermaskin-bristol](https://ammmar7874-dev.github.io/client-demo-sites/dermaskin-bristol/) | [`dermaskin-bristol/`](dermaskin-bristol/index.html) |
+| Kalyani Dental Lounge | Glasgow, United Kingdom | [kalyani-dental-lounge-glasgow](https://ammmar7874-dev.github.io/client-demo-sites/kalyani-dental-lounge-glasgow/) | [`kalyani-dental-lounge-glasgow/`](kalyani-dental-lounge-glasgow/index.html) |
+| Bay Aesthetics Clinic and Medical Spa | Singapore, Singapore | [bay-aesthetics-clinic-and-medical-spa-singapore](https://ammmar7874-dev.github.io/client-demo-sites/bay-aesthetics-clinic-and-medical-spa-singapore/) | [`bay-aesthetics-clinic-and-medical-spa-singapore/`](bay-aesthetics-clinic-and-medical-spa-singapore/index.html) |
+| Satyuja Med Spa | Mesa, AZ/USA | [satyuja-med-spa-mesa](https://ammmar7874-dev.github.io/client-demo-sites/satyuja-med-spa-mesa/) | [`satyuja-med-spa-mesa/`](satyuja-med-spa-mesa/index.html) |
+| Robertsons Solicitors | Cardiff, Wales | [robertsons-solicitors-cardiff](https://ammmar7874-dev.github.io/client-demo-sites/robertsons-solicitors-cardiff/) | [`robertsons-solicitors-cardiff/`](robertsons-solicitors-cardiff/index.html) |
+| InfinitGlow Med Berlin | Berlin, Germany | [infinitglow-med-berlin-berlin](https://ammmar7874-dev.github.io/client-demo-sites/infinitglow-med-berlin-berlin/) | [`infinitglow-med-berlin-berlin/`](infinitglow-med-berlin-berlin/index.html) |
+| Tang Law | Perth, Australia | [tang-law-perth](https://ammmar7874-dev.github.io/client-demo-sites/tang-law-perth/) | [`tang-law-perth/`](tang-law-perth/index.html) |
+| Front Range Family Law | Wheat Ridge, CO/USA | [front-range-family-law-wheat-ridge](https://ammmar7874-dev.github.io/client-demo-sites/front-range-family-law-wheat-ridge/) | [`front-range-family-law-wheat-ridge/`](front-range-family-law-wheat-ridge/index.html) |
+| MorfittSmith | Sheffield, England | [morfittsmith-sheffield](https://ammmar7874-dev.github.io/client-demo-sites/morfittsmith-sheffield/) | [`morfittsmith-sheffield/`](morfittsmith-sheffield/index.html) |
+| Kevin O'Higgins Solicitors | Dublin, Ireland | [kevin-ohiggins-solicitors-dublin](https://ammmar7874-dev.github.io/client-demo-sites/kevin-ohiggins-solicitors-dublin/) | [`kevin-ohiggins-solicitors-dublin/`](kevin-ohiggins-solicitors-dublin/index.html) |
+| The Zone | Doha, Qatar | [the-zone-doha](https://ammmar7874-dev.github.io/client-demo-sites/the-zone-doha/) | [`the-zone-doha/`](the-zone-doha/index.html) |
+| Selvidge Injury Law | Nashville, TN/USA | [selvidge-injury-law-nashville](https://ammmar7874-dev.github.io/client-demo-sites/selvidge-injury-law-nashville/) | [`selvidge-injury-law-nashville/`](selvidge-injury-law-nashville/index.html) |
+| Hedley House Hotel | York, England | [hedley-house-hotel-york](https://ammmar7874-dev.github.io/client-demo-sites/hedley-house-hotel-york/) | [`hedley-house-hotel-york/`](hedley-house-hotel-york/index.html) |
+| Rye115 Hotel | Copenhagen, Denmark | [rye115-hotel-copenhagen](https://ammmar7874-dev.github.io/client-demo-sites/rye115-hotel-copenhagen/) | [`rye115-hotel-copenhagen/`](rye115-hotel-copenhagen/index.html) |
+| Harb Real Estate | Sydney, Australia | [harb-real-estate-sydney](https://ammmar7874-dev.github.io/client-demo-sites/harb-real-estate-sydney/) | [`harb-real-estate-sydney/`](harb-real-estate-sydney/index.html) |
+| Area Realty | Toronto, ON/Canada | [area-realty-toronto](https://ammmar7874-dev.github.io/client-demo-sites/area-realty-toronto/) | [`area-realty-toronto/`](area-realty-toronto/index.html) |
+| Extreme Training | Edinburgh, Scotland | [extreme-training-edinburgh](https://ammmar7874-dev.github.io/client-demo-sites/extreme-training-edinburgh/) | [`extreme-training-edinburgh/`](extreme-training-edinburgh/index.html) |
+| PT41 Fitness | Manchester, United Kingdom | [pt41-fitness-manchester](https://ammmar7874-dev.github.io/client-demo-sites/pt41-fitness-manchester/) | [`pt41-fitness-manchester/`](pt41-fitness-manchester/index.html) |
+| Baniyas Medical Clinics | Abu Dhabi, United Arab Emirates | [baniyas-medical-clinics-abu-dhabi](https://ammmar7874-dev.github.io/client-demo-sites/baniyas-medical-clinics-abu-dhabi/) | [`baniyas-medical-clinics-abu-dhabi/`](baniyas-medical-clinics-abu-dhabi/index.html) |
+| Whistler Core Climbing and Fitness Gym | Whistler, BC/Canada | [whistler-core-climbing-and-fitness-gym-whistler](https://ammmar7874-dev.github.io/client-demo-sites/whistler-core-climbing-and-fitness-gym-whistler/) | [`whistler-core-climbing-and-fitness-gym-whistler/`](whistler-core-climbing-and-fitness-gym-whistler/index.html) |
+| Renmore Dental | Galway, Ireland | [renmore-dental-galway](https://ammmar7874-dev.github.io/client-demo-sites/renmore-dental-galway/) | [`renmore-dental-galway/`](renmore-dental-galway/index.html) |
+| Lis Estate | Lisbon, Portugal | [lis-estate-lisbon](https://ammmar7874-dev.github.io/client-demo-sites/lis-estate-lisbon/) | [`lis-estate-lisbon/`](lis-estate-lisbon/index.html) |
+| Dr KL Modiba Dental Studio | Johannesburg, South Africa | [dr-kl-modiba-dental-studio-johannesburg](https://ammmar7874-dev.github.io/client-demo-sites/dr-kl-modiba-dental-studio-johannesburg/) | [`dr-kl-modiba-dental-studio-johannesburg/`](dr-kl-modiba-dental-studio-johannesburg/index.html) |
+| WilloughVale Inn & Cottages | Westmore, VT/USA | [willoughvale-inn-cottages-westmore](https://ammmar7874-dev.github.io/client-demo-sites/willoughvale-inn-cottages-westmore/) | [`willoughvale-inn-cottages-westmore/`](willoughvale-inn-cottages-westmore/index.html) |
+| Burys Solicitors | Liverpool, England | [burys-solicitors-liverpool](https://ammmar7874-dev.github.io/client-demo-sites/burys-solicitors-liverpool/) | [`burys-solicitors-liverpool/`](burys-solicitors-liverpool/index.html) |
